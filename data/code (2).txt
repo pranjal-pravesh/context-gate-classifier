@@ -1,0 +1,3414 @@
+[
+  {
+    "text": "Turn on the lights in the living room.",
+    "label": 0
+  },
+  {
+    "text": "Set a timer for ten minutes.",
+    "label": 0
+  },
+  {
+    "text": "What's the weather forecast for today?",
+    "label": 0
+  },
+  {
+    "text": "Add eggs to my shopping list.",
+    "label": 0
+  },
+  {
+    "text": "Play some jazz music.",
+    "label": 0
+  },
+  {
+    "text": "Search the web for cheap flights.",
+    "label": 0
+  },
+  {
+    "text": "Tell me a joke.",
+    "label": 0
+  },
+  {
+    "text": "Open the calendar app.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the nearest gas station.",
+    "label": 0
+  },
+  {
+    "text": "Call Mom.",
+    "label": 0
+  },
+  {
+    "text": "What does my schedule look like for tomorrow?",
+    "label": 0
+  },
+  {
+    "text": "Remind me to take out the trash tonight.",
+    "label": 0
+  },
+  {
+    "text": "Increase the volume.",
+    "label": 0
+  },
+  {
+    "text": "How do you spell 'ridiculous'?",
+    "label": 0
+  },
+  {
+    "text": "What's the time in London right now?",
+    "label": 0
+  },
+  {
+    "text": "Convert fifty dollars to euros.",
+    "label": 0
+  },
+  {
+    "text": "Turn off the TV.",
+    "label": 0
+  },
+  {
+    "text": "Tell me the news headlines.",
+    "label": 0
+  },
+  {
+    "text": "Dim the bedroom lights.",
+    "label": 0
+  },
+  {
+    "text": "Did the basketball team win last night?",
+    "label": 0
+  },
+  {
+    "text": "Play the next song.",
+    "label": 0
+  },
+  {
+    "text": "How far away is the moon?",
+    "label": 0
+  },
+  {
+    "text": "Set an alarm for 7 AM.",
+    "label": 0
+  },
+  {
+    "text": "Shuffle this playlist, please.",
+    "label": 0
+  },
+  {
+    "text": "What's the capital of Australia?",
+    "label": 0
+  },
+  {
+    "text": "Skip this track.",
+    "label": 0
+  },
+  {
+    "text": "Set the scene to 'Relax'.",
+    "label": 0
+  },
+  {
+    "text": "Find me a nearby coffee shop.",
+    "label": 0
+  },
+  {
+    "text": "Give me the definition of 'ephemeral'.",
+    "label": 0
+  },
+  {
+    "text": "Is the front door locked?",
+    "label": 0
+  },
+  {
+    "text": "Check my step count for today.",
+    "label": 0
+  },
+  {
+    "text": "Cancel the timer.",
+    "label": 0
+  },
+  {
+    "text": "Tell me what's trending on social media.",
+    "label": 0
+  },
+  {
+    "text": "Roll a twenty-sided die.",
+    "label": 0
+  },
+  {
+    "text": "How's the stock market doing right now?",
+    "label": 0
+  },
+  {
+    "text": "Send a message to David saying I'll be five minutes late.",
+    "label": 0
+  },
+  {
+    "text": "Look up the population of China.",
+    "label": 0
+  },
+  {
+    "text": "What's the square root of eighty-one?",
+    "label": 0
+  },
+  {
+    "text": "How long will it take to drive to the airport?",
+    "label": 0
+  },
+  {
+    "text": "Set my smart device status to 'Do Not Disturb'.",
+    "label": 0
+  },
+  {
+    "text": "Tell me a fact about dolphins.",
+    "label": 0
+  },
+  {
+    "text": "Check for software updates on this device.",
+    "label": 0
+  },
+  {
+    "text": "Read my last text message aloud.",
+    "label": 0
+  },
+  {
+    "text": "Search for gluten-free pasta recipes.",
+    "label": 0
+  },
+  {
+    "text": "Give me the local movie times.",
+    "label": 0
+  },
+  {
+    "text": "Where did I last put my wallet?",
+    "label": 0
+  },
+  {
+    "text": "Show me restaurants that deliver pizza.",
+    "label": 0
+  },
+  {
+    "text": "Translate 'Hello' into Spanish.",
+    "label": 0
+  },
+  {
+    "text": "Play rain sounds for sleeping.",
+    "label": 0
+  },
+  {
+    "text": "How many calories are in an avocado?",
+    "label": 0
+  },
+  {
+    "text": "Add cheese to the grocery list, uh, please.",
+    "label": 0
+  },
+  {
+    "text": "Could you please set the oven to 350 degrees?",
+    "label": 0
+  },
+  {
+    "text": "Umm, what did you say the weather would be tomorrow?",
+    "label": 0
+  },
+  {
+    "text": "Check the traffic on my route.",
+    "label": 0
+  },
+  {
+    "text": "Open the camera application.",
+    "label": 0
+  },
+  {
+    "text": "Is the baseball game on right now?",
+    "label": 0
+  },
+  {
+    "text": "Set the thermostat to 70 degrees.",
+    "label": 0
+  },
+  {
+    "text": "Play some acoustic guitar music.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to check the mail later today, you know?",
+    "label": 0
+  },
+  {
+    "text": "How do I convert kilometers to miles?",
+    "label": 0
+  },
+  {
+    "text": "Where is the nearest post office located?",
+    "label": 0
+  },
+  {
+    "text": "Clear all notifications.",
+    "label": 0
+  },
+  {
+    "text": "Give me a summary of the latest political news.",
+    "label": 0
+  },
+  {
+    "text": "Record a voice memo for two minutes.",
+    "label": 0
+  },
+  {
+    "text": "Find definitions for medical terms.",
+    "label": 0
+  },
+  {
+    "text": "Lower the brightness of the screen.",
+    "label": 0
+  },
+  {
+    "text": "Check my blood pressure reading from this morning.",
+    "label": 0
+  },
+  {
+    "text": "Can you find information on historical events from the 18th century?",
+    "label": 0
+  },
+  {
+    "text": "Navigate me home using the fastest route.",
+    "label": 0
+  },
+  {
+    "text": "Set a recurring alarm for every weekday at 6:30 AM.",
+    "label": 0
+  },
+  {
+    "text": "Play the previous track.",
+    "label": 0
+  },
+  {
+    "text": "Search for hiking trails nearby.",
+    "label": 0
+  },
+  {
+    "text": "Tell me something inspirational.",
+    "label": 0
+  },
+  {
+    "text": "Is there traffic on the way to the office?",
+    "label": 0
+  },
+  {
+    "text": "Open the photos app.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to water the plants on Friday.",
+    "label": 0
+  },
+  {
+    "text": "Set my away status for messages.",
+    "label": 0
+  },
+  {
+    "text": "Show me my call history.",
+    "label": 0
+  },
+  {
+    "text": "Find recipes using chicken and broccoli.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about space.",
+    "label": 0
+  },
+  {
+    "text": "What's the latest price for Bitcoin?",
+    "label": 0
+  },
+  {
+    "text": "Please add bananas to the fruit list.",
+    "label": 0
+  },
+  {
+    "text": "Mute my phone completely.",
+    "label": 0
+  },
+  {
+    "text": "Turn the fan off.",
+    "label": 0
+  },
+  {
+    "text": "What movies are currently popular on streaming services?",
+    "label": 0
+  },
+  {
+    "text": "Play some upbeat music for cleaning.",
+    "label": 0
+  },
+  {
+    "text": "How do I tie a tie?",
+    "label": 0
+  },
+  {
+    "text": "Search for the lyrics of this song.",
+    "label": 0
+  },
+  {
+    "text": "Take a picture.",
+    "label": 0
+  },
+  {
+    "text": "Unlock this device using face ID.",
+    "label": 0
+  },
+  {
+    "text": "What's the closest pharmacy?",
+    "label": 0
+  },
+  {
+    "text": "Give me a fun fact about penguins.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to buy milk tomorrow morning.",
+    "label": 0
+  },
+  {
+    "text": "Search for art classes in my area.",
+    "label": 0
+  },
+  {
+    "text": "How much does it cost to mail a package internationally?",
+    "label": 0
+  },
+  {
+    "text": "Check the air quality index right now.",
+    "label": 0
+  },
+  {
+    "text": "Suggest some restaurants good for a first date.",
+    "label": 0
+  },
+  {
+    "text": "Play white noise until I fall asleep.",
+    "label": 0
+  },
+  {
+    "text": "Add a meeting to my work calendar at 2 PM.",
+    "label": 0
+  },
+  {
+    "text": "Show me popular travel destinations for this year.",
+    "label": 0
+  },
+  {
+    "text": "Is the temperature going to drop significantly tonight?",
+    "label": 0
+  },
+  {
+    "text": "Search for definitions of complicated words.",
+    "label": 0
+  },
+  {
+    "text": "Play sounds of a campfire.",
+    "label": 0
+  },
+  {
+    "text": "Lock all the doors and windows.",
+    "label": 0
+  },
+  {
+    "text": "What was the capital of the Roman Empire?",
+    "label": 0
+  },
+  {
+    "text": "Check the departure times for the next train.",
+    "label": 0
+  },
+  {
+    "text": "Find parking garages near this location.",
+    "label": 0
+  },
+  {
+    "text": "Record this phone call.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about the history of jazz music.",
+    "label": 0
+  },
+  {
+    "text": "Lower the thermostat by a couple degrees.",
+    "label": 0
+  },
+  {
+    "text": "Give me the news about the upcoming election.",
+    "label": 0
+  },
+  {
+    "text": "Scan this document into a PDF.",
+    "label": 0
+  },
+  {
+    "text": "What's the score of the soccer match?",
+    "label": 0
+  },
+  {
+    "text": "Find nearby parks with dog-friendly areas.",
+    "label": 0
+  },
+  {
+    "text": "Set the room temperature to sixty-eight.",
+    "label": 0
+  },
+  {
+    "text": "Show me recipes for chocolate chip cookies.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to get the car washed tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "Search for highly-rated fiction books released this year.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest emergency room?",
+    "label": 0
+  },
+  {
+    "text": "Calculate a fifteen percent tip for a bill of seventy dollars.",
+    "label": 0
+  },
+  {
+    "text": "Open the web browser.",
+    "label": 0
+  },
+  {
+    "text": "Tell me something interesting about bees.",
+    "label": 0
+  },
+  {
+    "text": "Show me walking directions to the library.",
+    "label": 0
+  },
+  {
+    "text": "Add toothpaste to the bathroom list.",
+    "label": 0
+  },
+  {
+    "text": "Play the audiobook I was listening to.",
+    "label": 0
+  },
+  {
+    "text": "Set a repeating reminder for every evening at 9 PM.",
+    "label": 0
+  },
+  {
+    "text": "What does the phrase 'quid pro quo' mean?",
+    "label": 0
+  },
+  {
+    "text": "Search for flights from here to New York.",
+    "label": 0
+  },
+  {
+    "text": "Is the store on Elm Street open right now?",
+    "label": 0
+  },
+  {
+    "text": "Check my email inbox for new messages.",
+    "label": 0
+  },
+  {
+    "text": "Can you play some ambient music?",
+    "label": 0
+  },
+  {
+    "text": "Give me the historical weather data for this date.",
+    "label": 0
+  },
+  {
+    "text": "Lower the master bedroom temperature by one degree.",
+    "label": 0
+  },
+  {
+    "text": "Where's the nearest grocery store that's open late?",
+    "label": 0
+  },
+  {
+    "text": "Tell me a quote from Shakespeare.",
+    "label": 0
+  },
+  {
+    "text": "Search for job openings in the local area.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to call the dry cleaner on Monday morning.",
+    "label": 0
+  },
+  {
+    "text": "How tall is Mount Everest?",
+    "label": 0
+  },
+  {
+    "text": "Set the lights to a bright white.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of pandas.",
+    "label": 0
+  },
+  {
+    "text": "Play songs from the 80s.",
+    "label": 0
+  },
+  {
+    "text": "Open my banking app.",
+    "label": 0
+  },
+  {
+    "text": "Find directions to the concert venue.",
+    "label": 0
+  },
+  {
+    "text": "What are the upcoming phases of the moon?",
+    "label": 0
+  },
+  {
+    "text": "Add an event to my personal calendar.",
+    "label": 0
+  },
+  {
+    "text": "Could you mute all audio outputs?",
+    "label": 0
+  },
+  {
+    "text": "Check if the garage door is closed.",
+    "label": 0
+  },
+  {
+    "text": "Recommend a movie I haven't seen.",
+    "label": 0
+  },
+  {
+    "text": "Turn on subtitles for the show I'm watching.",
+    "label": 0
+  },
+  {
+    "text": "How long should I boil eggs?",
+    "label": 0
+  },
+  {
+    "text": "Find reviews for this restaurant.",
+    "label": 0
+  },
+  {
+    "text": "Please set a reminder for five minutes from now.",
+    "label": 0
+  },
+  {
+    "text": "What's the definition of 'photosynthesis'?",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures from my vacation last year.",
+    "label": 0
+  },
+  {
+    "text": "Ask me a science question.",
+    "label": 0
+  },
+  {
+    "text": "Turn off the fan in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "Report a problem with the smart home device.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions avoiding highways.",
+    "label": 0
+  },
+  {
+    "text": "Where is my fitness tracker?",
+    "label": 0
+  },
+  {
+    "text": "Find information about the solar system.",
+    "label": 0
+  },
+  {
+    "text": "What is the current exchange rate for dollars and yen?",
+    "label": 0
+  },
+  {
+    "text": "Set the mood lighting to red.",
+    "label": 0
+  },
+  {
+    "text": "Show me the current temperature outside.",
+    "label": 0
+  },
+  {
+    "text": "Read out my recent news notifications.",
+    "label": 0
+  },
+  {
+    "text": "Play music that helps with focus.",
+    "label": 0
+  },
+  {
+    "text": "Can you find instructions for assembling this chair?",
+    "label": 0
+  },
+  {
+    "text": "Add carrots and potatoes to the grocery list.",
+    "label": 0
+  },
+  {
+    "text": "Turn the lights on.",
+    "label": 0
+  },
+  {
+    "text": "Search for vegetarian dinner ideas.",
+    "label": 0
+  },
+  {
+    "text": "Set an alarm to wake me up early.",
+    "label": 0
+  },
+  {
+    "text": "What does 'onomatopoeia' mean?",
+    "label": 0
+  },
+  {
+    "text": "Navigate to my office.",
+    "label": 0
+  },
+  {
+    "text": "Lower the bass on the speaker system.",
+    "label": 0
+  },
+  {
+    "text": "Give me a positive affirmation.",
+    "label": 0
+  },
+  {
+    "text": "Check my schedule for Wednesday.",
+    "label": 0
+  },
+  {
+    "text": "Open my most used app.",
+    "label": 0
+  },
+  {
+    "text": "Play my liked songs shuffled.",
+    "label": 0
+  },
+  {
+    "text": "Remind me about the meeting at 3 PM.",
+    "label": 0
+  },
+  {
+    "text": "What is the tallest building in the world?",
+    "label": 0
+  },
+  {
+    "text": "Find definitions of medical conditions.",
+    "label": 0
+  },
+  {
+    "text": "Please unlock the front door.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of tropical fish.",
+    "label": 0
+  },
+  {
+    "text": "Can you play the audio from this website?",
+    "label": 0
+  },
+  {
+    "text": "Add flour to the pantry inventory.",
+    "label": 0
+  },
+  {
+    "text": "What's the latest financial news from the stock market?",
+    "label": 0
+  },
+  {
+    "text": "Search for reputable house cleaning services.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to go for a walk this afternoon.",
+    "label": 0
+  },
+  {
+    "text": "How hot is it currently in Miami?",
+    "label": 0
+  },
+  {
+    "text": "Set the mood to 'party'.",
+    "label": 0
+  },
+  {
+    "text": "Play classical music at a low volume.",
+    "label": 0
+  },
+  {
+    "text": "Check the status of my delivery.",
+    "label": 0
+  },
+  {
+    "text": "Find vegetarian friendly restaurants nearby.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about countries.",
+    "label": 0
+  },
+  {
+    "text": "Where is my spare car key?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the dining room light.",
+    "label": 0
+  },
+  {
+    "text": "What are the phases of the moon tonight?",
+    "label": 0
+  },
+  {
+    "text": "Adjust the humidity level in the room.",
+    "label": 0
+  },
+  {
+    "text": "Send a text message to Sarah saying 'I'm on my way'.",
+    "label": 0
+  },
+  {
+    "text": "Search for local animal shelters accepting donations.",
+    "label": 0
+  },
+  {
+    "text": "Remind me about the doctor's appointment tomorrow morning.",
+    "label": 0
+  },
+  {
+    "text": "How many fluid ounces are in a liter?",
+    "label": 0
+  },
+  {
+    "text": "Set a workout timer for 45 minutes.",
+    "label": 0
+  },
+  {
+    "text": "What is the chemical formula for water?",
+    "label": 0
+  },
+  {
+    "text": "Find nearby playgrounds for kids.",
+    "label": 0
+  },
+  {
+    "text": "Show me a picture of a sunrise.",
+    "label": 0
+  },
+  {
+    "text": "Play some indie rock.",
+    "label": 0
+  },
+  {
+    "text": "Check if the basement door is locked.",
+    "label": 0
+  },
+  {
+    "text": "Give me walking directions to the train station.",
+    "label": 0
+  },
+  {
+    "text": "Where's the remote control?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the outdoor lights.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest place to get tires changed?",
+    "label": 0
+  },
+  {
+    "text": "Search for reviews of the new movie.",
+    "label": 0
+  },
+  {
+    "text": "Set the temperature in the kitchen.",
+    "label": 0
+  },
+  {
+    "text": "Please turn down the volume by three steps.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to buy tickets for the show next week.",
+    "label": 0
+  },
+  {
+    "text": "How do I convert Fahrenheit to Celsius?",
+    "label": 0
+  },
+  {
+    "text": "Open the meditation app.",
+    "label": 0
+  },
+  {
+    "text": "Find podcasts about history.",
+    "label": 0
+  },
+  {
+    "text": "Show me recipes that take less than 30 minutes to cook.",
+    "label": 0
+  },
+  {
+    "text": "Add paper towels and toilet paper to the household list.",
+    "label": 0
+  },
+  {
+    "text": "Play ambient sounds for focus.",
+    "label": 0
+  },
+  {
+    "text": "Check the charge level of my device.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about geography.",
+    "label": 0
+  },
+  {
+    "text": "Set a geofence reminder for when I arrive at the gym.",
+    "label": 0
+  },
+  {
+    "text": "What time is sunrise tomorrow?",
+    "label": 0
+  },
+  {
+    "text": "Search for online courses in programming.",
+    "label": 0
+  },
+  {
+    "text": "Turn on eco-mode for heating.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about the history of the internet.",
+    "label": 0
+  },
+  {
+    "text": "Where did I park my car?",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of mountains.",
+    "label": 0
+  },
+  {
+    "text": "Can you read me my unread text messages?",
+    "label": 0
+  },
+  {
+    "text": "Find local public swimming pools.",
+    "label": 0
+  },
+  {
+    "text": "Set a repeating timer for kitchen tasks.",
+    "label": 0
+  },
+  {
+    "text": "What was the last thing you said?",
+    "label": 0
+  },
+  {
+    "text": "Navigate me to the previous location.",
+    "label": 0
+  },
+  {
+    "text": "Suggest some good fiction books to read.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to call the bank during business hours.",
+    "label": 0
+  },
+  {
+    "text": "How far away is the city center?",
+    "label": 0
+  },
+  {
+    "text": "Set the lighting to blue.",
+    "label": 0
+  },
+  {
+    "text": "Play the top hits from this week.",
+    "label": 0
+  },
+  {
+    "text": "Search for flights departing this week.",
+    "label": 0
+  },
+  {
+    "text": "Give me instructions on how to reset the router.",
+    "label": 0
+  },
+  {
+    "text": "Check the water level in the pool.",
+    "label": 0
+  },
+  {
+    "text": "Tell me a historical fact about pyramids.",
+    "label": 0
+  },
+  {
+    "text": "Find a podcast episode about philosophy.",
+    "label": 0
+  },
+  {
+    "text": "Add olive oil to the grocery list.",
+    "label": 0
+  },
+  {
+    "text": "Turn on the desk lamp.",
+    "label": 0
+  },
+  {
+    "text": "What is the busiest airport in the world?",
+    "label": 0
+  },
+  {
+    "text": "Search for restaurants that have outdoor seating.",
+    "label": 0
+  },
+  {
+    "text": "Set a reminder to check my glucose level at noon.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures from my birthday party.",
+    "label": 0
+  },
+  {
+    "text": "Play some country music.",
+    "label": 0
+  },
+  {
+    "text": "Check the weather forecast for next week.",
+    "label": 0
+  },
+  {
+    "text": "How humid is it outside right now?",
+    "label": 0
+  },
+  {
+    "text": "Find the best route for cycling.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about animals.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to take my medication in the evening.",
+    "label": 0
+  },
+  {
+    "text": "Search for affordable weekend getaway ideas.",
+    "label": 0
+  },
+  {
+    "text": "Turn the heating off.",
+    "label": 0
+  },
+  {
+    "text": "What's on my to-do list for today?",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of waterfalls.",
+    "label": 0
+  },
+  {
+    "text": "Play instrumental classical music.",
+    "label": 0
+  },
+  {
+    "text": "Can you look up the schedule for the local bus?",
+    "label": 0
+  },
+  {
+    "text": "Find instructions on how to make pizza dough.",
+    "label": 0
+  },
+  {
+    "text": "Set a cooking timer for 12 minutes.",
+    "label": 0
+  },
+  {
+    "text": "What is the average depth of the ocean?",
+    "label": 0
+  },
+  {
+    "text": "Navigate using public transportation options.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about significant historical battles.",
+    "label": 0
+  },
+  {
+    "text": "Add chicken breasts to the meat list.",
+    "label": 0
+  },
+  {
+    "text": "Turn on the outside security lights.",
+    "label": 0
+  },
+  {
+    "text": "Search for highly-rated documentary films.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to buy flowers on Friday for the weekend.",
+    "label": 0
+  },
+  {
+    "text": "How fast is the speed of light?",
+    "label": 0
+  },
+  {
+    "text": "Set the bedroom lights to a warm color.",
+    "label": 0
+  },
+  {
+    "text": "Play a relaxing podcast.",
+    "label": 0
+  },
+  {
+    "text": "Check the outdoor camera feed.",
+    "label": 0
+  },
+  {
+    "text": "Find the best deals on flights to Europe.",
+    "label": 0
+  },
+  {
+    "text": "Give me the latest updates on sports news.",
+    "label": 0
+  },
+  {
+    "text": "Where did I place my eyeglasses?",
+    "label": 0
+  },
+  {
+    "text": "Turn down the heater.",
+    "label": 0
+  },
+  {
+    "text": "What's the current temperature in metric units?",
+    "label": 0
+  },
+  {
+    "text": "Search for the capital of Japan.",
+    "label": 0
+  },
+  {
+    "text": "Set an alert for stock price changes.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of desserts.",
+    "label": 0
+  },
+  {
+    "text": "Can you play the song 'Bohemian Rhapsody'?",
+    "label": 0
+  },
+  {
+    "text": "Add laundry detergent to the cleaning supplies list.",
+    "label": 0
+  },
+  {
+    "text": "What time does the park close?",
+    "label": 0
+  },
+  {
+    "text": "Search for local events happening this weekend.",
+    "label": 0
+  },
+  {
+    "text": "Set a recurring reminder for exercise every morning.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about different types of clouds.",
+    "label": 0
+  },
+  {
+    "text": "Find nearby bookstores.",
+    "label": 0
+  },
+  {
+    "text": "Give me the schedule for the recycling pickup.",
+    "label": 0
+  },
+  {
+    "text": "Adjust the audio settings for the headphones.",
+    "label": 0
+  },
+  {
+    "text": "Check if the windows are closed.",
+    "label": 0
+  },
+  {
+    "text": "Show me driving directions, avoiding toll roads.",
+    "label": 0
+  },
+  {
+    "text": "Play upbeat instrumental music.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest mechanic shop?",
+    "label": 0
+  },
+  {
+    "text": "Search for information on sustainable energy sources.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to feed the cat in the evening.",
+    "label": 0
+  },
+  {
+    "text": "How do I perform CPR?",
+    "label": 0
+  },
+  {
+    "text": "Set the humidity control to sixty percent.",
+    "label": 0
+  },
+  {
+    "text": "Play some rock music.",
+    "label": 0
+  },
+  {
+    "text": "Check the balance on my checking account.",
+    "label": 0
+  },
+  {
+    "text": "Find popular podcasts in the crime genre.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about space exploration.",
+    "label": 0
+  },
+  {
+    "text": "Where is my passport right now?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the screen.",
+    "label": 0
+  },
+  {
+    "text": "What's the flight status for flight BA 249?",
+    "label": 0
+  },
+  {
+    "text": "Search for volunteer opportunities in my town.",
+    "label": 0
+  },
+  {
+    "text": "Set the light intensity to fifty percent.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of famous bridges.",
+    "label": 0
+  },
+  {
+    "text": "Play sounds of a flowing river.",
+    "label": 0
+  },
+  {
+    "text": "Check my schedule for next week.",
+    "label": 0
+  },
+  {
+    "text": "Find the operating hours for the post office.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to return the library books tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "How large is the Sahara Desert?",
+    "label": 0
+  },
+  {
+    "text": "Set a one-time reminder for Thursday at 10 AM.",
+    "label": 0
+  },
+  {
+    "text": "What is the smallest country in the world?",
+    "label": 0
+  },
+  {
+    "text": "Search for how to learn to play the piano.",
+    "label": 0
+  },
+  {
+    "text": "Turn on sleep mode for all devices.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about ancient civilizations.",
+    "label": 0
+  },
+  {
+    "text": "Find walking directions back to my starting point.",
+    "label": 0
+  },
+  {
+    "text": "Give me a different joke.",
+    "label": 0
+  },
+  {
+    "text": "Adjust the volume on the smart display.",
+    "label": 0
+  },
+  {
+    "text": "Check the tide times for the local beach today.",
+    "label": 0
+  },
+  {
+    "text": "Show me restaurants with vegetarian and vegan options.",
+    "label": 0
+  },
+  {
+    "text": "Play sounds of ocean waves crashing.",
+    "label": 0
+  },
+  {
+    "text": "What is the highest recorded temperature on Earth?",
+    "label": 0
+  },
+  {
+    "text": "Search for local community gardens.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to fill the car with gas today.",
+    "label": 0
+  },
+  {
+    "text": "How do I bake a cake from scratch?",
+    "label": 0
+  },
+  {
+    "text": "Set the light color to orange.",
+    "label": 0
+  },
+  {
+    "text": "Play my Discover Weekly playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the security log for the last 24 hours.",
+    "label": 0
+  },
+  {
+    "text": "Find hotels with pet-friendly rooms.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about capital cities.",
+    "label": 0
+  },
+  {
+    "text": "Where is my tablet?",
+    "label": 0
+  },
+  {
+    "text": "Turn up the speaker volume slightly.",
+    "label": 0
+  },
+  {
+    "text": "What is the main ingredient in guacamole?",
+    "label": 0
+  },
+  {
+    "text": "Search for free events happening in the park.",
+    "label": 0
+  },
+  {
+    "text": "Set a quiet reminder that only vibrates.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures from my camera roll.",
+    "label": 0
+  },
+  {
+    "text": "Can you summarize the current news situation in that country?",
+    "label": 0
+  },
+  {
+    "text": "Find me a reputable moving company quote.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to empty the dishwasher after dinner.",
+    "label": 0
+  },
+  {
+    "text": "How old is the universe, approximately?",
+    "label": 0
+  },
+  {
+    "text": "Set the scene to 'focus time'.",
+    "label": 0
+  },
+  {
+    "text": "Play calm nature sounds.",
+    "label": 0
+  },
+  {
+    "text": "Check my upcoming flights in my calendar.",
+    "label": 0
+  },
+  {
+    "text": "Find information about renewable energy technologies.",
+    "label": 0
+  },
+  {
+    "text": "Give me step-by-step instructions for parallel parking.",
+    "label": 0
+  },
+  {
+    "text": "Where are the main landmarks in Rome?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the living room television.",
+    "label": 0
+  },
+  {
+    "text": "What does the stock market opening look like today?",
+    "label": 0
+  },
+  {
+    "text": "Search for beginner piano lessons near me.",
+    "label": 0
+  },
+  {
+    "text": "Set a five-minute timer for stretching.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of historical castles.",
+    "label": 0
+  },
+  {
+    "text": "Can you read me a short story?",
+    "label": 0
+  },
+  {
+    "text": "Find museums open on Sundays.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to prepare lunch tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "How does photosynthesis work?",
+    "label": 0
+  },
+  {
+    "text": "Set the air conditioning to a comfortable level.",
+    "label": 0
+  },
+  {
+    "text": "Play an episode from my subscribed podcasts.",
+    "label": 0
+  },
+  {
+    "text": "Check the battery percentage on my laptop.",
+    "label": 0
+  },
+  {
+    "text": "Give me the nutritional information for an apple.",
+    "label": 0
+  },
+  {
+    "text": "Where did I leave my keys?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the monitor.",
+    "label": 0
+  },
+  {
+    "text": "What's the fastest route to the closest urgent care?",
+    "label": 0
+  },
+  {
+    "text": "Search for popular children's books.",
+    "label": 0
+  },
+  {
+    "text": "Set a light automation for sunset.",
+    "label": 0
+  },
+  {
+    "text": "Show me recipes for vegetarian chili.",
+    "label": 0
+  },
+  {
+    "text": "Can you translate this phrase into French?",
+    "label": 0
+  },
+  {
+    "text": "Find reviews for my local doctor's office.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to pay the phone bill next week.",
+    "label": 0
+  },
+  {
+    "text": "How many states are in the United States?",
+    "label": 0
+  },
+  {
+    "text": "Set the device to night mode.",
+    "label": 0
+  },
+  {
+    "text": "Play soft jazz music.",
+    "label": 0
+  },
+  {
+    "text": "Check for any new voice mail messages.",
+    "label": 0
+  },
+  {
+    "text": "Find local theaters showing musicals.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about music history.",
+    "label": 0
+  },
+  {
+    "text": "Where is my camera bag?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the bedroom fan.",
+    "label": 0
+  },
+  {
+    "text": "What is the national anthem of France?",
+    "label": 0
+  },
+  {
+    "text": "Search for articles on historical preservation.",
+    "label": 0
+  },
+  {
+    "text": "Set an alert for severe weather in my area.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of famous landmarks.",
+    "label": 0
+  },
+  {
+    "text": "Play brown noise for studying.",
+    "label": 0
+  },
+  {
+    "text": "Check the current temperature inside.",
+    "label": 0
+  },
+  {
+    "text": "Find pet grooming services near me.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to change the air filter next month.",
+    "label": 0
+  },
+  {
+    "text": "How long is the Amazon River?",
+    "label": 0
+  },
+  {
+    "text": "Set a 30-minute timer for cooking rice.",
+    "label": 0
+  },
+  {
+    "text": "What is the speed of sound?",
+    "label": 0
+  },
+  {
+    "text": "Navigate using the shortest route.",
+    "label": 0
+  },
+  {
+    "text": "Tell me about famous explorers.",
+    "label": 0
+  },
+  {
+    "text": "Add dish soap to the household supplies list.",
+    "label": 0
+  },
+  {
+    "text": "Turn on the lamp next to the couch.",
+    "label": 0
+  },
+  {
+    "text": "Search for information about different dog breeds.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to log my meal for lunch.",
+    "label": 0
+  },
+  {
+    "text": "How much sunlight does a typical house plant need?",
+    "label": 0
+  },
+  {
+    "text": "Set the scene to 'Wake Up'.",
+    "label": 0
+  },
+  {
+    "text": "Play instrumental study music.",
+    "label": 0
+  },
+  {
+    "text": "Check the status of my most recent online order.",
+    "label": 0
+  },
+  {
+    "text": "Find tutorials for editing photos.",
+    "label": 0
+  },
+  {
+    "text": "Give me a trivia question about literature.",
+    "label": 0
+  },
+  {
+    "text": "Where is the emergency broadcast system?",
+    "label": 0
+  },
+  {
+    "text": "Turn the bass up slightly.",
+    "label": 0
+  },
+  {
+    "text": "What's the formula for calculating area?",
+    "label": 0
+  },
+  {
+    "text": "Search for beginner fitness routines.",
+    "label": 0
+  },
+  {
+    "text": "Set the device volume to 40 percent.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from the 'Food' album.",
+    "label": 0
+  },
+  {
+    "text": "Can you suggest some good horror movies?",
+    "label": 0
+  },
+  {
+    "text": "Find a reputable local handyman service.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to stretch after I finish working.",
+    "label": 0
+  },
+  {
+    "text": "How does daylight savings time work?",
+    "label": 0
+  },
+  {
+    "text": "Set the heating temperature higher.",
+    "label": 0
+  },
+  {
+    "text": "Play the latest episode of this podcast.",
+    "label": 0
+  },
+  {
+    "text": "Check for severe weather watches or warnings.",
+    "label": 0
+  },
+  {
+    "text": "Find museums with free admission.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the closest coffee shop.",
+    "label": 0
+  },
+  {
+    "text": "Where is my water bottle?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the porch light.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest library location?",
+    "label": 0
+  },
+  {
+    "text": "Search for volunteer opportunities for animal lovers.",
+    "label": 0
+  },
+  {
+    "text": "Set a visual reminder on my phone.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my gallery.",
+    "label": 0
+  },
+  {
+    "text": "Play some foreign language music.",
+    "label": 0
+  },
+  {
+    "text": "Check my investment portfolio summary.",
+    "label": 0
+  },
+  {
+    "text": "Find reviews for electric vehicles.",
+    "label": 0
+  },
+  {
+    "text": "Give me a simple dinner recipe.",
+    "label": 0
+  },
+  {
+    "text": "Where is the nearest bus stop?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the bedroom light.",
+    "label": 0
+  },
+  {
+    "text": "What is the definition of 'juxtaposition'?",
+    "label": 0
+  },
+  {
+    "text": "Search for information on mental wellness.",
+    "label": 0
+  },
+  {
+    "text": "Set an audible alert for an incoming call.",
+    "label": 0
+  },
+  {
+    "text": "Show me the stock price for Apple.",
+    "label": 0
+  },
+  {
+    "text": "Can you read aloud this email?",
+    "label": 0
+  },
+  {
+    "text": "Find walking trails near the park.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to empty the dryer when it's done.",
+    "label": 0
+  },
+  {
+    "text": "How do solar panels work?",
+    "label": 0
+  },
+  {
+    "text": "Set the humidifier to sixty percent.",
+    "label": 0
+  },
+  {
+    "text": "Play an uplifting playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the water usage from yesterday.",
+    "label": 0
+  },
+  {
+    "text": "Find online articles about astronomy.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to this specific address.",
+    "label": 0
+  },
+  {
+    "text": "Where's the power cord?",
+    "label": 0
+  },
+  {
+    "text": "Turn down the thermostat.",
+    "label": 0
+  },
+  {
+    "text": "What's the exchange rate for British pounds?",
+    "label": 0
+  },
+  {
+    "text": "Search for instructions on repairing a leaking faucet.",
+    "label": 0
+  },
+  {
+    "text": "Set a repeating reminder for meditating every afternoon.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of galaxies.",
+    "label": 0
+  },
+  {
+    "text": "Play some pop music.",
+    "label": 0
+  },
+  {
+    "text": "Check the security camera in the backyard.",
+    "label": 0
+  },
+  {
+    "text": "Find the current population of the city.",
+    "label": 0
+  },
+  {
+    "text": "Give me a trivia question about mythology.",
+    "label": 0
+  },
+  {
+    "text": "Where is the electrical panel in this house?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the hallway light.",
+    "label": 0
+  },
+  {
+    "text": "What was the high temperature today?",
+    "label": 0
+  },
+  {
+    "text": "Search for definitions related to physics.",
+    "label": 0
+  },
+  {
+    "text": "Set the light scene to 'Dinner'.",
+    "label": 0
+  },
+  {
+    "text": "Show me my unread messages.",
+    "label": 0
+  },
+  {
+    "text": "Can you find me a dog walker?",
+    "label": 0
+  },
+  {
+    "text": "Find recipes for vegan burgers.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to buy dog food.",
+    "label": 0
+  },
+  {
+    "text": "How does blockchain technology work?",
+    "label": 0
+  },
+  {
+    "text": "Set the device to grayscale mode.",
+    "label": 0
+  },
+  {
+    "text": "Play some sad music.",
+    "label": 0
+  },
+  {
+    "text": "Check the status of my data usage.",
+    "label": 0
+  },
+  {
+    "text": "Find articles about climate change effects.",
+    "label": 0
+  },
+  {
+    "text": "Give me driving instructions using the Waze app.",
+    "label": 0
+  },
+  {
+    "text": "Where is the closest convenience store?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the ceiling fan.",
+    "label": 0
+  },
+  {
+    "text": "What is the chemical compound for sugar?",
+    "label": 0
+  },
+  {
+    "text": "Search for information on renewable vs non-renewable resources.",
+    "label": 0
+  },
+  {
+    "text": "Set a notification to repeat every hour.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of birds.",
+    "label": 0
+  },
+  {
+    "text": "Play white noise on repeat.",
+    "label": 0
+  },
+  {
+    "text": "Check the air pressure in my car tires.",
+    "label": 0
+  },
+  {
+    "text": "Find movie listings for this week.",
+    "label": 0
+  },
+  {
+    "text": "Give me the score for the football game.",
+    "label": 0
+  },
+  {
+    "text": "Where is my tablet charger?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the lights softly.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest subway station?",
+    "label": 0
+  },
+  {
+    "text": "Search for tutorials on specific software.",
+    "label": 0
+  },
+  {
+    "text": "Set an alarm to go off at a specific time tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my trip last year.",
+    "label": 0
+  },
+  {
+    "text": "Can you remind me to send that email tomorrow morning?",
+    "label": 0
+  },
+  {
+    "text": "Find online resources for learning a new language.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to leave for my appointment in twenty minutes.",
+    "label": 0
+  },
+  {
+    "text": "How does Wi-Fi work?",
+    "label": 0
+  },
+  {
+    "text": "Set the light temperature to warm.",
+    "label": 0
+  },
+  {
+    "text": "Play my most recently added music.",
+    "label": 0
+  },
+  {
+    "text": "Check my email inbox.",
+    "label": 0
+  },
+  {
+    "text": "Find information about different types of tea.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about geography, specifically mountains.",
+    "label": 0
+  },
+  {
+    "text": "Where are my sunglasses?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the TV completely.",
+    "label": 0
+  },
+  {
+    "text": "What's the forecast for this evening?",
+    "label": 0
+  },
+  {
+    "text": "Search for public parks with playgrounds.",
+    "label": 0
+  },
+  {
+    "text": "Set an hourly chime.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of ancient artifacts.",
+    "label": 0
+  },
+  {
+    "text": "Play calming instrumental music.",
+    "label": 0
+  },
+  {
+    "text": "Check if the dishwasher is running.",
+    "label": 0
+  },
+  {
+    "text": "Find resources for learning coding online.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the zoo.",
+    "label": 0
+  },
+  {
+    "text": "Where is the first aid kit?",
+    "label": 0
+  },
+  {
+    "text": "Turn up the sound volume.",
+    "label": 0
+  },
+  {
+    "text": "What's the formula for water, H2O?",
+    "label": 0
+  },
+  {
+    "text": "Search for ways to reduce stress.",
+    "label": 0
+  },
+  {
+    "text": "Set the thermostat lower by two degrees.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my graduation.",
+    "label": 0
+  },
+  {
+    "text": "Can you tell me about the different layers of the Earth?",
+    "label": 0
+  },
+  {
+    "text": "Find the latest news about the economy.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to defrost dinner this morning.",
+    "label": 0
+  },
+  {
+    "text": "How many pounds are in a kilogram?",
+    "label": 0
+  },
+  {
+    "text": "Set the ambient sound to crackling fireplace.",
+    "label": 0
+  },
+  {
+    "text": "Play some experimental electronic music.",
+    "label": 0
+  },
+  {
+    "text": "Check my notification settings.",
+    "label": 0
+  },
+  {
+    "text": "Find local co-working spaces.",
+    "label": 0
+  },
+  {
+    "text": "Give me driving directions, avoiding heavy traffic areas.",
+    "label": 0
+  },
+  {
+    "text": "Where is my camera battery charger?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the stereo.",
+    "label": 0
+  },
+  {
+    "text": "What are the ingredients in this dish?",
+    "label": 0
+  },
+  {
+    "text": "Search for beginner exercises for strength training.",
+    "label": 0
+  },
+  {
+    "text": "Set a light pattern for a party.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos of famous landmarks in Europe.",
+    "label": 0
+  },
+  {
+    "text": "Can you find local volunteering opportunities this weekend?",
+    "label": 0
+  },
+  {
+    "text": "Find instructions on building a simple birdhouse.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to get the oil changed in the car soon.",
+    "label": 0
+  },
+  {
+    "text": "How is weather formed?",
+    "label": 0
+  },
+  {
+    "text": "Set the temperature to something comfortable, you know?",
+    "label": 0
+  },
+  {
+    "text": "Play music based on my mood, umm, something chill.",
+    "label": 0
+  },
+  {
+    "text": "Check for messages from this specific contact.",
+    "label": 0
+  },
+  {
+    "text": "Find resources for free online therapy.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions using, uh, the shortest route.",
+    "label": 0
+  },
+  {
+    "text": "Where is the fire extinguisher?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the light and, like, set the thermostat.",
+    "label": 0
+  },
+  {
+    "text": "What is the fastest way to get this task done?",
+    "label": 0
+  },
+  {
+    "text": "Search for popular vacation destinations this summer.",
+    "label": 0
+  },
+  {
+    "text": "Set an alert when the rain starts.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of puppies and kittens.",
+    "label": 0
+  },
+  {
+    "text": "Can you tell me a story, perhaps a short one?",
+    "label": 0
+  },
+  {
+    "text": "Find the nearest veterinarian clinic.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to pick up groceries on my way home.",
+    "label": 0
+  },
+  {
+    "text": "How do airplanes fly, uh, exactly?",
+    "label": 0
+  },
+  {
+    "text": "Set the smart blinds to open automatically at 8 AM.",
+    "label": 0
+  },
+  {
+    "text": "Play my running playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the live sports scores.",
+    "label": 0
+  },
+  {
+    "text": "Find definitions for physics terms.",
+    "label": 0
+  },
+  {
+    "text": "Give me the temperature in both Celsius and Fahrenheit.",
+    "label": 0
+  },
+  {
+    "text": "Where is the warranty information for this appliance?",
+    "label": 0
+  },
+  {
+    "text": "Turn off the fan and, umm, turn on the AC.",
+    "label": 0
+  },
+  {
+    "text": "What does 'photosynthesis' mean again?",
+    "label": 0
+  },
+  {
+    "text": "Search for healthy lunch ideas.",
+    "label": 0
+  },
+  {
+    "text": "Set a reminder based on my location.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos of the ocean.",
+    "label": 0
+  },
+  {
+    "text": "Can you tell me the ingredients for chocolate cake?",
+    "label": 0
+  },
+  {
+    "text": "Find public libraries with online resources.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to pack a jacket for the trip.",
+    "label": 0
+  },
+  {
+    "text": "How does gravity work, you know?",
+    "label": 0
+  },
+  {
+    "text": "Set the kitchen lights to white.",
+    "label": 0
+  },
+  {
+    "text": "Play music for working out.",
+    "label": 0
+  },
+  {
+    "text": "Check the water level in the reservoir.",
+    "label": 0
+  },
+  {
+    "text": "Find articles discussing future technology trends.",
+    "label": 0
+  },
+  {
+    "text": "Give me walking directions to the park from here.",
+    "label": 0
+  },
+  {
+    "text": "Where is my important documents folder?",
+    "label": 0
+  },
+  {
+    "text": "Turn down the screen brightness.",
+    "label": 0
+  },
+  {
+    "text": "What's the latest exchange rate for pounds?",
+    "label": 0
+  },
+  {
+    "text": "Search for tutorials for yoga beginners.",
+    "label": 0
+  },
+  {
+    "text": "Set a daily reminder for gratitude journaling.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my wedding album.",
+    "label": 0
+  },
+  {
+    "text": "Can you find reputable sources for researching historical events?",
+    "label": 0
+  },
+  {
+    "text": "Find vegan restaurant options in the neighborhood.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to buy a birthday gift for my sister next week.",
+    "label": 0
+  },
+  {
+    "text": "How long does it take light to travel from the sun to Earth?",
+    "label": 0
+  },
+  {
+    "text": "Set the alarm volume lower for tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "Play my reading playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check if the main gate is closed and locked.",
+    "label": 0
+  },
+  {
+    "text": "Find cheap hotels for a last-minute trip.",
+    "label": 0
+  },
+  {
+    "text": "Give me the average price of gas today.",
+    "label": 0
+  },
+  {
+    "text": "Where is my tablet stylus?",
+    "label": 0
+  },
+  {
+    "text": "Turn off all device screens in the room.",
+    "label": 0
+  },
+  {
+    "text": "What is the capital of India?",
+    "label": 0
+  },
+  {
+    "text": "Search for ways to save money.",
+    "label": 0
+  },
+  {
+    "text": "Set a reminder to log off from work at 5 PM.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos of desert landscapes.",
+    "label": 0
+  },
+  {
+    "text": "Can you read the temperature out loud every hour?",
+    "label": 0
+  },
+  {
+    "text": "Find walking directions to this restaurant.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to update my computer tomorrow night.",
+    "label": 0
+  },
+  {
+    "text": "How fast does sound travel?",
+    "label": 0
+  },
+  {
+    "text": "Set the light setting to mimic daylight.",
+    "label": 0
+  },
+  {
+    "text": "Play calming instrumental sounds for relaxation.",
+    "label": 0
+  },
+  {
+    "text": "Check if my online order has shipped.",
+    "label": 0
+  },
+  {
+    "text": "Find museums that specialize in natural history.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about astronomy.",
+    "label": 0
+  },
+  {
+    "text": "Where are my glasses?",
+    "label": 0
+  },
+  {
+    "text": "Turn the TV volume up please.",
+    "label": 0
+  },
+  {
+    "text": "What are the steps for changing a tire?",
+    "label": 0
+  },
+  {
+    "text": "Search for information about space travel.",
+    "label": 0
+  },
+  {
+    "text": "Set an appointment reminder for a week from now.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of famous sculptures.",
+    "label": 0
+  },
+  {
+    "text": "Can you play a lullaby for the baby?",
+    "label": 0
+  },
+  {
+    "text": "Find articles explaining quantum mechanics for beginners.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to pay the electric bill.",
+    "label": 0
+  },
+  {
+    "text": "How much water should I drink per day, like?",
+    "label": 0
+  },
+  {
+    "text": "Set the scene to 'Reading'.",
+    "label": 0
+  },
+  {
+    "text": "Play background sounds of a gentle stream.",
+    "label": 0
+  },
+  {
+    "text": "Check if the windows are closed, umm, in the front.",
+    "label": 0
+  },
+  {
+    "text": "Find resources on mindfulness techniques.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the local community center.",
+    "label": 0
+  },
+  {
+    "text": "Where's my work badge?",
+    "label": 0
+  },
+  {
+    "text": "Turn the brightness level down significantly.",
+    "label": 0
+  },
+  {
+    "text": "What's the nearest dry cleaner?",
+    "label": 0
+  },
+  {
+    "text": "Search for top-rated educational apps for toddlers.",
+    "label": 0
+  },
+  {
+    "text": "Set a loud alarm for an urgent reminder.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos of flowers.",
+    "label": 0
+  },
+  {
+    "text": "Can you suggest a recipe based on ingredients I have?",
+    "label": 0
+  },
+  {
+    "text": "Find volunteer opportunities related to the environment.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to charge my watch before bed.",
+    "label": 0
+  },
+  {
+    "text": "How long does it take to drive to the coast?",
+    "label": 0
+  },
+  {
+    "text": "Set the music volume low but audible.",
+    "label": 0
+  },
+  {
+    "text": "Play sounds of a crackling fire.",
+    "label": 0
+  },
+  {
+    "text": "Check the price of gas in the area.",
+    "label": 0
+  },
+  {
+    "text": "Find cheap movie tickets online.",
+    "label": 0
+  },
+  {
+    "text": "Give me instructions for brewing coffee with a Chemex.",
+    "label": 0
+  },
+  {
+    "text": "Where are my headphones?",
+    "label": 0
+  },
+  {
+    "text": "Turn the air purifier on high.",
+    "label": 0
+  },
+  {
+    "text": "What are the seven wonders of the ancient world?",
+    "label": 0
+  },
+  {
+    "text": "Search for reviews for smart thermostats.",
+    "label": 0
+  },
+  {
+    "text": "Set an alert if the front door opens.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from a specific date.",
+    "label": 0
+  },
+  {
+    "text": "Can you find information on local community events next month?",
+    "label": 0
+  },
+  {
+    "text": "Find information about famous scientists.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to clean out the fridge this weekend.",
+    "label": 0
+  },
+  {
+    "text": "How far away is Mars right now?",
+    "label": 0
+  },
+  {
+    "text": "Set the humidity low in the basement.",
+    "label": 0
+  },
+  {
+    "text": "Play my favorites playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the dust levels in the house.",
+    "label": 0
+  },
+  {
+    "text": "Find the closest charging station for my phone.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions using walking and public transit combined.",
+    "label": 0
+  },
+  {
+    "text": "Where is my umbrella?",
+    "label": 0
+  },
+  {
+    "text": "Turn off all notifications except for emergency alerts.",
+    "label": 0
+  },
+  {
+    "text": "What's the freezing point of water?",
+    "label": 0
+  },
+  {
+    "text": "Search for reviews of different types of mattresses.",
+    "label": 0
+  },
+  {
+    "text": "Set a silent timer for fifteen minutes.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos tagged with '#sunset'.",
+    "label": 0
+  },
+  {
+    "text": "Can you spell that word again, slower this time?",
+    "label": 0
+  },
+  {
+    "text": "Find vegan friendly grocery store options.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to backup my files.",
+    "label": 0
+  },
+  {
+    "text": "How do vaccinations work?",
+    "label": 0
+  },
+  {
+    "text": "Set the smart lights to simulate being home.",
+    "label": 0
+  },
+  {
+    "text": "Play relaxing ambient music from the ocean.",
+    "label": 0
+  },
+  {
+    "text": "Check the traffic delay on highway I-95.",
+    "label": 0
+  },
+  {
+    "text": "Find tutorials for drawing basics.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about famous authors.",
+    "label": 0
+  },
+  {
+    "text": "Where did I leave the house key?",
+    "label": 0
+  },
+  {
+    "text": "Turn down the light intensity in the kitchen.",
+    "label": 0
+  },
+  {
+    "text": "What is the boiling point of water at sea level?",
+    "label": 0
+  },
+  {
+    "text": "Search for free online productivity tools.",
+    "label": 0
+  },
+  {
+    "text": "Set a reminder to drink a glass of water hourly.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of deserts at night.",
+    "label": 0
+  },
+  {
+    "text": "Can you tell me about different types of birds of prey?",
+    "label": 0
+  },
+  {
+    "text": "Find dog training classes in the vicinity.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to check my portfolio updates.",
+    "label": 0
+  },
+  {
+    "text": "How does fermentation happen?",
+    "label": 0
+  },
+  {
+    "text": "Set the smart doorbell to silent mode.",
+    "label": 0
+  },
+  {
+    "text": "Play music from a specific artist I like.",
+    "label": 0
+  },
+  {
+    "text": "Check if the lights are off upstairs.",
+    "label": 0
+  },
+  {
+    "text": "Find resources on managing personal finances.",
+    "label": 0
+  },
+  {
+    "text": "Give me instructions on how to change a light bulb.",
+    "label": 0
+  },
+  {
+    "text": "Where's my portable charger?",
+    "label": 0
+  },
+  {
+    "text": "Turn on the fireplace.",
+    "label": 0
+  },
+  {
+    "text": "What is the main function of the human heart?",
+    "label": 0
+  },
+  {
+    "text": "Search for educational games for kids.",
+    "label": 0
+  },
+  {
+    "text": "Set a countdown timer for the next task.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of mountains with snow.",
+    "label": 0
+  },
+  {
+    "text": "Can you find out which restaurants offer curbside pickup?",
+    "label": 0
+  },
+  {
+    "text": "Find reliable sources for international news.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to stretch my legs every 30 minutes while working.",
+    "label": 0
+  },
+  {
+    "text": "How are fossils formed?",
+    "label": 0
+  },
+  {
+    "text": "Set the living room light to dim red for mood.",
+    "label": 0
+  },
+  {
+    "text": "Play my 'Chill Vibes' playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the weather on my destination for tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "Find local bakeries open now.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the museum that avoids rush hour.",
+    "label": 0
+  },
+  {
+    "text": "Where is the closest ATM?",
+    "label": 0
+  },
+  {
+    "text": "Turn the monitor off.",
+    "label": 0
+  },
+  {
+    "text": "What is the name of the current prime minister?",
+    "label": 0
+  },
+  {
+    "text": "Search for low-impact exercise routines.",
+    "label": 0
+  },
+  {
+    "text": "Set a privacy mode where conversations aren't recorded.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my birthday month last year.",
+    "label": 0
+  },
+  {
+    "text": "Can you spell my name for me just to be sure?",
+    "label": 0
+  },
+  {
+    "text": "Find vegan food delivery options near me.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to fill out that form tonight.",
+    "label": 0
+  },
+  {
+    "text": "How does solar power generation work?",
+    "label": 0
+  },
+  {
+    "text": "Set the light automation for mornings.",
+    "label": 0
+  },
+  {
+    "text": "Play some popular acoustic songs.",
+    "label": 0
+  },
+  {
+    "text": "Check my device storage capacity.",
+    "label": 0
+  },
+  {
+    "text": "Find tutorials for learning calligraphy.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the hospital.",
+    "label": 0
+  },
+  {
+    "text": "Where did I put that specific book?",
+    "label": 0
+  },
+  {
+    "text": "Turn the light in the bathroom off.",
+    "label": 0
+  },
+  {
+    "text": "What are the major oceans on Earth?",
+    "label": 0
+  },
+  {
+    "text": "Search for highly-rated podcasts in the self-help category.",
+    "label": 0
+  },
+  {
+    "text": "Set a vibrating alarm for 6:00 AM.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of different dog breeds.",
+    "label": 0
+  },
+  {
+    "text": "Can you find information about stargazing events?",
+    "label": 0
+  },
+  {
+    "text": "Find resources for budgeting and saving money.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to review the report before the meeting.",
+    "label": 0
+  },
+  {
+    "text": "How long is a light-year?",
+    "label": 0
+  },
+  {
+    "text": "Set the noise machine to waterfall sounds.",
+    "label": 0
+  },
+  {
+    "text": "Play my workout motivational playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check my activity data for this morning.",
+    "label": 0
+  },
+  {
+    "text": "Find local repair shops for phones.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about historical figures.",
+    "label": 0
+  },
+  {
+    "text": "Where is my jacket?",
+    "label": 0
+  },
+  {
+    "text": "Turn up the music volume, please.",
+    "label": 0
+  },
+  {
+    "text": "What are the main components of a computer?",
+    "label": 0
+  },
+  {
+    "text": "Search for online cooking classes for beginners.",
+    "label": 0
+  },
+  {
+    "text": "Set a time limit for social media apps.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of historical events.",
+    "label": 0
+  },
+  {
+    "text": "Can you read me some statistics about climate change?",
+    "label": 0
+  },
+  {
+    "text": "Find resources for stress management techniques.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to call the dentist's office.",
+    "label": 0
+  },
+  {
+    "text": "How do rockets get into space?",
+    "label": 0
+  },
+  {
+    "text": "Set the background lighting to match the sunset colors.",
+    "label": 0
+  },
+  {
+    "text": "Play my jazz classics playlist.",
+    "label": 0
+  },
+  {
+    "text": "Check the humidity percentage indoors.",
+    "label": 0
+  },
+  {
+    "text": "Find nearby public transportation stations.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to this museum using transit.",
+    "label": 0
+  },
+  {
+    "text": "Where is my passport?",
+    "label": 0
+  },
+  {
+    "text": "Turn off ambient noise.",
+    "label": 0
+  },
+  {
+    "text": "What is the process of photosynthesis?",
+    "label": 0
+  },
+  {
+    "text": "Search for articles about mental health benefits of exercise.",
+    "label": 0
+  },
+  {
+    "text": "Set a visual alert on my phone for a notification.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from my hiking trip.",
+    "label": 0
+  },
+  {
+    "text": "Can you find nearby public libraries with computer access?",
+    "label": 0
+  },
+  {
+    "text": "Find volunteer opportunities at local schools.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to take out the recycling on Thursday.",
+    "label": 0
+  },
+  {
+    "text": "How does cryptocurrency work?",
+    "label": 0
+  },
+  {
+    "text": "Set the brightness to auto-adjust.",
+    "label": 0
+  },
+  {
+    "text": "Play the sound of falling rain for background noise.",
+    "label": 0
+  },
+  {
+    "text": "Check my recent activity on this app.",
+    "label": 0
+  },
+  {
+    "text": "Find directions to this specific business address.",
+    "label": 0
+  },
+  {
+    "text": "Give me a quick joke, maybe something about animals.",
+    "label": 0
+  },
+  {
+    "text": "Where is my laptop charger?",
+    "label": 0
+  },
+  {
+    "text": "Turn off all the lights downstairs.",
+    "label": 0
+  },
+  {
+    "text": "What is the nearest veterinary office that's open now?",
+    "label": 0
+  },
+  {
+    "text": "Search for recipes using apples and cinnamon.",
+    "label": 0
+  },
+  {
+    "text": "Set a recurring timer for every morning fifteen minutes after my alarm.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of the Great Wall of China.",
+    "label": 0
+  },
+  {
+    "text": "Can you read the latest news from my preferred sources?",
+    "label": 0
+  },
+  {
+    "text": "Find free online resources for learning to play guitar.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to charge my earbuds.",
+    "label": 0
+  },
+  {
+    "text": "How long does it take to charge an electric car?",
+    "label": 0
+  },
+  {
+    "text": "Set the mood lighting to 'romance'.",
+    "label": 0
+  },
+  {
+    "text": "Play the current chart-topping song.",
+    "label": 0
+  },
+  {
+    "text": "Check the stock price for Google.",
+    "label": 0
+  },
+  {
+    "text": "Find museums specializing in art.",
+    "label": 0
+  },
+  {
+    "text": "Give me walking directions to a cafe.",
+    "label": 0
+  },
+  {
+    "text": "Where is the closest train station?",
+    "label": 0
+  },
+  {
+    "text": "Turn up the heat slightly in here.",
+    "label": 0
+  },
+  {
+    "text": "What's the forecast for precipitation today?",
+    "label": 0
+  },
+  {
+    "text": "Search for highly-rated independent bookstores.",
+    "label": 0
+  },
+  {
+    "text": "Set an alert for heavy traffic predicted on my route.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of abstract art.",
+    "label": 0
+  },
+  {
+    "text": "Can you play something relaxing for five minutes?",
+    "label": 0
+  },
+  {
+    "text": "Find free workout videos online.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to check the mail before I leave for the day.",
+    "label": 0
+  },
+  {
+    "text": "How is rain formed?",
+    "label": 0
+  },
+  {
+    "text": "Set the light to green in the gaming room.",
+    "label": 0
+  },
+  {
+    "text": "Play some calm piano music.",
+    "label": 0
+  },
+  {
+    "text": "Check the temperature and humidity outside.",
+    "label": 0
+  },
+  {
+    "text": "Find local businesses that offer recycling services.",
+    "label": 0
+  },
+  {
+    "text": "Give me a difficult trivia question about space.",
+    "label": 0
+  },
+  {
+    "text": "Where did I leave my watch?",
+    "label": 0
+  },
+  {
+    "text": "Turn on all lights downstairs.",
+    "label": 0
+  },
+  {
+    "text": "What is the deepest part of the ocean?",
+    "label": 0
+  },
+  {
+    "text": "Search for online tutorials for photography basics.",
+    "label": 0
+  },
+  {
+    "text": "Set an alarm that vibrates but doesn't ring.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of historical buildings in my town.",
+    "label": 0
+  },
+  {
+    "text": "Can you tell me about the current phases of my workout program?",
+    "label": 0
+  },
+  {
+    "text": "Find dog-friendly trails with scenic views.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to change the batteries in the smoke detector.",
+    "label": 0
+  },
+  {
+    "text": "How long is the coastline of Australia?",
+    "label": 0
+  },
+  {
+    "text": "Set the speaker volume lower, please.",
+    "label": 0
+  },
+  {
+    "text": "Play some relaxing soundscape audio.",
+    "label": 0
+  },
+  {
+    "text": "Check my blood sugar level reading right now.",
+    "label": 0
+  },
+  {
+    "text": "Find cheap flights to California next month.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions to the hardware store using public transit.",
+    "label": 0
+  },
+  {
+    "text": "Where is my USB drive?",
+    "label": 0
+  },
+  {
+    "text": "Turn off all lights upstairs.",
+    "label": 0
+  },
+  {
+    "text": "What is the chemical composition of carbon dioxide?",
+    "label": 0
+  },
+  {
+    "text": "Search for online classes about investing.",
+    "label": 0
+  },
+  {
+    "text": "Set a timed shutoff for the lights.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos tagged as 'beach vacation'.",
+    "label": 0
+  },
+  {
+    "text": "Can you find resources on climate change and its impacts?",
+    "label": 0
+  },
+  {
+    "text": "Find tutorials on repairing electronics.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to lock the doors and windows before leaving.",
+    "label": 0
+  },
+  {
+    "text": "How large is the Pacific Ocean?",
+    "label": 0
+  },
+  {
+    "text": "Set the device display to show battery percentage.",
+    "label": 0
+  },
+  {
+    "text": "Play the top electronic music tracks.",
+    "label": 0
+  },
+  {
+    "text": "Check if the kids' room light is off.",
+    "label": 0
+  },
+  {
+    "text": "Find local bookstores with a wide fiction selection.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about capital cities in Europe.",
+    "label": 0
+  },
+  {
+    "text": "Where are my walking shoes?",
+    "label": 0
+  },
+  {
+    "text": "Turn down the lights in the living room.",
+    "label": 0
+  },
+  {
+    "text": "What's the most common type of star?",
+    "label": 0
+  },
+  {
+    "text": "Search for information on bird watching techniques.",
+    "label": 0
+  },
+  {
+    "text": "Set an hourly water intake reminder.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of constellations.",
+    "label": 0
+  },
+  {
+    "text": "Can you play music by Beethoven?",
+    "label": 0
+  },
+  {
+    "text": "Find local resources for free career counseling.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to take the car for service next week.",
+    "label": 0
+  },
+  {
+    "text": "How is electricity generated?",
+    "label": 0
+  },
+  {
+    "text": "Set the lighting color to reflect my national flag's colors.",
+    "label": 0
+  },
+  {
+    "text": "Play calming background music.",
+    "label": 0
+  },
+  {
+    "text": "Check my screen time usage for today.",
+    "label": 0
+  },
+  {
+    "text": "Find walking paths that are accessible for strollers.",
+    "label": 0
+  },
+  {
+    "text": "Give me trivia about U.S. Presidents.",
+    "label": 0
+  },
+  {
+    "text": "Where is my portable battery?",
+    "label": 0
+  },
+  {
+    "text": "Turn up the volume for notifications.",
+    "label": 0
+  },
+  {
+    "text": "What are the key elements of a healthy diet?",
+    "label": 0
+  },
+  {
+    "text": "Search for articles on sleep hygiene tips.",
+    "label": 0
+  },
+  {
+    "text": "Set a reminder for tomorrow morning to pack.",
+    "label": 0
+  },
+  {
+    "text": "Show me pictures of ancient Egyptian art.",
+    "label": 0
+  },
+  {
+    "text": "Can you explain the concept of photosynthesis simply?",
+    "label": 0
+  },
+  {
+    "text": "Find reputable mechanics in the area.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to take my medication now, please.",
+    "label": 0
+  },
+  {
+    "text": "How does a microwave oven work?",
+    "label": 0
+  },
+  {
+    "text": "Set the smart lights to turn on gradually in the morning.",
+    "label": 0
+  },
+  {
+    "text": "Play the top workout songs from this month.",
+    "label": 0
+  },
+  {
+    "text": "Check the price comparison for this product online.",
+    "label": 0
+  },
+  {
+    "text": "Find restaurants that cater to specific allergies.",
+    "label": 0
+  },
+  {
+    "text": "Give me instructions for baking bread using yeast.",
+    "label": 0
+  },
+  {
+    "text": "Where is the fire escape?",
+    "label": 0
+  },
+  {
+    "text": "Turn off voice feedback.",
+    "label": 0
+  },
+  {
+    "text": "What is the speed limit on this road?",
+    "label": 0
+  },
+  {
+    "text": "Search for online tutorials for learning photoshop.",
+    "label": 0
+  },
+  {
+    "text": "Set a bedtime reminder for 10 PM.",
+    "label": 0
+  },
+  {
+    "text": "Show me photos from the year 2020.",
+    "label": 0
+  },
+  {
+    "text": "Can you read me information about different types of clouds?",
+    "label": 0
+  },
+  {
+    "text": "Find community classes for painting.",
+    "label": 0
+  },
+  {
+    "text": "Remind me to log my dinner tonight.",
+    "label": 0
+  },
+  {
+    "text": "How do volcanoes erupt?",
+    "label": 0
+  },
+  {
+    "text": "Set the smart lock to lock automatically when I leave.",
+    "label": 0
+  },
+  {
+    "text": "Play the current number one hit song.",
+    "label": 0
+  },
+  {
+    "text": "Check if my pet is moving on the home camera feed.",
+    "label": 0
+  },
+  {
+    "text": "Find highly-rated local veterinarians.",
+    "label": 0
+  },
+  {
+    "text": "Give me directions using the transit option that requires the least walking.",
+    "label": 0
+  },
+  {
+    "text": "Where's my work laptop?",
+    "label": 0
+  },
+  {
+    "text": "Turn the audio input off.",
+    "label": 0
+  },
+  {
+    "text": "What's the closest public restroom?",
+    "label": 0
+  }
+]

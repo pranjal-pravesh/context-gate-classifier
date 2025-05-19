@@ -1,0 +1,2662 @@
+[
+  {
+    "text": "Actually, I prefer to go to the gym, um, in the evenings, usually around 7 PM.",
+    "label": 1
+  },
+  {
+    "text": "My daughter Sarah has her soccer practice, you know, on Wednesdays and Fridays after school.",
+    "label": 1
+  },
+  {
+    "text": "Could you remind me that I'm allergic to shellfish, particularly shrimp, when I ask for restaurant recommendations?",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn Japanese, like, maybe an hour a day.",
+    "label": 1
+  },
+  {
+    "text": "Remember to add my brother's birthday, Mark's birthday, which is on June 12th, to the calendar.",
+    "label": 1
+  },
+  {
+    "text": "I think my usual train to work, the 7:45 AM one, is often delayed, so perhaps a backup route.",
+    "label": 1
+  },
+  {
+    "text": "My blood pressure medication needs to be taken, uh, right before breakfast every morning, so set a reminder for that.",
+    "label": 1
+  },
+  {
+    "text": "I usually like my coffee black, but sometimes, you know, I add a little bit of oat milk, depending on my mood.",
+    "label": 1
+  },
+  {
+    "text": "My goal for this year is to, I guess, read at least two books a month.",
+    "label": 1
+  },
+  {
+    "text": "The smart thermostat setting for nighttime should be around 68 degrees, but not any lower, okay?",
+    "label": 1
+  },
+  {
+    "text": "I have that important meeting with, um, Mr. Harrison from accounting, and I think I said something about it being on Tuesday afternoon, but actually, can you check if it's Wednesday instead? That whole week is a blur.",
+    "label": 1
+  },
+  {
+    "text": "We're planning a family vacation to Italy next summer, probably around July.",
+    "label": 1
+  },
+  {
+    "text": "Just so you know, my parents, who live in Florida, might call, and I always try to pick up when they do.",
+    "label": 1
+  },
+  {
+    "text": "I really dislike when the lights are too bright in the evening; I prefer, like, a softer, warmer tone for the lights in the living room especially.",
+    "label": 1
+  },
+  {
+    "text": "My dog Buster needs his walk, um, no later than 6 PM, otherwise he gets a bit, you know, antsy.",
+    "label": 1
+  },
+  {
+    "text": "I’m saving up for a new laptop; my current one, this old Dell, is really starting to, uh, struggle.",
+    "label": 1
+  },
+  {
+    "text": "Please remember my work address is 456 Oak Avenue, not my home address, for navigation.",
+    "label": 1
+  },
+  {
+    "text": "I think I mentioned before that I prefer flights that depart, uh, in the morning if possible, to avoid late arrivals.",
+    "label": 1
+  },
+  {
+    "text": "My favorite author is Neil Gaiman, so, like, if you see any news about him, let me know.",
+    "label": 1
+  },
+  {
+    "text": "The kids' bedtime is usually around 8:30 PM on school nights, maybe 9 PM on weekends.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to renew my driver's license; I think it expires in, um, October, I guess.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting recipes, I try to avoid anything with too much red meat, but chicken or fish is fine.",
+    "label": 1
+  },
+  {
+    "text": "I feel most productive when I listen to, like, instrumental jazz music while I work from home.",
+    "label": 1
+  },
+  {
+    "text": "My car's license plate number is, uh, ABC-123, just in case, like, you need it for parking stuff.",
+    "label": 1
+  },
+  {
+    "text": "We have a family doctor, Dr. Evans, and his office number should be in my contacts somewhere, for emergencies.",
+    "label": 1
+  },
+  {
+    "text": "I actually grew up in Chicago, but, you know, I've been living here for over ten years now.",
+    "label": 1
+  },
+  {
+    "text": "My weekly team meeting is every, um, Monday at 10 AM, and it's a video call, so I need a quiet space.",
+    "label": 1
+  },
+  {
+    "text": "I prefer getting notifications on my smartwatch instead of my phone when I'm, like, in meetings or focused.",
+    "label": 1
+  },
+  {
+    "text": "My son's school project, the one about, uh, volcanoes, is due next Friday, not Thursday, remember that.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit anxious in really large crowds, so maybe suggest less crowded, uh, venues if possible.",
+    "label": 1
+  },
+  {
+    "text": "Remember that my grandmother, bless her heart, she prefers phone calls over text messages, she's a bit old-fashioned.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to drink more water throughout the day, so, like, occasional reminders would be helpful.",
+    "label": 1
+  },
+  {
+    "text": "My emergency contact is my wife, Emily, and her number is, well, it’s saved as 'Wife Mobile'.",
+    "label": 1
+  },
+  {
+    "text": "I have a subscription to that cooking magazine, the, um, 'Bon Appétit' one, so I get new recipes monthly.",
+    "label": 1
+  },
+  {
+    "text": "I’m currently training for a 10k race, so my running schedule is pretty, you know, intense right now.",
+    "label": 1
+  },
+  {
+    "text": "When I order pizza, I almost always get pepperoni, but, like, sometimes I'll add mushrooms too.",
+    "label": 1
+  },
+  {
+    "text": "My office building's main entrance is actually on Pine Street, even though the address is on Maple.",
+    "label": 1
+  },
+  {
+    "text": "I've been meaning to repaint the living room; I was thinking maybe a, um, soft gray color.",
+    "label": 1
+  },
+  {
+    "text": "My daughter is allergic to cats, but, you know, dogs are fine, so if we’re pet-sitting or something.",
+    "label": 1
+  },
+  {
+    "text": "I think I left my favorite blue scarf at Sarah's place last week; I should remember to ask her.",
+    "label": 1
+  },
+  {
+    "text": "My blood type is O-negative, which I guess is, like, the universal donor thing?",
+    "label": 1
+  },
+  {
+    "text": "I am trying to learn meditation for, um, like, ten minutes every morning before I start my day for stress.",
+    "label": 1
+  },
+  {
+    "text": "Remember that the garbage pickup is on Tuesday mornings, so the bins need to be out, like, the night before.",
+    "label": 1
+  },
+  {
+    "text": "My son, Alex, his favorite food is spaghetti with meatballs, he could eat it, you know, every single day.",
+    "label": 1
+  },
+  {
+    "text": "I actually don't drink alcohol, so, um, if we're talking about drink suggestions, keep that in mind.",
+    "label": 1
+  },
+  {
+    "text": "My annual performance review is scheduled for the last week of March, which is, uh, coming up pretty soon.",
+    "label": 1
+  },
+  {
+    "text": "I prefer my calendar reminders to be set, like, an hour before the actual event, just to give me time to prepare.",
+    "label": 1
+  },
+  {
+    "text": "My neighbor, Mr. Henderson, sometimes watches our house when we're away; his number should be handy.",
+    "label": 1
+  },
+  {
+    "text": "I find that taking a short walk after lunch, around 1 PM, really helps me, you know, clear my head.",
+    "label": 1
+  },
+  {
+    "text": "My passport expires next year, probably around August, so I need to get on renewing that, uh, soon.",
+    "label": 1
+  },
+  {
+    "text": "Actually, when I work from home, I prefer to use the upstairs office because it has, like, better natural light.",
+    "label": 1
+  },
+  {
+    "text": "My mother's birthday, it's on the 5th of May, and she loves, you know, those lavender scented candles.",
+    "label": 1
+  },
+  {
+    "text": "I'm planning to start a vegetable garden in the backyard this spring, so, um, any tips on that would be cool.",
+    "label": 1
+  },
+  {
+    "text": "Remember that I like my tea pretty strong, so, like, two tea bags, please.",
+    "label": 1
+  },
+  {
+    "text": "My son needs to be picked up from band practice, um, on Tuesdays at 5:00 PM sharp.",
+    "label": 1
+  },
+  {
+    "text": "I get really bad headaches if I don't have my first coffee by, I guess, 9 AM at the latest.",
+    "label": 1
+  },
+  {
+    "text": "My spouse and I have our wedding anniversary on September 22nd, it’s, you know, a special day for us.",
+    "label": 1
+  },
+  {
+    "text": "I prefer to keep my personal and work calendars separate, so if you're adding an event, um, please ask which one.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of movie is, like, science fiction, especially the ones with, uh, really cool visual effects.",
+    "label": 1
+  },
+  {
+    "text": "The alarm system code is 1-2-3-4, but actually, wait, it's 4-3-2-1. Yeah, that’s the one for the main house.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to reduce my screen time, you know, before bed, so maybe a reminder around 9:30 PM to, like, wind down?",
+    "label": 1
+  },
+  {
+    "text": "My glasses prescription changed recently, so I got new ones from, uh, that place, LensCrafters, last month.",
+    "label": 1
+  },
+  {
+    "text": "I find it really hard to concentrate if there's a lot of, like, background noise, so noise-canceling headphones are a must.",
+    "label": 1
+  },
+  {
+    "text": "Remember to order the dog food, the special hypoallergenic kind, um, before we run out next week.",
+    "label": 1
+  },
+  {
+    "text": "My parents are visiting from out of town the first week of July, so, you know, the guest room needs to be ready.",
+    "label": 1
+  },
+  {
+    "text": "I prefer listening to podcasts, specifically true crime ones, uh, during my commute to work in the mornings.",
+    "label": 1
+  },
+  {
+    "text": "My dental appointment, I think I have one coming up, it's with Dr. Lee, but I'm not sure if it’s this month or next.",
+    "label": 1
+  },
+  {
+    "text": "I always try to set my out-of-office reply before I go on vacation, even for, like, a short trip.",
+    "label": 1
+  },
+  {
+    "text": "My comfort food is definitely macaroni and cheese, the, uh, homemade kind with breadcrumbs on top.",
+    "label": 1
+  },
+  {
+    "text": "I'm thinking of taking a pottery class, maybe on, like, Saturday mornings if I can find one nearby.",
+    "label": 1
+  },
+  {
+    "text": "When you make grocery lists, please remember I'm lactose intolerant, so, um, non-dairy milk and cheese alternatives only.",
+    "label": 1
+  },
+  {
+    "text": "I have this weird habit of checking if the front door is locked, like, three times before I leave the house.",
+    "label": 1
+  },
+  {
+    "text": "My son Alex plays the trumpet, and he needs, uh, new valve oil soon.",
+    "label": 1
+  },
+  {
+    "text": "I generally don't like scary movies, you know, horror films, but thrillers are usually okay, I guess.",
+    "label": 1
+  },
+  {
+    "text": "The route I usually take to avoid traffic on the way to my parents' house is, um, through Elmwood Avenue.",
+    "label": 1
+  },
+  {
+    "text": "My team is working on the 'Project Alpha' deadline which is, I believe, the end of this quarter, so things are busy.",
+    "label": 1
+  },
+  {
+    "text": "I get really motivated to clean when I play, like, upbeat 80s pop music.",
+    "label": 1
+  },
+  {
+    "text": "Please note that my mother-in-law, Susan, is diabetic, so any recipes or treats for her need to be sugar-free.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to remember where I put the warranty for the new, uh, washing machine; it’s important to keep that.",
+    "label": 1
+  },
+  {
+    "text": "My wife prefers dark chocolate, like, at least 70% cacao, not milk chocolate.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring alarm set for 6:15 AM on weekdays, but on weekends I like to, you know, sleep in a bit.",
+    "label": 1
+  },
+  {
+    "text": "My goal is to complete the first draft of my novel, um, by the end of November, so I need to focus.",
+    "label": 1
+  },
+  {
+    "text": "When I fly, I always prefer a window seat, even if it's a, like, short flight, for the view.",
+    "label": 1
+  },
+  {
+    "text": "My car is due for an oil change, I think the sticker said around, uh, 5,000 more miles or, like, three months.",
+    "label": 1
+  },
+  {
+    "text": "I really struggle to wake up if it's still dark, so maybe the smart lights could, you know, gradually brighten the room.",
+    "label": 1
+  },
+  {
+    "text": "Remember my daughter's best friend is named Chloe, and Chloe has a peanut allergy, so that's super important if she's over.",
+    "label": 1
+  },
+  {
+    "text": "I have a doctor's appointment, uh, with a specialist, Dr. Ramirez, on the 15th, but I'm not sure if it’s 15th of May or June. Can you check my calendar from like, three weeks ago?",
+    "label": 1
+  },
+  {
+    "text": "I’m currently learning to play the ukulele, mostly from, like, YouTube tutorials.",
+    "label": 1
+  },
+  {
+    "text": "My work computer’s password is 'Password123!', but wait, no, that’s the old one. It's something much more complex, involves my dog’s name, Buster, and my birth year.",
+    "label": 1
+  },
+  {
+    "text": "When you make a to-do list for me, could you put the most urgent items, like, at the very top?",
+    "label": 1
+  },
+  {
+    "text": "I really don't like it when people are late, so I try to be, um, at least five minutes early for everything.",
+    "label": 1
+  },
+  {
+    "text": "My son gets motion sickness on long car rides, so we need to, you know, remember the Dramamine for our trip to Grandma's.",
+    "label": 1
+  },
+  {
+    "text": "I am thinking of joining a book club; I miss, like, discussing books with other people.",
+    "label": 1
+  },
+  {
+    "text": "My partner's favorite flowers are sunflowers, just, you know, for future reference if I ask for gift ideas.",
+    "label": 1
+  },
+  {
+    "text": "I actually have two sisters, Emily and Jessica, and Emily lives in California, Jessica is, uh, closer, in the next state over.",
+    "label": 1
+  },
+  {
+    "text": "My usual pizza order, from that place, ‘Luigi’s’, is a large thin crust with, um, pepperoni and extra cheese.",
+    "label": 1
+  },
+  {
+    "text": "I've been feeling a bit, you know, rundown lately, so I'm trying to get at least 8 hours of sleep a night.",
+    "label": 1
+  },
+  {
+    "text": "Remember, for the smart home routine 'Movie Night', dim the living room lights to, like, 20% and turn on the soundbar.",
+    "label": 1
+  },
+  {
+    "text": "My current running shoes are pretty worn out, so I should probably start looking for, um, a new pair soon.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy, like, peaceful, quiet mornings with a cup of coffee before the kids wake up.",
+    "label": 1
+  },
+  {
+    "text": "My cousin David is getting married next spring, and the wedding is, I think, in Napa Valley.",
+    "label": 1
+  },
+  {
+    "text": "I need to set a reminder to call the plumber about the, uh, leaky faucet in the upstairs bathroom; it's been dripping for ages.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting podcasts, I prefer ones that are, like, educational or storytelling, not so much comedy.",
+    "label": 1
+  },
+  {
+    "text": "My default browser is Chrome, but I sometimes use Firefox for, um, certain work-related tasks, you know.",
+    "label": 1
+  },
+  {
+    "text": "I am considering a career change, maybe something more, I guess, creative, but I haven't decided yet.",
+    "label": 1
+  },
+  {
+    "text": "My doctor, Dr. Chen, recommended I get my cholesterol checked again in, uh, six months, so that's important.",
+    "label": 1
+  },
+  {
+    "text": "I’m not a huge fan of seafood, generally, except for, like, grilled salmon sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My yoga class is on Thursday evenings at 6:30 PM at the, um, community center down the street.",
+    "label": 1
+  },
+  {
+    "text": "My wife has her book club meeting on the first Tuesday of every month, so I usually handle, you know, dinner on those nights.",
+    "label": 1
+  },
+  {
+    "text": "I prefer when the news summaries focus on, like, world events and science, not so much celebrity gossip.",
+    "label": 1
+  },
+  {
+    "text": "Remember, my usual Starbucks order is a Venti Iced Coffee with, uh, just a splash of almond milk, no sugar.",
+    "label": 1
+  },
+  {
+    "text": "I'm planning to reorganize the garage this weekend, it's a, you know, huge mess in there.",
+    "label": 1
+  },
+  {
+    "text": "My favorite football team is the Packers, so I always try to, um, catch their games if I can.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been thinking I should probably visit my friend Lisa in Denver, maybe, like, sometime in the fall, before it gets too cold there.",
+    "label": 1
+  },
+  {
+    "text": "My current home Wi-Fi password, I think it's 'Sunshine123', or was it 'Sunshine123!' with an exclamation? I should probably write that down.",
+    "label": 1
+  },
+  {
+    "text": "When I cook, I usually prefer to use olive oil, the extra virgin kind, for, um, most things.",
+    "label": 1
+  },
+  {
+    "text": "I have a really important deadline for the 'Phoenix Project' presentation coming up on the, uh, 28th of this month.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit stressed when my schedule is too packed, so I try to leave, like, some buffer time between appointments.",
+    "label": 1
+  },
+  {
+    "text": "My father-in-law, George, is a big history buff, so any historical documentary suggestions would be great for him.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to learn to bake sourdough bread, but my starter, it's a bit, you know, unpredictable at the moment.",
+    "label": 1
+  },
+  {
+    "text": "Remember that my son is allergic to penicillin, which is, like, super important for any medical stuff.",
+    "label": 1
+  },
+  {
+    "text": "I always keep a spare key, um, under the potted plant by the back door, just in case, you know.",
+    "label": 1
+  },
+  {
+    "text": "My preferred news source for local stuff is the 'City Chronicle' website; I find it, I guess, more reliable.",
+    "label": 1
+  },
+  {
+    "text": "I feel a lot better, generally, when I make time for, like, a quick 15-minute meditation session in the afternoon slump.",
+    "label": 1
+  },
+  {
+    "text": "The vet appointment for Buster, the dog, is, uh, I think it’s next Tuesday, not this coming one but the one after, for his annual checkup.",
+    "label": 1
+  },
+  {
+    "text": "I prefer dark mode for all my apps, you know, on my phone and computer; it’s just easier on the eyes.",
+    "label": 1
+  },
+  {
+    "text": "My grandmother's old lasagna recipe, the one with, um, three kinds of cheese, is handwritten in that blue notebook in the kitchen drawer.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to save enough money to, like, put a down payment on a house in the next, uh, maybe three years.",
+    "label": 1
+  },
+  {
+    "text": "When recommending music, I really enjoy female singer-songwriters, like, you know, Joni Mitchell or Brandi Carlile.",
+    "label": 1
+  },
+  {
+    "text": "My car needs its snow tires put on, probably, um, by mid-November before the first big snowfall hits.",
+    "label": 1
+  },
+  {
+    "text": "I have this old vinyl record collection I'm trying to, I guess, catalog; it's mostly classic rock from the 70s.",
+    "label": 1
+  },
+  {
+    "text": "Please remember I prefer using my personal email, the, uh, one with 'jaydoe' at the beginning, for non-work correspondence.",
+    "label": 1
+  },
+  {
+    "text": "I find it very calming to listen to, like, the sound of rain when I'm trying to fall asleep.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, Sarah, wants to start piano lessons; I should look into, um, local teachers for that soon.",
+    "label": 1
+  },
+  {
+    "text": "I have that annual conference call with the European team, and it’s always, like, super early in the morning because of the time difference, I think it was 6 AM my time last year.",
+    "label": 1
+  },
+  {
+    "text": "I'm currently reading a biography of, uh, Marie Curie; she was, you know, an incredible scientist.",
+    "label": 1
+  },
+  {
+    "text": "My regular dry cleaner, the one on Main Street, um, offers same-day service if you drop off by 9 AM.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting restaurants, I really like places with, like, outdoor seating options, especially if the weather's nice.",
+    "label": 1
+  },
+  {
+    "text": "I am allergic to most, uh, artificial fragrances, so I use, like, unscented laundry detergent and soaps.",
+    "label": 1
+  },
+  {
+    "text": "My parents are celebrating their 40th anniversary this year, and we're planning a, you know, big party for them in the summer.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to improve my posture, so, like, reminders to sit up straight while I'm working would be, uh, surprisingly helpful.",
+    "label": 1
+  },
+  {
+    "text": "My son’s best friend, Tom, his mom’s name is Linda, and I need to call her about the sleepover next weekend.",
+    "label": 1
+  },
+  {
+    "text": "I get really, really annoyed by spam calls, so I have most unknown numbers, um, silenced on my phone.",
+    "label": 1
+  },
+  {
+    "text": "The code to the garage door keypad is my old zip code, you know, 90210, but don't tell anyone that, actually, maybe it’s best you forget that detail but remember the garage is there.",
+    "label": 1
+  },
+  {
+    "text": "I'm hoping to volunteer at the animal shelter, maybe, like, once a month on a Saturday.",
+    "label": 1
+  },
+  {
+    "text": "When setting reminders for me, can you make them, um, a little less formal and more, like, conversational? It feels more natural.",
+    "label": 1
+  },
+  {
+    "text": "My brother is a vegetarian, so if he's coming over for dinner, I need, you know, some good meat-free options.",
+    "label": 1
+  },
+  {
+    "text": "I actually collect vintage cameras; I have, like, a small collection of old Polaroids and film cameras.",
+    "label": 1
+  },
+  {
+    "text": "My doctor said I should be taking Vitamin D supplements, especially, um, during the winter months when there's less sun.",
+    "label": 1
+  },
+  {
+    "text": "I feel overwhelmed if I have too many notifications, so I try to, like, clear them out regularly throughout the day.",
+    "label": 1
+  },
+  {
+    "text": "Remember that my gym membership is at 'Fitness First', and their busiest times are usually, you know, right after work.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to finish writing that research paper for my, uh, master's degree by the end of next month; the pressure is on.",
+    "label": 1
+  },
+  {
+    "text": "I don't particularly like action movies that are, like, just explosions and car chases with no real plot, you know?",
+    "label": 1
+  },
+  {
+    "text": "My aunt Clara makes the best apple pie, and I think her secret ingredient is, um, a little bit of nutmeg.",
+    "label": 1
+  },
+  {
+    "text": "I have that important client call, the one with, um, Acme Corp, scheduled for Thursday at 2 PM, and I need to prepare the sales figures beforehand, for sure.",
+    "label": 1
+  },
+  {
+    "text": "I’m currently trying out a new, like, minimalist lifestyle approach, so I’m decluttering a lot.",
+    "label": 1
+  },
+  {
+    "text": "My daughter's school, Hillcrest Elementary, has their parent-teacher conferences, uh, next week, and I need to sign up for a slot.",
+    "label": 1
+  },
+  {
+    "text": "When ordering groceries online, I prefer the delivery window to be, um, between 6 PM and 8 PM if possible, after work.",
+    "label": 1
+  },
+  {
+    "text": "I have a slight allergy to dust mites, so, you know, regular vacuuming and air purifiers are helpful for me.",
+    "label": 1
+  },
+  {
+    "text": "My neighbors, the Johnsons, are going on vacation, and I promised to, like, water their plants while they're gone.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to make a habit of, um, journaling for a few minutes each evening to reflect on the day.",
+    "label": 1
+  },
+  {
+    "text": "My old college roommate, Mike, lives in Austin now, and I was thinking of visiting him, maybe later this year.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit cranky if I skip lunch, so, like, even a small snack around noon makes a big difference for me.",
+    "label": 1
+  },
+  {
+    "text": "Remember my cat, Whiskers, has a vet appointment for his shots, I believe it’s on the 10th, not sure what day, for Whiskers the cat.",
+    "label": 1
+  },
+  {
+    "text": "I'm learning Spanish using that app, Duolingo, and I try to do, um, at least one lesson every single day to keep the streak.",
+    "label": 1
+  },
+  {
+    "text": "My usual work setup involves two monitors and an ergonomic keyboard; it's, you know, much better for my back.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting news articles, I'm more interested in, like, long-form investigative journalism rather than just, uh, quick headlines.",
+    "label": 1
+  },
+  {
+    "text": "I have a specific brand of green tea that I really like, the, um, 'Celestial Seasonings' one with ginseng.",
+    "label": 1
+  },
+  {
+    "text": "I'm hoping to visit all the national parks in my state, you know, over the next few years; it's a big goal.",
+    "label": 1
+  },
+  {
+    "text": "My children's school has a strict no-nuts policy, so any snacks I send with them must be, um, nut-free.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to reduce my carbon footprint, so I'm, like, making an effort to bike to work when the weather's good.",
+    "label": 1
+  },
+  {
+    "text": "My partner, Chris, is a fantastic cook, but his specialty is, I guess, Italian food, especially homemade pasta.",
+    "label": 1
+  },
+  {
+    "text": "I get really energized by listening to, like, electronic dance music when I'm doing chores around the house.",
+    "label": 1
+  },
+  {
+    "text": "Remember to wish my Uncle Frank a happy birthday on August 2nd; he always appreciates, you know, a call.",
+    "label": 1
+  },
+  {
+    "text": "I have my weekly project sync with the marketing team, led by Jessica, every Wednesday morning at 9:30, and it’s pretty important to track progress for that campaign.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to be more mindful of my spending, so I'm, like, tracking all my expenses in a budgeting app these days.",
+    "label": 1
+  },
+  {
+    "text": "My flight to the conference in San Diego, I think it’s Delta flight 456, departs at 8:00 AM on Monday, from terminal B, I’m pretty sure.",
+    "label": 1
+  },
+  {
+    "text": "When it comes to gifts, I generally prefer, um, experiences over, like, material things, you know, concert tickets or something.",
+    "label": 1
+  },
+  {
+    "text": "I have a standing therapy appointment with Dr. Miller on Thursdays at 4 PM, it's virtual, so I need my laptop ready.",
+    "label": 1
+  },
+  {
+    "text": "My friend Sarah, the one who lives in New York, she's a writer, and her first book is, uh, coming out next month.",
+    "label": 1
+  },
+  {
+    "text": "I find it helpful to plan out my meals for the week on, like, Sunday evenings to save time during the week.",
+    "label": 1
+  },
+  {
+    "text": "My current project at work involves a lot of, um, data analysis, so I'm spending a lot of time in Excel, which is, well, Excel.",
+    "label": 1
+  },
+  {
+    "text": "I'm really not a morning person, so I rely heavily on, like, multiple alarms to actually get me out of bed.",
+    "label": 1
+  },
+  {
+    "text": "The name of my dentist is Dr. Patterson, and her office is on, uh, Maple Avenue, I think it’s number 123, near the library.",
+    "label": 1
+  },
+  {
+    "text": "I’m saving up for a new guitar, specifically a, um, Fender Stratocaster, maybe in, like, sunburst finish.",
+    "label": 1
+  },
+  {
+    "text": "Please remember I prefer my news notifications to be silenced between 10 PM and, uh, 7 AM, no interruptions during sleep.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Luna, absolutely hates car rides, so vet visits are always, you know, a bit of an ordeal.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to make more of an effort to call my grandparents, who live in Arizona, at least, um, once a week, probably on Sunday afternoons.",
+    "label": 1
+  },
+  {
+    "text": "My favorite season is autumn, because of the, like, cool weather and the changing leaves, it's just beautiful.",
+    "label": 1
+  },
+  {
+    "text": "I have a dentist appointment next week, or maybe it's the week after, on a Tuesday with Dr. Chen at 10 AM. Actually, I'm pretty sure it's with Dr. Chen but the day and time, that could be mixed up. Can you put a placeholder and I'll confirm the details for Dr. Chen?",
+    "label": 1
+  },
+  {
+    "text": "My family has a reunion planned for the last weekend in July, and it's going to be at, um, Lake Tahoe this year.",
+    "label": 1
+  },
+  {
+    "text": "When making grocery suggestions, remember I'm trying to follow a, like, low-carb diet most of the time.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been having some trouble with my right knee lately, so I should probably, you know, avoid high-impact exercise for a bit.",
+    "label": 1
+  },
+  {
+    "text": "My son's Cub Scout pack meeting is the third Thursday of every month at the, uh, elementary school cafeteria at 7 PM.",
+    "label": 1
+  },
+  {
+    "text": "I prefer reading physical books over e-books; there's just something about, like, holding a real book, you know?",
+    "label": 1
+  },
+  {
+    "text": "My usual commute to the office takes about, um, 45 minutes, but on bad traffic days, it can be, like, over an hour.",
+    "label": 1
+  },
+  {
+    "text": "I have a goal to learn how to make really good croissants from scratch, which is, I guess, pretty ambitious.",
+    "label": 1
+  },
+  {
+    "text": "Remember, my coffee order at the local cafe, 'The Daily Grind', is a medium latte with an extra shot and skim milk.",
+    "label": 1
+  },
+  {
+    "text": "I get very focused when listening to, um, ambient electronic music without lyrics when I'm working on something difficult.",
+    "label": 1
+  },
+  {
+    "text": "My wife’s parents are coming to stay with us for a week, starting next Saturday, the 14th.",
+    "label": 1
+  },
+  {
+    "text": "I actually keep all my important documents, like passports and birth certificates, in the, uh, small fireproof safe in the closet.",
+    "label": 1
+  },
+  {
+    "text": "My brother-in-law, Tom, is a pilot, so his schedule is, you know, all over the place and changes constantly.",
+    "label": 1
+  },
+  {
+    "text": "I have a really bad habit of, um, procrastinating on paperwork, so, like, maybe some gentle nudges would help.",
+    "label": 1
+  },
+  {
+    "text": "I am looking for a new primary care physician because Dr. Smith retired, someone in the downtown area preferably.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting TV shows, I really enjoy British crime dramas, like, you know, 'Sherlock' or 'Luther'.",
+    "label": 1
+  },
+  {
+    "text": "My recycling day is every other Wednesday, and it's the, uh, blue bin for paper and the green one for plastics and glass.",
+    "label": 1
+  },
+  {
+    "text": "I am considering adopting a rescue dog, so I've been looking at, um, the local shelters online lately.",
+    "label": 1
+  },
+  {
+    "text": "My current workout plan involves strength training three times a week, Monday, Wednesday, and Friday, and then cardio on Tuesdays and Thursdays.",
+    "label": 1
+  },
+  {
+    "text": "I feel most creative in the mornings, so I try to schedule, like, any brainstorming or writing tasks for then.",
+    "label": 1
+  },
+  {
+    "text": "Remember, my mother, her name is Joan, has a birthday on April 7th, and she absolutely loves orchids, any color really.",
+    "label": 1
+  },
+  {
+    "text": "My internet service provider is Xfinity, and the router password is, uh, something like 'MySecureWiFi2024', I should probably change that too, now that I think about it.",
+    "label": 1
+  },
+  {
+    "text": "I am training for a marathon, which is, you know, pretty wild for me, so I'm on a strict running and diet plan.",
+    "label": 1
+  },
+  {
+    "text": "I really dislike spicy food that's, like, overwhelmingly hot; mild or medium is generally my limit, you know?",
+    "label": 1
+  },
+  {
+    "text": "My wife, her name is Anna, she takes the 8:15 AM train to her office in the city, and often returns around 6 PM, sometimes later if there are meetings.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to drink less coffee, maybe switch to, um, green tea in the afternoons for a bit of a change.",
+    "label": 1
+  },
+  {
+    "text": "My work schedule requires me to be on call, like, one weekend a month, so I need to keep my phone on then.",
+    "label": 1
+  },
+  {
+    "text": "My kids have swimming lessons at the YMCA on Saturday mornings, from 9 to 10 AM, so it's an early start.",
+    "label": 1
+  },
+  {
+    "text": "I find it really hard to remember people's names sometimes, so if you could, like, subtly help with that, it would be amazing.",
+    "label": 1
+  },
+  {
+    "text": "My next big home improvement project is, I guess, redoing the kitchen countertops, maybe with granite.",
+    "label": 1
+  },
+  {
+    "text": "Please note that I'm trying to avoid sugar in my diet, so if suggesting recipes, focus on, um, naturally sweetened or savory options.",
+    "label": 1
+  },
+  {
+    "text": "I actually used to live in London for a couple of years for work, which was, you know, a really cool experience.",
+    "label": 1
+  },
+  {
+    "text": "My sister’s wedding, it's in Hawaii, so I need to book flights and accommodation for that, probably for the second week of October, if I remember right.",
+    "label": 1
+  },
+  {
+    "text": "I am teaching myself how to code in Python, just as a, like, hobby, using some online courses.",
+    "label": 1
+  },
+  {
+    "text": "My current car lease is up in six months, so I should probably start, um, thinking about what to get next, maybe an EV this time.",
+    "label": 1
+  },
+  {
+    "text": "When providing directions, I prefer routes that avoid, like, major highways during peak rush hour, even if it's a bit longer.",
+    "label": 1
+  },
+  {
+    "text": "I get very antsy if I sit for too long, so reminders to, you know, get up and stretch every hour would be great.",
+    "label": 1
+  },
+  {
+    "text": "My children, Liam and Sophie, their school bus stop is at the corner of Elm and Oak, and they get picked up at 7:50 AM.",
+    "label": 1
+  },
+  {
+    "text": "I am saving for a trip to see the Northern Lights, maybe in, uh, Iceland or Norway, sometime in the next few years.",
+    "label": 1
+  },
+  {
+    "text": "My blood pressure usually runs a little low, according to my doctor, Dr. Miller.",
+    "label": 1
+  },
+  {
+    "text": "I absolutely love Thai food, especially green curry, but it can't be, like, too spicy for me, mild to medium is perfect.",
+    "label": 1
+  },
+  {
+    "text": "The lockbox code for the vacation rental, the one in, um, Miami, is 0-8-1-5, or was it 0-8-5-1? I should check my email confirmation for that Florida trip.",
+    "label": 1
+  },
+  {
+    "text": "I have my guitar lesson with Mr. Davies every Tuesday evening at 7 PM, and I try to practice for, like, at least 30 minutes beforehand.",
+    "label": 1
+  },
+  {
+    "text": "My work laptop is a MacBook Pro, but my personal computer is a, um, Windows desktop that I built myself, you know.",
+    "label": 1
+  },
+  {
+    "text": "I prefer using my reusable grocery bags, so a reminder to, like, grab them before I head to the store would be useful.",
+    "label": 1
+  },
+  {
+    "text": "My family has a tradition of going apple picking every, uh, October at that farm, Wilson's Orchard, out in the country.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to write a daily gratitude journal, just, you know, three things I'm thankful for before bed.",
+    "label": 1
+  },
+  {
+    "text": "My daughter is extremely allergic to bees, so we always carry an EpiPen, especially when we're, like, outdoors or at the park.",
+    "label": 1
+  },
+  {
+    "text": "I am taking an online course in digital marketing, and the final project is due, I think, um, at the end of May, it's pretty involved.",
+    "label": 1
+  },
+  {
+    "text": "I really dislike cilantro; it tastes like soap to me, so please, uh, no cilantro in any recipe suggestions.",
+    "label": 1
+  },
+  {
+    "text": "My parent's anniversary is May 17th, and I always send them flowers, usually from that online place, 'Blooms Today'.",
+    "label": 1
+  },
+  {
+    "text": "My gym, it’s called ‘Planet Fitness’, has those, um, hydro-massage beds that I really like to use after a hard workout.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit flustered by last-minute changes to my schedule, so if something changes, like, please let me know as soon as possible.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of weather is, I guess, when it's cool and sunny, perfect for, you know, a long walk or hike.",
+    "label": 1
+  },
+  {
+    "text": "My friend, Jake, who lives in Seattle, he’s a software developer at, um, Microsoft, I think, or maybe Amazon, one of those big tech companies up there.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to remember the name of that restaurant we liked in, uh, Boston, the Italian one in the North End, I think it started with a 'G'… Giacomo’s? That sounds right.",
+    "label": 1
+  },
+  {
+    "text": "When creating shopping lists, could you categorize items, like, by produce, dairy, pantry, etc.? It helps at the store.",
+    "label": 1
+  },
+  {
+    "text": "My son needs his allergy medication, the Zyrtec, every morning before school, especially during, you know, spring pollen season.",
+    "label": 1
+  },
+  {
+    "text": "I actually don't like watching sports on TV very much, but I enjoy, um, going to live baseball games sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My current phone plan is with Verizon, and I think my contract is up for renewal, uh, in about two months, so I should check for deals.",
+    "label": 1
+  },
+  {
+    "text": "I'm planning to declutter the entire house, like, one room per weekend, starting with the attic, which is the worst.",
+    "label": 1
+  },
+  {
+    "text": "I get a lot of inspiration from listening to, um, podcasts about entrepreneurship and startups while I'm, like, on my commute.",
+    "label": 1
+  },
+  {
+    "text": "Please remember that my father, his name is Bill, is hard of hearing, so you might need to speak up, uh, when he’s around, or I’ll relay.",
+    "label": 1
+  },
+  {
+    "text": "My dream vacation is to, I guess, go on a safari in Africa, maybe to Tanzania or Kenya someday.",
+    "label": 1
+  },
+  {
+    "text": "My mother-in-law has a birthday coming up, it’s on March 20th, and she loves gardening, so maybe a gift certificate to, um, the local nursery?",
+    "label": 1
+  },
+  {
+    "text": "I prefer taking notes by hand during meetings, but then I like to, you know, type them up afterwards to keep them organized digitally.",
+    "label": 1
+  },
+  {
+    "text": "I actually can't stand the taste of licorice, black licorice especially, it’s, uh, just not for me.",
+    "label": 1
+  },
+  {
+    "text": "My wife, Sarah, and I, we usually have our date night on Fridays, we try to go to a new restaurant or, um, see a movie if there’s anything good.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to build a habit of reading for at least 30 minutes before bed, instead of, you know, scrolling on my phone.",
+    "label": 1
+  },
+  {
+    "text": "My team at work uses Slack for most communication, and our project channel is, um, #ProjectX-Updates, just so you know.",
+    "label": 1
+  },
+  {
+    "text": "I have a mild gluten sensitivity, so I try to choose, like, gluten-free options when they're available, but it's not a severe allergy.",
+    "label": 1
+  },
+  {
+    "text": "My parents live about a three-hour drive away, in a town called, uh, Harmony Creek, so we visit them, you know, every couple of months.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy puzzle games, like Sudoku or crosswords, to, I guess, keep my mind sharp in the evenings.",
+    "label": 1
+  },
+  {
+    "text": "Remember to order new furnace filters, the, um, 16x25x1 size, before the start of next month for the HVAC system.",
+    "label": 1
+  },
+  {
+    "text": "I am currently saving up for a new set of golf clubs, as my old ones are, you know, pretty ancient now.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of crowded shopping malls, especially on weekends; I prefer to, like, shop online or at smaller local stores.",
+    "label": 1
+  },
+  {
+    "text": "My kids' pediatrician is Dr. Angela Williams, and her office is over on, um, Oak Street, near the hospital complex there.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit anxious when speaking in public, so if I have a presentation, like, I try to practice a lot beforehand.",
+    "label": 1
+  },
+  {
+    "text": "My flight to Chicago for the, um, conference, that’s United flight UA789, leaves at 9:15 AM on Tuesday from Gate C12, I think, that's what I recall from the booking for the Chicago trip.",
+    "label": 1
+  },
+  {
+    "text": "I'm currently learning watercolor painting; it’s very, you know, relaxing but also kind of tricky to get the hang of the technique.",
+    "label": 1
+  },
+  {
+    "text": "My regular barber, his name is Tony, and his shop is on, uh, First Avenue, but he gets booked up, so I usually call, like, a week in advance.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting takeout, I'm usually in the mood for either, like, Indian food or good quality pizza, those are my go-tos.",
+    "label": 1
+  },
+  {
+    "text": "I have a chronic back issue, so I need to be careful with, um, lifting heavy things, and I do specific stretches daily for it.",
+    "label": 1
+  },
+  {
+    "text": "My cousin, Jenny, she lives in Australia, and we try to video call, like, once a month, usually on a Sunday morning my time because of the, uh, big time difference.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to write in my journal every morning, just, you know, a few quick thoughts or intentions for the day before I get started.",
+    "label": 1
+  },
+  {
+    "text": "My friend Alex is a chef at that new restaurant downtown, ‘The Golden Spoon’, and he said we should, um, try it out soon.",
+    "label": 1
+  },
+  {
+    "text": "I get really overwhelmed by too much clutter, so I'm trying to be better about, like, putting things away immediately.",
+    "label": 1
+  },
+  {
+    "text": "The cat, Simba, needs his thyroid medication twice a day, crushed up in his, um, wet food, once in the morning and once at night, that’s for Simba the cat.",
+    "label": 1
+  },
+  {
+    "text": "I’m teaching myself how to play chess online, and I'm, I guess, getting slowly better, but it’s really hard against, uh, good players.",
+    "label": 1
+  },
+  {
+    "text": "My main work email signature includes my title, which is Senior Project Manager, and my direct phone line, just so people know.",
+    "label": 1
+  },
+  {
+    "text": "When giving me traffic updates for my commute, please account for the, uh, construction that’s always happening on the I-95, it’s a nightmare.",
+    "label": 1
+  },
+  {
+    "text": "I prefer podcasts that are an hour long or more for my commute, like, shorter ones end too quickly.",
+    "label": 1
+  },
+  {
+    "text": "My current big goal is to pay off my student loans, um, within the next five years, so I'm on a pretty tight budget for that reason.",
+    "label": 1
+  },
+  {
+    "text": "My children love going to the science museum, especially the, you know, dinosaur exhibit and the hands-on interactive stuff.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to incorporate more plant-based meals into my diet, so, like, a couple of vegetarian dinners a week would be good to aim for.",
+    "label": 1
+  },
+  {
+    "text": "My partner’s birthday is November 7th, and they really like anything, um, handmade or, I guess, thoughtful and unique gifts.",
+    "label": 1
+  },
+  {
+    "text": "I get a real sense of accomplishment when I manage to, like, fix something around the house myself, like that leaky faucet last week.",
+    "label": 1
+  },
+  {
+    "text": "Remember to wish my best friend, Maria, happy birthday on January 25th; she lives in Spain now, so there’s a time difference for calling.",
+    "label": 1
+  },
+  {
+    "text": "I have my book club meeting, it's the second Wednesday of each month, and this month we are discussing, um, 'The Midnight Library', I believe, I should really finish it.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to learn to knit, and I'm working on a, like, really lopsided scarf at the moment; it's harder than it looks.",
+    "label": 1
+  },
+  {
+    "text": "My dad, his name's Arthur, is recovering from knee surgery, so he's not, you know, very mobile right now and needs some extra help around his house.",
+    "label": 1
+  },
+  {
+    "text": "When making to-do lists for household chores, can you remind me about things like, um, changing the HVAC filter or cleaning the gutters, which I always forget?",
+    "label": 1
+  },
+  {
+    "text": "I actually prefer cloudy days to really sunny ones, especially if I'm, like, trying to get work done at my computer without glare.",
+    "label": 1
+  },
+  {
+    "text": "My kids have dentist appointments with Dr. Albright, I think on the, um, 22nd of next month, both of them, back-to-back in the afternoon.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to go hiking at least once a month, explore some, you know, local trails and get out in nature more often.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of dessert is anything with chocolate and peanut butter, like, that combination is just, uh, unbeatable for me.",
+    "label": 1
+  },
+  {
+    "text": "The security system alarm code for when we're away is, um, 7-8-9-0-Away, but the stay-at-home code is just 7-8-9-0-Stay. Those are for the security panel.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to improve my public speaking skills, so I joined a, like, Toastmasters group that meets, uh, bi-weekly.",
+    "label": 1
+  },
+  {
+    "text": "My sister's dog, a golden retriever named Max, is super friendly but sheds, you know, an incredible amount of fur.",
+    "label": 1
+  },
+  {
+    "text": "I find that listening to classical music, especially Mozart or Bach, helps me to, like, concentrate when I’m studying or writing.",
+    "label": 1
+  },
+  {
+    "text": "Remember to order more coffee beans, the dark roast kind from 'Peet's Coffee', before we completely run out, which is probably, um, next week sometime.",
+    "label": 1
+  },
+  {
+    "text": "My family is planning a ski trip to Colorado in February, and we need to look into, uh, booking a cabin soon.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting recipes, please avoid anything with mushrooms, because my, um, spouse really doesn't like them at all.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit antsy if I haven't exercised for a few days, so I try to do, like, at least a 30-minute workout most days of the week.",
+    "label": 1
+  },
+  {
+    "text": "My old car, the blue Honda Civic, I finally sold it last month, so I don't need insurance reminders for that one anymore.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to make time for creative writing, maybe just, you know, an hour on Saturday and Sunday mornings before everyone else is up.",
+    "label": 1
+  },
+  {
+    "text": "My neighbor, Mrs. Davis, has a key to our house for emergencies, and her number is, uh, saved under 'Neighbor Davis - Emergency'.",
+    "label": 1
+  },
+  {
+    "text": "My son's current obsession is, um, LEGO Star Wars sets, so that's usually a good gift idea for him.",
+    "label": 1
+  },
+  {
+    "text": "I really dislike it when the kitchen counters are cluttered, so I try to, like, clear them off completely before I go to bed.",
+    "label": 1
+  },
+  {
+    "text": "My dentist is Dr. Miller, and her office, I think the appointment reminder said something about it being moved, no wait, that was my other doctor, Dr. Lee, for the eye exam, but Dr. Miller the dentist, yeah, she’s still at the same place, the clinic on Elm Street.",
+    "label": 1
+  },
+  {
+    "text": "I'm planning to paint the spare bedroom, maybe a, um, light blue or a soft green, to make it feel more calming.",
+    "label": 1
+  },
+  {
+    "text": "My gym bag always has, like, a spare t-shirt and a water bottle in it, so I don't forget those essentials.",
+    "label": 1
+  },
+  {
+    "text": "When you set reminders for work tasks, could you also add the, um, project code associated with it if I mention it? That would be helpful for tracking.",
+    "label": 1
+  },
+  {
+    "text": "I get very nostalgic when I hear music from, like, the late 90s; it brings back a lot of, you know, high school memories.",
+    "label": 1
+  },
+  {
+    "text": "My friend David's band, 'The Night Owls', is playing at, uh, The Roxy on Saturday night, and I said I'd try to go.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to eat less processed food, so, like, focusing on whole foods and cooking from scratch more often.",
+    "label": 1
+  },
+  {
+    "text": "Please remember my daughter, Lily, has a severe allergy to tree nuts, especially almonds and walnuts, it’s very serious.",
+    "label": 1
+  },
+  {
+    "text": "I usually keep my car registration and insurance card in the, um, glove compartment, in that little clear pouch.",
+    "label": 1
+  },
+  {
+    "text": "My preferred temperature for the house during the day, when I'm working from home, is around 70 degrees Fahrenheit.",
+    "label": 1
+  },
+  {
+    "text": "I find it incredibly relaxing to spend time, like, just sitting by the ocean and listening to the waves, you know?",
+    "label": 1
+  },
+  {
+    "text": "My wife's flight from her business trip to London, I think it’s BA245, is scheduled to land at 7:30 PM on Friday, at the international terminal, hopefully on time.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to make a concerted effort to remember birthdays better this year, so maybe we can set up, um, advance reminders for family and close friends?",
+    "label": 1
+  },
+  {
+    "text": "My favorite local coffee shop, 'Brew & Bites', has a loyalty card, and I think I get a, like, free coffee after ten purchases.",
+    "label": 1
+  },
+  {
+    "text": "I’m not very good at, um, remembering to take my daily multivitamin, so a reminder around breakfast time would be super.",
+    "label": 1
+  },
+  {
+    "text": "I actually enjoy the challenge of assembling flat-pack furniture, it's like a, you know, giant puzzle for me, sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My parents have a dog, a little terrier mix named Pip, who is, um, surprisingly energetic for his age.",
+    "label": 1
+  },
+  {
+    "text": "I have a habit of misplacing my reading glasses, so I usually keep, like, a spare pair in my office and one by the bed.",
+    "label": 1
+  },
+  {
+    "text": "I’m thinking of taking an online course on photography to, I guess, improve my skills with my DSLR camera.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting movies, I really like, um, character-driven independent films more than, like, big blockbuster action flicks, generally speaking.",
+    "label": 1
+  },
+  {
+    "text": "My son's school play, he's playing a tree, I think, it's on the evening of the 15th, that’s a Thursday, at 7 PM in the school auditorium.",
+    "label": 1
+  },
+  {
+    "text": "I am allergic to penicillin and also sulfa drugs, which is, you know, pretty important medical information to have on hand.",
+    "label": 1
+  },
+  {
+    "text": "My work requires me to occasionally travel to our, um, New York City office for meetings, usually for a couple of days at a time.",
+    "label": 1
+  },
+  {
+    "text": "I feel a lot more organized and, like, less stressed when I plan my upcoming week out on Sunday evenings.",
+    "label": 1
+  },
+  {
+    "text": "My sister-in-law, Beth, is an amazing baker, and she's promised to teach me how to make her famous, uh, chocolate chip cookies.",
+    "label": 1
+  },
+  {
+    "text": "Remember the pharmacy number for 'CVS Pharmacy' on Main Street, because that's where we get, um, most of our prescriptions filled.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to save enough air miles for a trip to, I guess, Japan, maybe next year or the year after; it's a big dream.",
+    "label": 1
+  },
+  {
+    "text": "I really don't like it when apps send too many push notifications; I tend to, like, turn them off for most things if they're not essential.",
+    "label": 1
+  },
+  {
+    "text": "My old address was 123 Willow Creek Drive, but we moved, you know, about five years ago now to our current place on Elm Street.",
+    "label": 1
+  },
+  {
+    "text": "I get pretty bad seasonal allergies in the spring, mostly to, um, tree pollen, so I usually take antihistamines then.",
+    "label": 1
+  },
+  {
+    "text": "My family loves to play board games together, especially on, like, rainy weekends; Catan is a current favorite of ours.",
+    "label": 1
+  },
+  {
+    "text": "My upcoming presentation, the one for the, uh, executive team on the quarterly results, is on Friday at 10 AM, and I need to make sure all the slides are perfect and my notes are ready for the presentation.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to incorporate more strength training into my fitness routine, so I'm looking for, um, some good dumbbell exercises I can do at home.",
+    "label": 1
+  },
+  {
+    "text": "My wife's car, the red SUV, is due for its state inspection, I think by the end of this month, so we need to schedule that soon.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting restaurants, I prefer places that have good, like, vegetarian and vegan options, as some of my friends have those dietary needs.",
+    "label": 1
+  },
+  {
+    "text": "I have a habit of losing my phone in the house, so, like, being able to ask you to find it is actually super helpful for me.",
+    "label": 1
+  },
+  {
+    "text": "My cousin Mark is a professional photographer, and he takes, you know, really amazing landscape photos; his website is worth checking out.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to declutter my email inbox and get to, I guess, 'inbox zero' by the end of this week; it's a big task.",
+    "label": 1
+  },
+  {
+    "text": "I’m not really a fan of sweet breakfast foods, like pancakes or waffles; I prefer, um, savory things like eggs or avocado toast.",
+    "label": 1
+  },
+  {
+    "text": "My parents' anniversary is coming up on June 3rd, and I was thinking of getting them, you know, a gift certificate to their favorite Italian restaurant.",
+    "label": 1
+  },
+  {
+    "text": "I find it really helps my focus if I use the Pomodoro Technique when I'm working on, like, a big or daunting task.",
+    "label": 1
+  },
+  {
+    "text": "My daughter wants to learn to play the guitar, so I should probably look into, um, renting one or finding a good beginner model for her.",
+    "label": 1
+  },
+  {
+    "text": "Remember that our neighbors, the Smiths, have a spare key, and their dog is named Buddy, a friendly lab.",
+    "label": 1
+  },
+  {
+    "text": "My team's project management software is Asana, and I try to, you know, update my tasks there at the end of each day.",
+    "label": 1
+  },
+  {
+    "text": "I’m thinking of starting a new hobby, maybe something like, um, pottery or woodworking, something hands-on and creative.",
+    "label": 1
+  },
+  {
+    "text": "My wife has a severe allergy to cats, but, you know, she's okay with dogs, as long as they're not, like, super shedding types.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring weekly call with my financial advisor, Mr. Davis, every Friday at 11 AM to review my investments.",
+    "label": 1
+  },
+  {
+    "text": "I'm actually terrible at remembering to water the houseplants, so, like, weekly reminders for that would be incredibly useful for their survival.",
+    "label": 1
+  },
+  {
+    "text": "My preferred way to unwind after a stressful day is to, I guess, take a long hot bath with some Epsom salts and, you know, listen to a podcast.",
+    "label": 1
+  },
+  {
+    "text": "My mother's family name was Anderson before she got married, and her ancestors were, um, from Scotland, I believe.",
+    "label": 1
+  },
+  {
+    "text": "I always make a big pot of chili for, like, game day when my favorite football team, the Chiefs, are playing, it's a tradition.",
+    "label": 1
+  },
+  {
+    "text": "My son needs to have his permission slip for the school field trip to the, um, art museum signed and returned by Wednesday, that’s very important.",
+    "label": 1
+  },
+  {
+    "text": "I am currently doing a 30-day yoga challenge, trying to, you know, practice every single day for a month to see how I feel.",
+    "label": 1
+  },
+  {
+    "text": "I’m not a big coffee drinker, actually, but I do enjoy, like, a good cup of herbal tea in the evenings, especially chamomile.",
+    "label": 1
+  },
+  {
+    "text": "My daughter is learning to drive, and she has her driving test scheduled for, uh, the first week of next month, so fingers crossed for her.",
+    "label": 1
+  },
+  {
+    "text": "I have a tendency to forget where I parked my car in, like, big parking lots, so if you can remember the section, that's great.",
+    "label": 1
+  },
+  {
+    "text": "My company offers a discount at 'GoodLife Fitness', so I should probably check out their class schedule, as I'm thinking of joining a gym.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to reduce plastic waste, so I always carry, um, a reusable water bottle and coffee cup with me.",
+    "label": 1
+  },
+  {
+    "text": "My partner's mother, her name is Carol, is coming to visit for a few days starting, I think, um, next Thursday afternoon, so we need to tidy up.",
+    "label": 1
+  },
+  {
+    "text": "I get really excited about, like, trying new international cuisines; I'm always up for an adventure with food.",
+    "label": 1
+  },
+  {
+    "text": "Remember my preferred airline is Delta if there's an option, and my frequent flyer number for them is, uh, 123456789, for booking flights.",
+    "label": 1
+  },
+  {
+    "text": "I am thinking about repainting the kitchen cabinets; they’re looking a bit, you know, tired and dated, maybe a nice white.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Oliver, gets incredibly playful, like, right around dusk, he just goes wild running around the house.",
+    "label": 1
+  },
+  {
+    "text": "I'm supposed to call my insurance agent, Mr. Peterson, about renewing my homeowner's policy, but the letter, um, I think it said I have until the end of the month to do that for the insurance.",
+    "label": 1
+  },
+  {
+    "text": "When making dinner suggestions, I really try to avoid anything that takes, like, more than 45 minutes to cook on weeknights because things are hectic.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring medication reminder, it's for, uh, the Lipitor, and I need to take that with dinner every night, around 6:30 PM or 7 PM.",
+    "label": 1
+  },
+  {
+    "text": "My parents, John and Mary, they live in Arizona, and their phone number is, well, it should be under 'Mom and Dad' in my contacts. We try to call them on Sunday evenings.",
+    "label": 1
+  },
+  {
+    "text": "My goal for this quarter at work is to complete the 'Project Eagle' software update and deploy it by, um, the 15th of next month, it's a tight deadline.",
+    "label": 1
+  },
+  {
+    "text": "I usually prefer quiet, like, instrumental music, maybe classical or ambient, when I'm reading or studying, as lyrics can be distracting for me.",
+    "label": 1
+  },
+  {
+    "text": "The local library's overdue fines are pretty steep, so could you remind me, um, a couple of days before my books are due back?",
+    "label": 1
+  },
+  {
+    "text": "I actually have a degree in history, specifically, you know, European history from the Renaissance period, so I find that stuff fascinating.",
+    "label": 1
+  },
+  {
+    "text": "My car, it's a silver Toyota Camry, the license plate number is, uh, XYZ 789, and I usually park it in spot 3B in the company garage.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to meditate for at least 10 minutes every morning before I check my phone; it helps me, I guess, start the day calmer.",
+    "label": 1
+  },
+  {
+    "text": "I am really not a fan of public speaking, but I have that big presentation next week, the one for the, uh, department heads on Friday, so I need to prepare extra well.",
+    "label": 1
+  },
+  {
+    "text": "My family has a specific pizza place we always order from, 'Antonio's Famous Pizza', and our usual order is one large pepperoni and one medium veggie, no olives on the veggie.",
+    "label": 1
+  },
+  {
+    "text": "I am making an effort to call my grandmother, her name's Eleanor, more often; she lives alone and, you know, really appreciates the calls, probably Tuesday evenings work best.",
+    "label": 1
+  },
+  {
+    "text": "My emergency contact person, well, that’s my spouse, David, and their number is probably listed as 'David - ICE' in my phone, just in case you ever need it for an emergency.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been trying to learn how to make my own pasta from scratch, but so far, it’s been, um, a bit of a sticky mess, you know, but I’m determined to get it right.",
+    "label": 1
+  },
+  {
+    "text": "When you are making any food recommendations for me, please remember I am highly allergic to peanuts and tree nuts, so, like, nothing with any nuts at all, it’s very important.",
+    "label": 1
+  },
+  {
+    "text": "My daughter's piano recital is next Saturday at 2 PM at the community center auditorium, and I promised I'd record it for her.",
+    "label": 1
+  },
+  {
+    "text": "I prefer to listen to audiobooks, actually, rather than read physical books, especially during my commute or when I'm, like, doing chores.",
+    "label": 1
+  },
+  {
+    "text": "My current fitness goal is to be able to run a 5K without stopping by, I guess, the end of next month, so I’m gradually increasing my distance.",
+    "label": 1
+  },
+  {
+    "text": "The dog walker, her name is Maria, she comes every weekday around 11:30 AM to take Buster out, so don't set the alarm for then.",
+    "label": 1
+  },
+  {
+    "text": "I actually really enjoy rainy days; I find the sound of the rain, you know, very soothing and a good excuse to stay inside and read a book.",
+    "label": 1
+  },
+  {
+    "text": "My friend Sarah, who is an artist, is having an exhibition of her paintings at the, um, Downtown Gallery next month, from the 5th to the 15th, and I want to go to the opening night.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to cut down on my caffeine intake after 3 PM, so if I ask for coffee then, maybe gently remind me about that.",
+    "label": 1
+  },
+  {
+    "text": "My son plays soccer, and his team, the 'Blue Comets', has a big tournament the first weekend of June, it's out of town, in Westfield.",
+    "label": 1
+  },
+  {
+    "text": "I find that I am much more productive at work if I take short breaks, like, every hour or so to just step away from the computer.",
+    "label": 1
+  },
+  {
+    "text": "My spouse, their name is Alex, has a really important job interview on Wednesday morning at 10 AM, so we need the house to be quiet then.",
+    "label": 1
+  },
+  {
+    "text": "I get very distracted by social media notifications, so I have most of them turned off on my phone, especially during, um, work hours, you know.",
+    "label": 1
+  },
+  {
+    "text": "My car inspection is due next month, and I think I usually go to that place, 'Quick Lube & Tune', on Elm Street for it; they're pretty fast.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to save $500 by the end of this month for that, uh, weekend trip I'm planning with my college friends to the mountains.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a huge fan of super crowded concerts; I prefer, like, smaller, more intimate venues or outdoor festivals, you know?",
+    "label": 1
+  },
+  {
+    "text": "My grandmother's birthday is on November 10th, and she always requests that I make her my special, um, lemon meringue pie for it.",
+    "label": 1
+  },
+  {
+    "text": "My current computer is getting really old and slow, so I’m thinking of buying a new one, maybe a laptop, around, uh, Black Friday when the sales are on.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been trying to make a habit of going to bed by 10:30 PM on weeknights to make sure I get, like, enough sleep.",
+    "label": 1
+  },
+  {
+    "text": "Remember my neighbor, Mr. Harrison, has a key for emergencies, and his cat’s name is Mittens, a fluffy Persian one.",
+    "label": 1
+  },
+  {
+    "text": "My children's school has a half-day next Wednesday, so I need to remember to, um, pick them up at noon instead of the usual time.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit overwhelmed if my to-do list is too long, so I try to, like, break big tasks down into smaller, more manageable steps.",
+    "label": 1
+  },
+  {
+    "text": "My son is allergic to strawberries, but raspberries and blueberries are fine, so keep that in mind for, uh, fruit salads or desserts.",
+    "label": 1
+  },
+  {
+    "text": "I am learning to play the drums, which is, you know, a lot louder than I expected, so I can only practice when my neighbors are out.",
+    "label": 1
+  },
+  {
+    "text": "My typical morning routine involves, um, a quick workout, then coffee, and then checking my emails before I start my main work tasks.",
+    "label": 1
+  },
+  {
+    "text": "When giving me directions, please avoid the toll roads if possible, as I don't have, like, an electronic toll pass for my car.",
+    "label": 1
+  },
+  {
+    "text": "My parents are planning to visit us from Florida, I think for the Thanksgiving holiday, so we need to start preparing the guest room soon.",
+    "label": 1
+  },
+  {
+    "text": "I'm really trying to drink at least eight glasses of water a day, so, like, setting hourly reminders might actually help me achieve that.",
+    "label": 1
+  },
+  {
+    "text": "My friend Alex, who lives in California, is getting married in September, and I need to RSVP to the wedding by the end of this month.",
+    "label": 1
+  },
+  {
+    "text": "I find it hard to fall asleep if there's any light in the room, so I always use, um, blackout curtains and a sleep mask.",
+    "label": 1
+  },
+  {
+    "text": "My flight to Denver for my cousin's wedding, it's Southwest flight 123, and it leaves at 7 AM on Saturday, and the wedding is at, like, 4 PM the same day, so it’ll be a rush from the airport.",
+    "label": 1
+  },
+  {
+    "text": "My car, it's a blue Ford Focus, license plate DEF-456, I usually park it in the driveway, but sometimes, you know, on the street if the driveway's full.",
+    "label": 1
+  },
+  {
+    "text": "I’m currently reading that book 'Atomic Habits', and I'm trying to, like, apply some of the principles to build better routines in my life.",
+    "label": 1
+  },
+  {
+    "text": "When you set reminders for me about appointments, can you include the, um, address of the location as well? It saves me looking it up.",
+    "label": 1
+  },
+  {
+    "text": "I actually really dislike very sweet desserts; I prefer something more, like, tart or with dark chocolate, not super sugary.",
+    "label": 1
+  },
+  {
+    "text": "My sister, Emily, her birthday is on March 15th, and she's a big fan of, um, scented candles, especially lavender or vanilla ones.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to practice mindfulness meditation for about 15 minutes each morning; I use that app, 'Headspace', for guided sessions, you know.",
+    "label": 1
+  },
+  {
+    "text": "My kids have their annual check-ups with Dr. Peterson at the Children's Clinic, I think next month, but the office was supposed to call to confirm the exact dates, I haven't heard yet.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a huge fan of really early morning meetings, like, before 9 AM, as it takes me a while to, you know, get fully awake and focused.",
+    "label": 1
+  },
+  {
+    "text": "The new project I'm leading at work, it’s codenamed 'Project Starlight', and the main goal is to, um, improve customer engagement on our platform by the end of the year.",
+    "label": 1
+  },
+  {
+    "text": "My emergency vet clinic, 'Paws & Claws Emergency', is about 20 minutes away, and their number should be saved if my dog, Buster, ever needs it urgently.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been meaning to learn how to bake my own bread, maybe start with something simple like, um, a no-knead recipe, because I'm a bit intimidated by yeast.",
+    "label": 1
+  },
+  {
+    "text": "When making grocery lists, could you also add a reminder to check for, like, coupons for those items? I always forget to do that.",
+    "label": 1
+  },
+  {
+    "text": "My father has Type 2 diabetes, so whenever we have family dinners, I try to make sure there are, um, sugar-free dessert options available for him.",
+    "label": 1
+  },
+  {
+    "text": "I usually keep my spare house key, the one for the front door, hidden inside that, uh, fake rock by the porch steps, just so you're aware.",
+    "label": 1
+  },
+  {
+    "text": "I am saving up to buy a new camera lens, specifically a, um, 50mm prime lens, for taking better portraits with my Nikon.",
+    "label": 1
+  },
+  {
+    "text": "My preferred way to de-stress is to go for a long run in the park, listening to, like, an energetic playlist; it really clears my head.",
+    "label": 1
+  },
+  {
+    "text": "My wife, Jessica, her birthday is coming up on December 3rd, and she mentioned wanting, you know, a new pair of noise-canceling headphones.",
+    "label": 1
+  },
+  {
+    "text": "I am learning Italian, and my online class with Signora Rossi is every Thursday evening from 7 to 8:30 PM via Zoom, and I should prepare my homework before then.",
+    "label": 1
+  },
+  {
+    "text": "My son's baseball game, for his team the 'Little League Legends', is this Saturday at 11 AM at the Northwood Park fields, Field B I think it was.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting movies, please note that I can't stand excessive gore; like, I don't mind suspense or thrillers, but not slasher films, okay?",
+    "label": 1
+  },
+  {
+    "text": "I have a bad habit of forgetting my reusable water bottle, so a reminder when I leave the house to, um, grab it from the kitchen counter would be great.",
+    "label": 1
+  },
+  {
+    "text": "My sister, her name's Olivia, lives in London, England, and her youngest child, my nephew Leo, just started school this year.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to drink a green smoothie for breakfast every morning, packed with, you know, spinach and fruit, to get more veggies in.",
+    "label": 1
+  },
+  {
+    "text": "My family is planning a road trip to visit several national parks out west next summer, so I should probably start researching, um, routes and campsites soon.",
+    "label": 1
+  },
+  {
+    "text": "My favorite author for, like, fantasy novels is Brandon Sanderson; I've read almost all of his books, he’s amazing.",
+    "label": 1
+  },
+  {
+    "text": "I get really focused when I listen to film scores, like, the instrumental soundtracks from movies, while I'm doing deep work.",
+    "label": 1
+  },
+  {
+    "text": "Remember, the Wi-Fi password for the guest network is 'WelcomeHome123', with a capital 'W' and 'H', if anyone asks.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to meditate for 20 minutes a day using that mindfulness app, um, the Calm app, usually first thing in the morning or just before bed.",
+    "label": 1
+  },
+  {
+    "text": "My car is a bit old, so it needs regular oil changes, like, every 3,000 miles, and I use the local 'Grease Monkey' for that.",
+    "label": 1
+  },
+  {
+    "text": "I find that taking a quick power nap, maybe just 20 minutes, around 2 PM really helps me, you know, get through the afternoon slump at work.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, Amelia, has a ballet recital next month, on the 12th, at the, um, Civic Auditorium, and we need to get tickets for the family.",
+    "label": 1
+  },
+  {
+    "text": "My allergy to dust is pretty bad, so I need to, like, make sure the air purifier is running in my bedroom, especially at night.",
+    "label": 1
+  },
+  {
+    "text": "I am actually really into board games, especially strategy games like 'Terraforming Mars' or, um, 'Wingspan', if you know those.",
+    "label": 1
+  },
+  {
+    "text": "My brother's dog, a beagle named Cooper, is staying with us next weekend while my brother is, uh, out of town for a conference.",
+    "label": 1
+  },
+  {
+    "text": "My work computer needs to have its VPN connection active when I'm, like, accessing any of the company's secure servers from home.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to plan a surprise birthday party for my partner, Chris, and their birthday is on April 19th, so I need to be, you know, discreet.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting new music, I generally prefer, um, alternative rock from the 90s or, like, indie folk, those are my main genres.",
+    "label": 1
+  },
+  {
+    "text": "My mother-in-law, her name is Patricia, has a gluten intolerance, so any family meals need to have, you know, good gluten-free options available for her.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring appointment for physical therapy for my shoulder every Tuesday and Thursday at 3:00 PM at 'Peak Performance PT'.",
+    "label": 1
+  },
+  {
+    "text": "My son’s favorite superhero is Spider-Man, and his birthday is coming up next month, so maybe, like, a Spider-Man themed cake?",
+    "label": 1
+  },
+  {
+    "text": "I am trying to read more non-fiction this year, especially, um, books about history or science; I feel like I should expand my knowledge there.",
+    "label": 1
+  },
+  {
+    "text": "My current phone is an iPhone 12, but the battery is starting to, you know, drain really quickly, so I might need a replacement soon.",
+    "label": 1
+  },
+  {
+    "text": "My neighbor's cat, Smokey, often comes to visit our yard, and he's, um, a very friendly gray tabby, loves attention.",
+    "label": 1
+  },
+  {
+    "text": "I get really energized after my morning run; I usually go for about, uh, three miles around the park near my house, like, three times a week.",
+    "label": 1
+  },
+  {
+    "text": "Remember the new recycling schedule starts next month, so paper and plastics are now on, um, alternating Wednesdays, not every week like before.",
+    "label": 1
+  },
+  {
+    "text": "I'm currently trying to learn French with that Babbel app, and my goal is to be able to, you know, hold a basic conversation by the end of the year.",
+    "label": 1
+  },
+  {
+    "text": "My wife, her name is Laura, has a conference call every Monday morning at 9 AM with her team in London, so that's a fixed thing.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting restaurants, I really dislike places that are super loud and noisy; I prefer, like, a more relaxed atmosphere where you can actually talk.",
+    "label": 1
+  },
+  {
+    "text": "I have a tendency to misplace my TV remote all the time, so if you could remember, um, that it’s usually either on the couch or the coffee table, that would be a start.",
+    "label": 1
+  },
+  {
+    "text": "My best friend from college, her name is Chloe, is coming to visit from California for a week, starting, I think, uh, next Friday.",
+    "label": 1
+  },
+  {
+    "text": "I'm making an effort to eat breakfast every day, even if it's just something quick like, um, yogurt and granola, because I used to skip it.",
+    "label": 1
+  },
+  {
+    "text": "My flight for the Chicago conference, it's with United, flight number UA456, departing on Tuesday at 8:30 AM from Terminal 2, and I need to remember to check in online the day before, so that’s for Chicago.",
+    "label": 1
+  },
+  {
+    "text": "My parents are coming for dinner next Saturday, and my dad, he's a vegetarian but eats fish, so, like, pescatarian options are good, but Mom eats anything.",
+    "label": 1
+  },
+  {
+    "text": "I have a doctor's appointment for my annual physical with Dr. Evans on May 15th at 2 PM, and the clinic is on, um, Oak Street, the one near the post office, I believe.",
+    "label": 1
+  },
+  {
+    "text": "My goal for this month is to declutter the garage, it's become, you know, a bit of a dumping ground, so I need to dedicate a weekend to that, maybe the last one.",
+    "label": 1
+  },
+  {
+    "text": "I prefer listening to history podcasts, particularly ones about, um, ancient civilizations or World War II, during my long drives or when I'm exercising.",
+    "label": 1
+  },
+  {
+    "text": "My son's allergy to peanuts is quite severe, so we always have to be extremely careful about, like, checking food labels and avoiding cross-contamination at restaurants.",
+    "label": 1
+  },
+  {
+    "text": "My work project, 'Project Neptune', has a major milestone due at the end of next week, so I'll probably be working late a few nights to meet that deadline.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to incorporate more mindful moments into my day, so, like, short breathing exercises or just, you know, paying attention to my surroundings.",
+    "label": 1
+  },
+  {
+    "text": "My wife’s favorite flowers are lilies, specifically stargazer lilies, so that's a good thing to remember for, um, special occasions like her birthday or our anniversary.",
+    "label": 1
+  },
+  {
+    "text": "The alarm code for our home security system is 1-2-3-4 if we're arming it in 'Stay' mode, but if we're arming it in 'Away' mode, it's, um, 4-3-2-1-Star. That’s critical for the house.",
+    "label": 1
+  },
+  {
+    "text": "I'm actually really bad at remembering to take my vitamins in the morning, so a daily reminder, say around 8 AM, for the multivitamin and the Vitamin D would be super helpful for my health.",
+    "label": 1
+  },
+  {
+    "text": "My favorite local bookstore is 'The Book Nook' on Main Street, and they can, like, usually order any book for me if they don't have it in stock, which is great.",
+    "label": 1
+  },
+  {
+    "text": "I am making a conscious effort to drink less soda and more water, so if I ask for drink suggestions, maybe, um, focus on healthier alternatives like sparkling water or iced tea.",
+    "label": 1
+  },
+  {
+    "text": "My sister Sarah is getting married next June, and the wedding is going to be in, uh, Charleston, South Carolina, so we're all really excited about that trip.",
+    "label": 1
+  },
+  {
+    "text": "My current fitness challenge is to do 100 push-ups every day for 30 days, which is, I guess, a lot harder than it sounds, especially at the beginning.",
+    "label": 1
+  },
+  {
+    "text": "When I’m cooking, I usually prefer recipes that use fresh herbs, like basil or cilantro, rather than, um, dried ones, if possible for flavor.",
+    "label": 1
+  },
+  {
+    "text": "My son has a dentist appointment with Dr. Lee at 3 PM next Tuesday, and I need to remember to pick him up from school a bit early that day for it.",
+    "label": 1
+  },
+  {
+    "text": "I get really good ideas for my work projects when I go for a long walk, so I try to schedule those in, like, a couple of times a week, especially when I'm stuck.",
+    "label": 1
+  },
+  {
+    "text": "My favorite podcast for news is 'The Daily' from the New York Times, I listen to it, you know, almost every morning while I'm getting ready for work.",
+    "label": 1
+  },
+  {
+    "text": "Remember the gate code for my parents' community is #5432, but sometimes you have to press the pound key twice if it doesn't, like, register the first time.",
+    "label": 1
+  },
+  {
+    "text": "I'm learning how to play the piano using an app called 'Simply Piano', and I'm currently on, um, Level 3, working on chords.",
+    "label": 1
+  },
+  {
+    "text": "My mother-in-law's flight, her name is Barbara, arrives at 4:30 PM next Thursday on American Airlines, flight AA123 from Dallas, and I need to pick her up from the airport.",
+    "label": 1
+  },
+  {
+    "text": "I am actually not a big fan of seafood, except for, um, maybe grilled shrimp if it's really fresh, but that's about it, so avoid fish mostly.",
+    "label": 1
+  },
+  {
+    "text": "My weekly grocery budget is around $150, so if you could, like, keep that in mind when adding expensive items to the list, that'd be helpful.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Mittens, needs her flea medication on the first of every month, so a recurring reminder for that, specifically for Mittens, would be great so I don't forget.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to read more books by diverse authors this year, so any recommendations from, um, underrepresented voices would be really appreciated.",
+    "label": 1
+  },
+  {
+    "text": "My work schedule for next week is a bit unusual; I have to go in early on Monday, like 7 AM, but then I can leave early on Friday, maybe around 2 PM.",
+    "label": 1
+  },
+  {
+    "text": "I prefer when my music playlists are organized by, I guess, mood or activity, like 'Focus Work' or 'Morning Chill', rather than just by genre.",
+    "label": 1
+  },
+  {
+    "text": "The school's parent-teacher conference for my daughter, Emily, is on the 10th, no wait, the 12th of November, from 4 PM to 6 PM, and I need to sign up for a slot with Mrs. Davis.",
+    "label": 1
+  },
+  {
+    "text": "My current personal project is to digitize all my old family photos, which is, you know, a massive undertaking with boxes and boxes of them.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting local events, I'm usually more interested in, like, outdoor activities, art fairs, or food festivals rather than, um, indoor concerts, unless it's someone specific.",
+    "label": 1
+  },
+  {
+    "text": "My usual coffee order is a large black coffee, but if I'm feeling, um, like a treat, I might get a mocha with whipped cream.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit overwhelmed when I have too many emails in my inbox, so I try to, like, file or delete them as soon as I've dealt with them.",
+    "label": 1
+  },
+  {
+    "text": "My brother, his name is Michael, lives in Denver, and he has two kids, my niece and nephew, named Lily and Tom.",
+    "label": 1
+  },
+  {
+    "text": "I’m making an effort to learn one new recipe each week, something a bit, you know, outside my usual cooking comfort zone to expand my skills.",
+    "label": 1
+  },
+  {
+    "text": "My family doctor is Dr. Chen, and her office moved to that new medical building on, um, Broad Street, suite 205, last year.",
+    "label": 1
+  },
+  {
+    "text": "I am allergic to wool, so I can't wear, like, wool sweaters or scarves; it makes my skin really itchy and red.",
+    "label": 1
+  },
+  {
+    "text": "My friend's baby shower is next Saturday afternoon, the 22nd, at 1 PM at The Tea House downtown, and I need to remember to buy a gift before then.",
+    "label": 1
+  },
+  {
+    "text": "My car, the old green one, it makes a funny noise when I turn left, but not always, so I should probably get that checked out at the mechanic, maybe 'Honest Abe's Auto' next week, because it’s concerning for the green car.",
+    "label": 1
+  },
+  {
+    "text": "I am currently training for a half-marathon, and my long runs are on Saturday mornings; this week it’s, uh, 10 miles around the lake trail.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of reality TV shows, but I do enjoy, like, well-made documentaries, especially nature or history ones, you know?",
+    "label": 1
+  },
+  {
+    "text": "My dog, Luna, has an appointment with the groomer, 'Posh Pups', on Friday at 2:30 PM, and I need to remember to pick her up by 5 PM at the latest.",
+    "label": 1
+  },
+  {
+    "text": "My work laptop's login password, it changes every 90 days, but my current one is something like, um, 'SummerSun!2024', I think I wrote it on a sticky note somewhere, which is not good practice, actually.",
+    "label": 1
+  },
+  {
+    "text": "I've been trying to incorporate more fish into my diet for health reasons, so, like, recipe suggestions for salmon or tuna would be helpful for my meals.",
+    "label": 1
+  },
+  {
+    "text": "When making to-do lists, could you add a reminder for my recurring tasks, like, um, paying the credit card bill on the 15th of each month and taking out the trash on Sunday nights?",
+    "label": 1
+  },
+  {
+    "text": "My parents are visiting from out of state, I think they said they'd arrive around 6 PM on Friday, and they're staying in the, uh, guest room downstairs for the weekend.",
+    "label": 1
+  },
+  {
+    "text": "My preferred news source for international news is the BBC World Service; I find their coverage, I guess, quite comprehensive and, you know, balanced.",
+    "label": 1
+  },
+  {
+    "text": "I'm making a concerted effort to spend less time on my phone, especially in the evenings, so maybe a reminder at 9 PM to, like, put it away and read a book instead would be useful for my goal.",
+    "label": 1
+  },
+  {
+    "text": "My sister's birthday is on July 8th, and she really loves, um, dark chocolate and anything, you know, related to cats; she has three of them.",
+    "label": 1
+  },
+  {
+    "text": "I am currently taking an online course in graphic design, and my next assignment, which is to design a logo, is due, uh, by the end of next week.",
+    "label": 1
+  },
+  {
+    "text": "I get a bit overwhelmed if my house is too messy, so I try to do, like, a quick 15-minute tidy-up every evening before bed.",
+    "label": 1
+  },
+  {
+    "text": "My car's registration needs to be renewed by the end of this month, and I think I can do that online, but I should probably check the DMV website for instructions.",
+    "label": 1
+  },
+  {
+    "text": "I am learning how to make cocktails, just for fun, and my current experiment is trying to perfect, um, a classic Old Fashioned, you know, with good whiskey.",
+    "label": 1
+  },
+  {
+    "text": "My mother has a gluten sensitivity, so if I'm cooking for her, I need to use, like, gluten-free pasta and bread, and check all the labels very carefully for hidden gluten.",
+    "label": 1
+  },
+  {
+    "text": "My son has his eye doctor appointment with Dr. Chang on Monday at 4 PM, and I need to remember to bring his old glasses and the insurance card.",
+    "label": 1
+  },
+  {
+    "text": "I'm not really a morning person, but I find that if I lay out my workout clothes the night before, I'm, like, much more likely to actually exercise when my alarm goes off.",
+    "label": 1
+  },
+  {
+    "text": "My new project at work, 'Operation Uplift', requires me to collaborate closely with the team in our London office, so there will be some early morning calls for that project.",
+    "label": 1
+  },
+  {
+    "text": "I prefer podcasts that are interview-based, especially with, um, authors or scientists, rather than, like, just storytelling ones, for my learning.",
+    "label": 1
+  },
+  {
+    "text": "My flight to Boston is on American, flight 789, departing at 6 AM on Monday morning from Terminal C, and I need to set an alarm for, like, 3:30 AM to get to the airport on time, ugh.",
+    "label": 1
+  },
+  {
+    "text": "I’m really trying to remember to drink more water; I bought a huge water bottle, the, um, one that holds like a gallon, to try and help me track it better.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, her name is Olivia, has her big gymnastics competition next Saturday, and it's at the, uh, main city arena, starting at 9 AM, so it’s an all-day thing.",
+    "label": 1
+  },
+  {
+    "text": "When I’m making travel plans, I always prefer direct flights, even if they're a bit more expensive, just to, you know, avoid the hassle of layovers and connections.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring monthly donation set up for the, um, local animal shelter, 'Happy Paws Rescue', for $25, it comes out on the 15th.",
+    "label": 1
+  },
+  {
+    "text": "My parents live in a different time zone, they're on, uh, Pacific Time, so I need to remember that when I'm calling them, especially in the evenings my time.",
+    "label": 1
+  },
+  {
+    "text": "I'm learning how to cook more Indian dishes, and I just bought a, like, big container of garam masala, so recipe suggestions using that would be cool.",
+    "label": 1
+  },
+  {
+    "text": "I get very easily distracted when I'm trying to work from home, so I usually put my phone on, um, 'Do Not Disturb' mode during focus blocks.",
+    "label": 1
+  },
+  {
+    "text": "My brother is a vegan, so when he visits, all our meals need to be, you know, completely plant-based, no dairy or eggs either, which can be a challenge sometimes.",
+    "label": 1
+  },
+  {
+    "text": "The code for the bike lock is 5-8-2-1, and I usually keep the bike, um, in the garage, or sometimes on the back porch if the garage is full.",
+    "label": 1
+  },
+  {
+    "text": "I am currently saving up for a down payment on a new electric car, hopefully by, I guess, the end of next year, trying to be more environmentally friendly.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of really crowded beaches; I prefer, like, quieter, more secluded spots if I'm going to the coast, you know?",
+    "label": 1
+  },
+  {
+    "text": "My dentist, Dr. Emily Carter, recommended I use a, um, special sensitive toothpaste because my gums have been a bit irritated lately, so add that to the list.",
+    "label": 1
+  },
+  {
+    "text": "My work requires me to be proficient in Excel, so I'm trying to, like, learn more advanced functions like VLOOKUP and pivot tables through online tutorials.",
+    "label": 1
+  },
+  {
+    "text": "I find it really helpful to do a 'brain dump' of all my tasks and thoughts onto paper before I, you know, start planning my day or week; it clears my head.",
+    "label": 1
+  },
+  {
+    "text": "My mother's favorite color is yellow, and her birthday is in, um, April, the 14th to be exact, so maybe something yellow for her gift.",
+    "label": 1
+  },
+  {
+    "text": "I've been feeling a bit, you know, stressed and overwhelmed with work lately, so I'm trying to schedule in more, like, downtime and relaxation activities in the evenings and on weekends to recharge.",
+    "label": 1
+  },
+  {
+    "text": "Remember the cat sitter's name is Maria, and her number is, uh, in my contacts under 'Maria - Cat Sitter'. She knows all about Oliver's routine and his favorite, um, feather toy.",
+    "label": 1
+  },
+  {
+    "text": "I'm attempting to learn how to make sourdough bread, but my starter, which I named 'Dough Exotic', isn't, um, cooperating very well; it’s a bit flat, I guess.",
+    "label": 1
+  },
+  {
+    "text": "My flight for the London conference is British Airways BA246, and it departs next Monday at 9 PM from Terminal 5, and I need to remember to exchange some currency before I go for London.",
+    "label": 1
+  },
+  {
+    "text": "When giving me news updates, I'd prefer to avoid overly sensational or, like, clickbaity headlines if possible, just the facts, you know.",
+    "label": 1
+  },
+  {
+    "text": "My son, Tom, has his big history exam on Friday, the one on, uh, the American Civil War, so he'll probably need some quiet study time this week.",
+    "label": 1
+  },
+  {
+    "text": "I actually prefer to work out in the mornings before work; it just, you know, sets a good tone for the rest of my day, even though it's hard to get up.",
+    "label": 1
+  },
+  {
+    "text": "My current major goal is to pay off my car loan, which has about, um, $5,000 left on it, by the end of this year if I stick to my budget.",
+    "label": 1
+  },
+  {
+    "text": "I get a lot of headaches if I look at a screen for too long without breaks, so, like, the 20-20-20 rule reminders would be really helpful when I’m on my computer.",
+    "label": 1
+  },
+  {
+    "text": "My sister, Jessica, and her husband, Mark, are expecting their first baby in, uh, August, so we're all really excited for them and need to get a gift.",
+    "label": 1
+  },
+  {
+    "text": "I am making an effort to choose reusable options whenever possible, like, um, cloth napkins instead of paper, and bringing my own coffee cup to cafes.",
+    "label": 1
+  },
+  {
+    "text": "My parents' wedding anniversary is on June 10th, and this year is their, I think, 35th, so we should probably plan something nice for them.",
+    "label": 1
+  },
+  {
+    "text": "I find that classical music, specifically solo piano pieces by Chopin, really helps me to, um, concentrate when I am trying to write or do creative work.",
+    "label": 1
+  },
+  {
+    "text": "The spare key for the shed is hidden, um, under the large gnome statue in the garden, the one with the red hat, just in case it's needed.",
+    "label": 1
+  },
+  {
+    "text": "I am currently reading 'Sapiens' by Yuval Noah Harari, and it's, you know, making me think a lot about human history in a different way.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a huge fan of movies with, like, a lot of jump scares; I prefer suspense that builds slowly rather than, um, just startling moments, you know?",
+    "label": 1
+  },
+  {
+    "text": "My son’s school carnival is next Friday evening from 6 to 9 PM, and I volunteered to, um, help out at the bake sale booth for an hour.",
+    "label": 1
+  },
+  {
+    "text": "I am taking a photography course online, and this week's assignment is on, uh, mastering landscape composition, so I need to find a good spot to practice.",
+    "label": 1
+  },
+  {
+    "text": "My gym is 'Fitness World' and they have, um, Zumba classes on Tuesday and Thursday evenings that I really enjoy when I can make it there.",
+    "label": 1
+  },
+  {
+    "text": "My usual route to my parents’ house can get really backed up on Sunday afternoons, so I should try to, like, leave earlier or find an alternative way home next time.",
+    "label": 1
+  },
+  {
+    "text": "My friend Maria, the one who works as a graphic designer, helped me design my new, uh, business cards, and they look great.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to make sure I get at least 7 hours of sleep each night, so setting a, um, 'wind down' reminder about an hour before my target bedtime of 11 PM would be useful.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, her name is Chloe, is allergic to dairy, so all her snacks and meals need to be, you know, completely dairy-free, which means checking labels a lot.",
+    "label": 1
+  },
+  {
+    "text": "I actually prefer tea over coffee, especially, um, Earl Grey or English Breakfast tea, with just a little bit of milk and no sugar for me.",
+    "label": 1
+  },
+  {
+    "text": "My upcoming work trip is to, um, Seattle for three days, from next Monday to Wednesday, and I need to book my hotel room at The Maxwell Hotel near the conference center.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more present when I'm with my family, so, like, making a conscious effort to put my phone away during dinner time and, you know, family activities.",
+    "label": 1
+  },
+  {
+    "text": "My car's warranty, I think it expires at 60,000 miles, and I'm getting close to that, so I should probably get any, uh, potential issues checked out soon before it runs out.",
+    "label": 1
+  },
+  {
+    "text": "I get really motivated by creating vision boards for my goals; I have one for my, um, career aspirations and another for, like, personal development and travel.",
+    "label": 1
+  },
+  {
+    "text": "My old college roommate, Dave, he’s getting married in, uh, Austin, Texas, next May, and I need to remember to RSVP by March, he sent the invite last week.",
+    "label": 1
+  },
+  {
+    "text": "When adding items to my shopping list, can you remind me to check if we have, um, any coupons for those particular brands? I often collect them but then forget to use them.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Jasper, is a very picky eater, and he only likes the, uh, salmon-flavored wet food from that specific brand, 'Fancy Feast', the little cans.",
+    "label": 1
+  },
+  {
+    "text": "I’m making an effort to schedule short, like, 10-minute walking breaks throughout my workday, especially when I’m working from home and sitting a lot.",
+    "label": 1
+  },
+  {
+    "text": "My parents' address is 789 Blossom Lane, in, um, Sunnyvale, California, and their home phone number ends in 1234, just for quick reference.",
+    "label": 1
+  },
+  {
+    "text": "I’m currently saving up to renovate our main bathroom; it’s very, you know, outdated and needs a complete overhaul, new tiles, new shower, the works.",
+    "label": 1
+  },
+  {
+    "text": "I’m not a big fan of extremely hot weather; I much prefer, like, spring or fall temperatures, where it's cool enough for a light jacket.",
+    "label": 1
+  },
+  {
+    "text": "My best friend, Lisa, her birthday is February 14th, Valentine's Day, which is easy to remember, and she loves anything, um, dark purple or amethyst.",
+    "label": 1
+  },
+  {
+    "text": "My usual vet is Dr. Anderson at the 'Caring Paws Clinic', and I think Buster, my dog, is due for his annual heartworm test, probably around, um, next month or so, I should call.",
+    "label": 1
+  },
+  {
+    "text": "I have a habit of leaving lights on in empty rooms, so if you could, like, remind me to do a quick check before I leave the house, that would actually save some energy.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn more about investing in the stock market, so I've been reading a few, um, beginner's guides and listening to podcasts on personal finance.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, her name is Maya, has a big science fair project due in three weeks, and her topic is, um, renewable energy sources, specifically solar power, so we need to get supplies for that.",
+    "label": 1
+  },
+  {
+    "text": "When I'm traveling, I always prefer hotels that have a, you know, decent gym facility, as I try to stick to my workout routine even when I'm away from home.",
+    "label": 1
+  },
+  {
+    "text": "I get very easily sidetracked by online articles, so if I'm trying to do focused work, maybe, um, you could help me block distracting websites for a set amount of time?",
+    "label": 1
+  },
+  {
+    "text": "My family doctor is Dr. Peterson, and my insurance provider is Blue Cross Blue Shield, plan number XYZ12345, just in case I need that info quickly.",
+    "label": 1
+  },
+  {
+    "text": "I'm aiming to read at least one classic novel each quarter this year; I just finished 'Pride and Prejudice', and I'm trying to decide what's next.",
+    "label": 1
+  },
+  {
+    "text": "My car, the white minivan, has a car seat for my youngest, Liam, in the back on the passenger side, and the other car seat is for Sophie behind the driver.",
+    "label": 1
+  },
+  {
+    "text": "I actually quite enjoy cooking, especially on weekends when I have more time to, like, experiment with new recipes and techniques from different cuisines.",
+    "label": 1
+  },
+  {
+    "text": "My cousin, David, he's a musician, and his band, 'The Lunar Tides', plays at that local bar, 'The Stag and Hound', every first Friday of the month, I should try to catch a show.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to be better about meal prepping on Sundays, so I have, you know, healthy lunches ready for the work week and don't resort to takeout.",
+    "label": 1
+  },
+  {
+    "text": "My emergency contact, besides my spouse, is my sister, Kate, and her number is in my phone under 'Kate - Sister ICE'. She lives about an hour away.",
+    "label": 1
+  },
+  {
+    "text": "I am not a fan of very sweet wines; I much prefer, like, dry reds or crisp, dry white wines like Sauvignon Blanc if I'm having wine.",
+    "label": 1
+  },
+  {
+    "text": "My son's school, that's Jefferson Elementary, has a bake sale fundraiser next Saturday morning, and I promised I'd bake some, um, chocolate chip cookies for it.",
+    "label": 1
+  },
+  {
+    "text": "My work uses Microsoft Teams for all internal video calls and chat, and our main project group there is called 'Q3 Initiatives', just for context.",
+    "label": 1
+  },
+  {
+    "text": "I get really good sleep when I use my, um, weighted blanket, especially if I'm feeling a bit anxious or stressed out before bed.",
+    "label": 1
+  },
+  {
+    "text": "My flight for the Dallas conference is next month, I think it's on the 10th with American, flight AA456, and I need to remember to book my airport parking for the Dallas trip as well, can you note that with the flight detail for Dallas?",
+    "label": 1
+  },
+  {
+    "text": "I'm currently re-watching that old TV show 'Friends' for, like, the fifth time; it's just, you know, comforting background noise sometimes.",
+    "label": 1
+  },
+  {
+    "text": "When suggesting activities for the weekend, I usually prefer something, um, low-key and relaxing, like a walk in nature or visiting a quiet museum, rather than, like, big parties.",
+    "label": 1
+  },
+  {
+    "text": "My blood pressure has been a little high lately, so Dr. Lee advised me to, um, cut back on sodium and try to get more exercise, like regular walks.",
+    "label": 1
+  },
+  {
+    "text": "My father's birthday is September 8th, and he's a huge fan of, uh, spy novels, especially anything by John le Carré, so that’s a good gift idea.",
+    "label": 1
+  },
+  {
+    "text": "I'm making a conscious effort to, like, put my phone away for at least an hour before I go to sleep, to help my brain wind down, you know?",
+    "label": 1
+  },
+  {
+    "text": "My sister's dog, Cooper, a little terrier, he needs to take a special pill for his allergies every morning, crushed up in his food, so if I’m dog-sitting that’s key for Cooper.",
+    "label": 1
+  },
+  {
+    "text": "I am trying to learn Spanish, and I have a conversation partner, Maria, who I meet with via Zoom every Wednesday evening from 6 to 7 PM to practice.",
+    "label": 1
+  },
+  {
+    "text": "My team at work, we have our weekly status update meeting every Monday at 11 AM, and it usually lasts about, um, an hour, sometimes a bit longer if there's a lot to discuss.",
+    "label": 1
+  },
+  {
+    "text": "I actually quite like the sound of thunderstorms, as long as I'm, you know, safely inside; I find it kind of cozy and dramatic.",
+    "label": 1
+  },
+  {
+    "text": "The pharmacy we use is 'Walgreens' on the corner of Main and Oak, and our insurance plan is, um, Aetna PPO, that's usually where we pick up prescriptions.",
+    "label": 1
+  },
+  {
+    "text": "I am saving up for a trip to Italy next year, hopefully in the spring, and my main goal is to see, um, Rome and Florence, maybe Venice if there's time.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of really bitter flavors, like, um, black coffee without anything in it or very hoppy IPA beers; they're just not my preference.",
+    "label": 1
+  },
+  {
+    "text": "My vet, Dr. Evans at 'Animal Care Clinic', said Buster needs to lose a few pounds, so we're trying to, like, cut back on his treats and increase his walks slightly.",
+    "label": 1
+  },
+  {
+    "text": "My work requires me to travel internationally about, uh, once a quarter, usually to our offices in either London or Frankfurt, so my passport needs to be current.",
+    "label": 1
+  },
+  {
+    "text": "I find it incredibly helpful to use a whiteboard to, you know, map out complex projects or ideas; it just helps me visualize things better than typing.",
+    "label": 1
+  },
+  {
+    "text": "My mother's favorite restaurant for special occasions is 'The Ivy Room' downtown; they have amazing, um, seafood and pasta dishes that she loves.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been feeling a bit more forgetful lately, so if you could help me remember things like where I put my keys, that would be, like, a lifesaver. The keys were last on the kitchen counter, I think, maybe with the mail, my blue keychain, but they might have moved when I was getting ready.",
+    "label": 1
+  },
+  {
+    "text": "Remember the kids have their dental cleanings next month, Lily is on the 15th at 2 PM, and Tom is on the 16th at 10 AM, both with Dr. Albright, that’s the dentist at 'Happy Smiles'.",
+    "label": 1
+  },
+  {
+    "text": "I'm currently trying out a ketogenic diet, so recipe suggestions should be, um, very low carb, high fat, and moderate protein if you're looking for food ideas for me.",
+    "label": 1
+  },
+  {
+    "text": "My flight for the conference in Austin, it's American Airlines AA234, and it departs at 7:30 AM next Tuesday from Terminal B, Gate 17, and I need to remember to pack my presentation clicker for that Austin conference.",
+    "label": 1
+  },
+  {
+    "text": "When making restaurant recommendations, please note my partner is vegetarian, but not vegan, so, like, cheese and eggs are fine, but absolutely no meat or fish for them.",
+    "label": 1
+  },
+  {
+    "text": "My son's soccer team, the 'Dragons', practices every Tuesday and Thursday from 4:30 to 6:00 PM at Willow Creek Park, and their coach is Mr. Henderson.",
+    "label": 1
+  },
+  {
+    "text": "I'm making a real effort to disconnect from work emails after 7 PM on weeknights to, you know, maintain a better work-life balance and spend time with family.",
+    "label": 1
+  },
+  {
+    "text": "My best friend's birthday is coming up, her name's Olivia, and it’s on May 5th, and she absolutely loves, um, handmade pottery and anything lavender scented, good gift ideas.",
+    "label": 1
+  },
+  {
+    "text": "The cat, Shadow, he needs his special kidney diet food, the one from the vet, and he gets, like, half a can in the morning and half a can at night, it's prescription food for Shadow.",
+    "label": 1
+  },
+  {
+    "text": "I'm learning how to play the guitar using Fender Play, and my goal is to be able to play, I guess, a few simple songs by the end of the summer for a campfire.",
+    "label": 1
+  },
+  {
+    "text": "My usual alarm time is 6:30 AM on weekdays, but I often hit snooze, like, two or three times, so maybe a more insistent alarm sound would help me get up.",
+    "label": 1
+  },
+  {
+    "text": "I actually prefer watching documentaries over, um, fictional movies most of the time; I just find real life stories, you know, more compelling and interesting.",
+    "label": 1
+  },
+  {
+    "text": "My annual eye exam with Dr. Lee is scheduled for next month, on the 20th at 11 AM, and I need to remember to bring my current glasses and contact lens prescription.",
+    "label": 1
+  },
+  {
+    "text": "I am making an effort to volunteer at the local food bank, 'Community Harvest', at least once a month on a Saturday morning to give back, you know.",
+    "label": 1
+  },
+  {
+    "text": "My kids' school picture day is next Thursday, and they both need to wear their, um, nice blue shirts for that, the matching ones if possible.",
+    "label": 1
+  },
+  {
+    "text": "I get really inspired by reading biographies of successful people, so if you have any recommendations for, like, entrepreneurs or artists, I'd love to hear them.",
+    "label": 1
+  },
+  {
+    "text": "My car, the old red pickup truck, it’s got a sentimental value, so even though it's, um, seen better days, I try to keep it running; its inspection is due in November.",
+    "label": 1
+  },
+  {
+    "text": "My flight back from the New York business trip is next Friday evening, I think it’s JetBlue flight 567, and it’s supposed to arrive around 10 PM, which is pretty late.",
+    "label": 1
+  },
+  {
+    "text": "My blood pressure, um, it tends to be a bit on the lower side, so Dr. Anya Sharma, my GP, told me to make sure I stay, you know, well-hydrated, especially in warmer weather.",
+    "label": 1
+  },
+  {
+    "text": "My anniversary with my partner, Mark, is on October 12th, and this year it'll be, I think, um, our seventh year together, which feels like a big one.",
+    "label": 1
+  },
+  {
+    "text": "I’m really trying to learn how to make authentic Italian pizza at home, with the, you know, thin crust and fresh mozzarella, so I'm researching dough recipes.",
+    "label": 1
+  },
+  {
+    "text": "When making grocery lists, can you also remind me to bring those reusable produce bags? I’m trying to cut down on, like, single-use plastic for vegetables.",
+    "label": 1
+  },
+  {
+    "text": "My daughter has her school concert next week, I think it’s Wednesday night, no, actually, I’m pretty sure I saw the email, it's Thursday evening at 7 PM for the concert at the school hall, for Maya’s school concert.",
+    "label": 1
+  },
+  {
+    "text": "I am attempting to do a 'digital detox' one day per weekend, usually Saturdays, where I try to, you know, completely stay off my phone and computer to recharge.",
+    "label": 1
+  },
+  {
+    "text": "My current project at work is a big software migration to a new cloud platform, and the deadline is the end of this quarter, so, like, no pressure at all, right?",
+    "label": 1
+  },
+  {
+    "text": "I find that starting my workday by tackling the most difficult or, um, least enjoyable task first actually makes the rest of the day feel much easier, so maybe that's a good strategy.",
+    "label": 1
+  },
+  {
+    "text": "My dog, a golden retriever named Bailey, needs to have his nails trimmed about once a month, and he absolutely hates it, so it's always a bit of a struggle for us.",
+    "label": 1
+  },
+  {
+    "text": "My family is planning a trip to Disney World next year, probably around, uh, spring break, and the kids, Emily and Tom, are already, you know, incredibly excited about it.",
+    "label": 1
+  },
+  {
+    "text": "I actually prefer savory snacks over sweet ones, so if I'm looking for a treat, I'd rather have, like, chips and salsa or some cheese and crackers.",
+    "label": 1
+  },
+  {
+    "text": "My yearly subscription to that streaming service, um, 'StreamFlix', is auto-renewing next month, and I should probably decide if I want to keep it or cancel.",
+    "label": 1
+  },
+  {
+    "text": "My old friend from high school, Chris, is visiting from out of town next weekend, and we're planning to, um, go hiking up at Bear Mountain if the weather is good.",
+    "label": 1
+  },
+  {
+    "text": "I am learning to use Adobe Photoshop for, like, photo editing, mostly through online tutorials, but some of the tools are still pretty confusing to me, you know.",
+    "label": 1
+  },
+  {
+    "text": "My father-in-law, his name is George, is diabetic, so if he's coming for dinner, I need to make sure we have, um, sugar-free dessert options and count carbs for him.",
+    "label": 1
+  },
+  {
+    "text": "My work password policy requires me to change it every, um, 60 days, and it has to be, like, super complex with numbers, symbols, and mixed case letters, so it’s hard to remember.",
+    "label": 1
+  },
+  {
+    "text": "I'm really not a fan of super crowded restaurants where you can't hear yourself think; I prefer places with a, you know, more relaxed and quiet ambiance for conversation.",
+    "label": 1
+  },
+  {
+    "text": "My son's Cub Scout troop, Pack 72, has their annual Pinewood Derby race next month, and he's really excited about, um, designing and building his car for it.",
+    "label": 1
+  },
+  {
+    "text": "My emergency contact for work is my wife, Sarah, and her mobile number is 555-123-4567, that’s the most important one for work emergencies for Sarah.",
+    "label": 1
+  },
+  {
+    "text": "I have that really important quarterly budget review meeting with Mr. Henderson, the CFO, and my entire team, it's scheduled for next Thursday at 10 AM in the main conference room, so I need my presentation finalized by then.",
+    "label": 1
+  },
+  {
+    "text": "I am making a concerted effort to improve my sleep hygiene, so that means, like, no screens in the bedroom and trying to go to bed and wake up around the same time every day, even on weekends, to regulate my cycle.",
+    "label": 1
+  },
+  {
+    "text": "My parents, they live up in Vermont, and they have that old farmhouse, and the phone number there is 802-555-9876, but, you know, cell service is spotty so email is better for quick things sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My current goal is to learn how to make really good sourdough bread from scratch, including, um, cultivating my own starter, which I’ve named 'Doughbi Wan Kenobi', because I am that kind of person.",
+    "label": 1
+  },
+  {
+    "text": "I prefer my news notifications to be very minimal, like, only for breaking news from my top three trusted sources – The New York Times, BBC News, and maybe Reuters – not for every little update, it's too much.",
+    "label": 1
+  },
+  {
+    "text": "The alarm system for the house, the code is 4-8-1-5-1-6 if you are setting it to away, but for stay mode it's just the first four, 4-8-1-5, and you have to press the 'Stay' button twice. Actually, no, it’s Pound then the code for Stay. You got that for the house alarm, the Away and the Stay mode code differences and sequence?",
+    "label": 1
+  },
+  {
+    "text": "My cat, Jasper, he's a tuxedo cat, needs his annual vet check-up and vaccinations next month, probably around the 15th, with Dr. Evans at the 'Kind Vet Clinic', and I should book that soon for Jasper the cat.",
+    "label": 1
+  },
+  {
+    "text": "I'm actually trying to learn coding, specifically Python, through that online platform, um, Codecademy, and I aim for at least 30 minutes of practice each evening after the kids are in bed, so like 9 PM for Python practice.",
+    "label": 1
+  },
+  {
+    "text": "My wife's car, it's the blue Subaru Forester, license plate GHI-789, she usually parks it in the garage on the right side, and I park my sedan on the left, usually, unless she gets home first with the Subaru.",
+    "label": 1
+  },
+  {
+    "text": "I find it incredibly difficult to focus if there's, like, a lot of background chatter, so when I work in the office, I usually have my noise-canceling headphones on, listening to white noise or ambient tracks, which really helps my concentration levels for work.",
+    "label": 1
+  },
+  {
+    "text": "My sister, her name is Olivia, and her husband, Tom, are having a baby, their first one, and the due date is, I think, um, late November, around Thanksgiving, so that's exciting news for the family, Olivia and Tom's baby.",
+    "label": 1
+  },
+  {
+    "text": "I am currently saving up for a trip to Southeast Asia next year, aiming for Thailand and Vietnam, probably for, like, three weeks in March or April to avoid the monsoon season if possible for that Southeast Asia trip.",
+    "label": 1
+  },
+  {
+    "text": "I am not a big fan of very sweet cocktails; I prefer something more, like, spirit-forward and classic, perhaps a Negroni or a Manhattan, if I'm having a drink, not those sugary ones.",
+    "label": 1
+  },
+  {
+    "text": "My vet is Dr. Miller at the 'Pawsitive Care' clinic on Oak Street, and I need to remember to get more heartworm prevention medication for Buster, my beagle, before his current supply runs out at the end of this month, for Buster's heartworm meds from Dr. Miller.",
+    "label": 1
+  },
+  {
+    "text": "My work requires me to track my billable hours meticulously using that software, um, 'TimeTrack Pro', and I need to submit my timesheet every Friday by 5 PM, so reminders for that tracking and submission would be helpful every Friday.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy historical fiction novels, especially those set in, you know, medieval Europe or ancient Rome, so any recommendations in that genre, especially by authors like Ken Follett or Bernard Cornwell, would be great.",
+    "label": 1
+  },
+  {
+    "text": "My son's school play is 'Peter Pan', and he's playing Captain Hook, which he's very excited about, and the performances are next Friday and Saturday evening at 7:30 PM in the school's auditorium, for Captain Hook.",
+    "label": 1
+  }
+]

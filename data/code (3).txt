@@ -1,0 +1,2917 @@
+[
+  {
+    "text": "The Amazon rainforest covers millions of square kilometers.",
+    "label": 0
+  },
+  {
+    "text": "Pure water boils at 100 degrees Celsius at standard atmospheric pressure.",
+    "label": 0
+  },
+  {
+    "text": "The Declaration of Independence was ratified in 1776.",
+    "label": 0
+  },
+  {
+    "text": "Certain species of octopus can change the color and texture of their skin.",
+    "label": 0
+  },
+  {
+    "text": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+    "label": 0
+  },
+  {
+    "text": "Machu Picchu is an ancient Incan citadel located in Peru.",
+    "label": 0
+  },
+  {
+    "text": "Diamonds are composed of pure carbon atoms arranged in a crystal lattice.",
+    "label": 0
+  },
+  {
+    "text": "The Renaissance period saw significant advancements in art, science, and philosophy.",
+    "label": 0
+  },
+  {
+    "text": "Humidity levels in tropical climates are typically quite high.",
+    "label": 0
+  },
+  {
+    "text": "Jupiter is the largest planet in our solar system.",
+    "label": 0
+  },
+  {
+    "text": "Mount Kilimanjaro is the highest peak in Africa.",
+    "label": 0
+  },
+  {
+    "text": "General relativity was published by Albert Einstein in 1915.",
+    "label": 0
+  },
+  {
+    "text": "Monarch butterflies undertake lengthy annual migrations.",
+    "label": 0
+  },
+  {
+    "text": "The atomic number of oxygen is eight.",
+    "label": 0
+  },
+  {
+    "text": "The Great Wall of China stretches over thousands of miles.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthesis primarily occurs in chloroplasts within plant cells.",
+    "label": 0
+  },
+  {
+    "text": "The first manned moon landing occurred in July 1969.",
+    "label": 0
+  },
+  {
+    "text": "Ocean currents play a significant role in distributing heat across the globe.",
+    "label": 0
+  },
+  {
+    "text": "Sulfuric acid has the chemical formula H2SO4.",
+    "label": 0
+  },
+  {
+    "text": "The city of Rome was, uh, founded according to legend, you know, around 753 BCE.",
+    "label": 0
+  },
+  {
+    "text": "Certain fungi can glow in the dark through a process called bioluminescence.",
+    "label": 0
+  },
+  {
+    "text": "The average density of the Earth is about 5.51 grams per cubic centimeter.",
+    "label": 0
+  },
+  {
+    "text": "Hieroglyphics were the formal writing system used in Ancient Egypt.",
+    "label": 0
+  },
+  {
+    "text": "Cumulonimbus clouds are associated with thunderstorms.",
+    "label": 0
+  },
+  {
+    "text": "DNA, umm, stores the genetic instructions for organism development and function.",
+    "label": 0
+  },
+  {
+    "text": "The Leaning Tower of Pisa began construction in the year 1173.",
+    "label": 0
+  },
+  {
+    "text": "Arctic sea ice minimum extent has decreased over recent decades.",
+    "label": 0
+  },
+  {
+    "text": "Protons carry a positive electric charge.",
+    "label": 0
+  },
+  {
+    "text": "The term 'Paleolithic era' refers to the early part of the Stone Age.",
+    "label": 0
+  },
+  {
+    "text": "Some deep-sea fish have organs that produce light.",
+    "label": 0
+  },
+  {
+    "text": "The speed of sound in dry air at 20 degrees Celsius is roughly 343 meters per second.",
+    "label": 0
+  },
+  {
+    "text": "The Silk Road was an ancient network of trade routes.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, chlorophyll, that's, uh, a pigment found in plant cells.",
+    "label": 0
+  },
+  {
+    "text": "Earth's magnetic field protects the planet from solar wind.",
+    "label": 0
+  },
+  {
+    "text": "The Declaration of Arbroath, a Scottish document, dates back to 1320.",
+    "label": 0
+  },
+  {
+    "text": "Rain formation involves, uh, water vapor condensing around tiny particles in the atmosphere.",
+    "label": 0
+  },
+  {
+    "text": "Velocity is the rate of change of displacement, typically measured over time intervals.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Suez Canal was completed in 1869.",
+    "label": 0
+  },
+  {
+    "text": "Red blood cells transport oxygen throughout the body.",
+    "label": 0
+  },
+  {
+    "text": "Absolute zero is theoretically the coldest possible temperature.",
+    "label": 0
+  },
+  {
+    "text": "The Parthenon in Athens was completed in 438 BCE.",
+    "label": 0
+  },
+  {
+    "text": "Certain deserts receive, uh, less than 250 millimeters of precipitation annually, or something like that.",
+    "label": 0
+  },
+  {
+    "text": "The process of mitosis results in two genetically identical daughter cells.",
+    "label": 0
+  },
+  {
+    "text": "Copper wiring is, uh, widely used in electrical systems.",
+    "label": 0
+  },
+  {
+    "text": "The Industrial Revolution began primarily in Great Britain in the late 18th century.",
+    "label": 0
+  },
+  {
+    "text": "Plate tectonics describes the movement of Earth's lithosphere.",
+    "label": 0
+  },
+  {
+    "text": "Oxygen is a diatomic molecule in its common form.",
+    "label": 0
+  },
+  {
+    "text": "The Magna Carta was sealed in 1215.",
+    "label": 0
+  },
+  {
+    "text": "Ecosystems, uh, consist of living organisms and their physical environment interacting, basically.",
+    "label": 0
+  },
+  {
+    "text": "The Earth's atmosphere is primarily composed of nitrogen and oxygen.",
+    "label": 0
+  },
+  {
+    "text": "Volcanic activity can introduce large amounts of ash into the atmosphere.",
+    "label": 0
+  },
+  {
+    "text": "Glucose is a simple sugar with the molecular formula C6H12O6.",
+    "label": 0
+  },
+  {
+    "text": "The first segment of the Berlin Wall fell in 1989.",
+    "label": 0
+  },
+  {
+    "text": "Many species exhibit complex, uh, social structures, you know, that allow cooperation.",
+    "label": 0
+  },
+  {
+    "text": "The gravitational force between two objects depends on their masses and the distance between them.",
+    "label": 0
+  },
+  {
+    "text": "The Treaty of Versailles was signed in 1919, formally ending World War I.",
+    "label": 0
+  },
+  {
+    "text": "Coastal erosion reshapes landscapes over time.",
+    "label": 0
+  },
+  {
+    "text": "Viruses are microscopic infectious agents.",
+    "label": 0
+  },
+  {
+    "text": "Classical music pieces often follow strict structural forms.",
+    "label": 0
+  },
+  {
+    "text": "The composition of seawater includes, umm, dissolved salts, primarily sodium chloride.",
+    "label": 0
+  },
+  {
+    "text": "Historical records suggest bronze was developed around 3500 BCE.",
+    "label": 0
+  },
+  {
+    "text": "Predator-prey dynamics influence the populations within an ecosystem.",
+    "label": 0
+  },
+  {
+    "text": "Electrons occupy specific energy levels around the nucleus of an atom.",
+    "label": 0
+  },
+  {
+    "text": "The fall of the Western Roman Empire is often dated to 476 CE.",
+    "label": 0
+  },
+  {
+    "text": "Cumulus clouds typically indicate fair weather.",
+    "label": 0
+  },
+  {
+    "text": "Carbon atoms, uh, can form a variety of structures due to their unique bonding properties.",
+    "label": 0
+  },
+  {
+    "text": "The Panama Canal opened, I think, uh, to traffic in 1914.",
+    "label": 0
+  },
+  {
+    "text": "Mammals are characterized by the presence of mammary glands, hair or fur, and, umm, a four-chambered heart.",
+    "label": 0
+  },
+  {
+    "text": "Energy transformations occur in all physical and chemical processes.",
+    "label": 0
+  },
+  {
+    "text": "The French Revolution spanned, like, roughly from 1789 to 1799.",
+    "label": 0
+  },
+  {
+    "text": "Mountain ranges form from geological uplift and erosion over vast timescales.",
+    "label": 0
+  },
+  {
+    "text": "Water molecules, umm, have a slightly positive and negative charge distribution.",
+    "label": 0
+  },
+  {
+    "text": "The invention of the steam engine powered much of the Industrial Revolution.",
+    "label": 0
+  },
+  {
+    "text": "Herbivores, you know, consume plants for their energy needs.",
+    "label": 0
+  },
+  {
+    "text": "Electric current is measured in amperes.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Eiffel Tower was completed in 1889.",
+    "label": 0
+  },
+  {
+    "text": "The presence of biodiversity supports ecosystem stability.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, sound waves travel differently depending on the medium they are passing through.",
+    "label": 0
+  },
+  {
+    "text": "The historical Viking Age extended from around the late 8th to the mid-11th centuries.",
+    "label": 0
+  },
+  {
+    "text": "Cirrus clouds are typically found at high altitudes.",
+    "label": 0
+  },
+  {
+    "text": "Glucose is, uh, broken down during cellular respiration to release energy.",
+    "label": 0
+  },
+  {
+    "text": "The Wright brothers made their first successful powered flight in 1903.",
+    "label": 0
+  },
+  {
+    "text": "Certain birds species use intricate courtship displays.",
+    "label": 0
+  },
+  {
+    "text": "Atmospheric pressure decreases, umm, with increasing altitude.",
+    "label": 0
+  },
+  {
+    "text": "The ancient city of Petra in Jordan was carved into sandstone cliffs.",
+    "label": 0
+  },
+  {
+    "text": "Ocean acidification, uh, is a result of increased absorption of carbon dioxide by the oceans.",
+    "label": 0
+  },
+  {
+    "text": "Iron reacts with oxygen and water to form rust.",
+    "label": 0
+  },
+  {
+    "text": "The Byzantine Empire existed for over a thousand years after the fall of the West.",
+    "label": 0
+  },
+  {
+    "text": "Some plants, like venus flytraps, are carnivorous.",
+    "label": 0
+  },
+  {
+    "text": "The principle of inertia, stated by Newton, describes an object's resistance to changes in motion.",
+    "label": 0
+  },
+  {
+    "text": "The American Civil War concluded in 1865.",
+    "label": 0
+  },
+  {
+    "text": "Forest fires are, umm, natural occurrences in many ecosystems, though frequency is influenced by factors.",
+    "label": 0
+  },
+  {
+    "text": "Chemical bonds form between atoms to create molecules.",
+    "label": 0
+  },
+  {
+    "text": "The Colosseum in Rome is an example of, uh, ancient Roman architecture.",
+    "label": 0
+  },
+  {
+    "text": "Many reptiles are ectothermic, meaning they rely on external heat sources.",
+    "label": 0
+  },
+  {
+    "text": "Water's high specific heat capacity means it, like, changes temperature relatively slowly.",
+    "label": 0
+  },
+  {
+    "text": "The Age of Exploration involved significant global sea voyages.",
+    "label": 0
+  },
+  {
+    "text": "Coral bleaching events threaten reef health globally, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Hydrogen gas has the chemical formula H2.",
+    "label": 0
+  },
+  {
+    "text": "The invention of gunpowder had a significant impact on historical warfare.",
+    "label": 0
+  },
+  {
+    "text": "You know, the formation of deserts can be influenced by wind patterns and ocean currents.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthesis releases oxygen as a byproduct.",
+    "label": 0
+  },
+  {
+    "text": "Newton's third law states that for every action, there is an equal and opposite reaction.",
+    "label": 0
+  },
+  {
+    "text": "The Peloponnesian War was fought between Athens and Sparta.",
+    "label": 0
+  },
+  {
+    "text": "Bird migration routes often cover vast distances between breeding and wintering grounds.",
+    "label": 0
+  },
+  {
+    "text": "Salt, umm, its chemical formula is NaCl.",
+    "label": 0
+  },
+  {
+    "text": "The pyramids of Giza were constructed, I think, during the Old Kingdom of Egypt.",
+    "label": 0
+  },
+  {
+    "text": "Some plant species have adapted to survive in arid environments.",
+    "label": 0
+  },
+  {
+    "text": "Electric charge, uh, is a fundamental property of subatomic particles.",
+    "label": 0
+  },
+  {
+    "text": "The signing of the Declaration of Independence occurred, I guess, on July 4th.",
+    "label": 0
+  },
+  {
+    "text": "Marine biodiversity includes a wide variety of species.",
+    "label": 0
+  },
+  {
+    "text": "Water, H2O, can exist as a solid, liquid, or gas depending on temperature and pressure.",
+    "label": 0
+  },
+  {
+    "text": "The composition of typical household dust includes, uh, tiny particles from various sources.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, proteins are composed of amino acids linked together, you know.",
+    "label": 0
+  },
+  {
+    "text": "Resistance, electrical, it's measured in ohms.",
+    "label": 0
+  },
+  {
+    "text": "Historical artifacts provide insights into past human societies.",
+    "label": 0
+  },
+  {
+    "text": "Certain mammals hibernate during the winter months to conserve energy.",
+    "label": 0
+  },
+  {
+    "text": "Planetary orbits around the sun follow elliptical paths.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Panama Canal, a significant engineering feat, finished, uh, like, in 1914.",
+    "label": 0
+  },
+  {
+    "text": "Ocean water density, you know, varies with temperature and salinity.",
+    "label": 0
+  },
+  {
+    "text": "Molecular biology studies life at the molecular level.",
+    "label": 0
+  },
+  {
+    "text": "Impressionist painters focused on capturing light and fleeting moments.",
+    "label": 0
+  },
+  {
+    "text": "The average pH of ocean surface water has decreased.",
+    "label": 0
+  },
+  {
+    "text": "Historical records sometimes offer multiple perspectives on events.",
+    "label": 0
+  },
+  {
+    "text": "Carnivores, like, primarily consume meat.",
+    "label": 0
+  },
+  {
+    "text": "Force, uh, equals mass times acceleration, as per a famous equation.",
+    "label": 0
+  },
+  {
+    "text": "The Byzantine Empire was influential in preserving Greco-Roman culture.",
+    "label": 0
+  },
+  {
+    "text": "Mangrove forests serve as vital habitats for coastal species.",
+    "label": 0
+  },
+  {
+    "text": "You know, chemical reactions involve rearranging atoms and molecules.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Waterloo occurred in 1815.",
+    "label": 0
+  },
+  {
+    "text": "Continental glaciers are vast sheets of ice that cover large land areas.",
+    "label": 0
+  },
+  {
+    "text": "Antibodies, produced by the immune system, help fight off pathogens.",
+    "label": 0
+  },
+  {
+    "text": "The temperature at which a substance melts is called its melting point.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, the Industrial Revolution transformed, uh, manufacturing processes and societal structures.",
+    "label": 0
+  },
+  {
+    "text": "Desert plants, uh, often have adaptations to store water and reduce water loss.",
+    "label": 0
+  },
+  {
+    "text": "Volts are the unit for electric potential difference.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Golden Gate Bridge was completed in 1937.",
+    "label": 0
+  },
+  {
+    "text": "Pollination is, uh, crucial for the reproduction of many plant species.",
+    "label": 0
+  },
+  {
+    "text": "The Earth's rotation, like, causes the cycle of day and night.",
+    "label": 0
+  },
+  {
+    "text": "The history of the compass dates back to ancient China.",
+    "label": 0
+  },
+  {
+    "text": "Clouds, they form when water vapor condenses.",
+    "label": 0
+  },
+  {
+    "text": "Genetics is the study of heredity and variation.",
+    "label": 0
+  },
+  {
+    "text": "Electricity, uh, can be generated from various sources, like wind and solar.",
+    "label": 0
+  },
+  {
+    "text": "The Renaissance originated in, I think, Florence, Italy.",
+    "label": 0
+  },
+  {
+    "text": "The Amazon river basin supports incredibly high biodiversity levels, apparently.",
+    "label": 0
+  },
+  {
+    "text": "The standard pressure at sea level is approximately 101.3 kilopascals.",
+    "label": 0
+  },
+  {
+    "text": "Historical research involves, you know, examining primary and secondary sources.",
+    "label": 0
+  },
+  {
+    "text": "You know, reptiles are characterized by scales and cold-bloodedness.",
+    "label": 0
+  },
+  {
+    "text": "Velocity vector points in the direction of motion.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Agincourt occurred during the Hundred Years' War.",
+    "label": 0
+  },
+  {
+    "text": "Deserts can form, uh, in various geographic locations, influenced by specific factors.",
+    "label": 0
+  },
+  {
+    "text": "Nucleotides are the building blocks of DNA and RNA.",
+    "label": 0
+  },
+  {
+    "text": "Chemical bonds hold atoms together within a molecule.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the invention of the printing press allowed for, like, the mass production of books.",
+    "label": 0
+  },
+  {
+    "text": "Tsunami waves can travel, umm, across entire oceans at high speeds.",
+    "label": 0
+  },
+  {
+    "text": "The study of fossils provides evidence for the history of life on Earth.",
+    "label": 0
+  },
+  {
+    "text": "Gravity acts as, you know, an attractive force between any two objects with mass.",
+    "label": 0
+  },
+  {
+    "text": "The fall of the Berlin Wall symbolized, uh, the end of the Cold War.",
+    "label": 0
+  },
+  {
+    "text": "Ecosystem stability relates to its ability to resist disturbances.",
+    "label": 0
+  },
+  {
+    "text": "Gold, Au, is a noble metal resistant to corrosion.",
+    "label": 0
+  },
+  {
+    "text": "Classical Greek architecture is known for its temples and, you know, order.",
+    "label": 0
+  },
+  {
+    "text": "Average global temperatures, uh, have increased over the last century.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical linguistics studies the development of language over time.",
+    "label": 0
+  },
+  {
+    "text": "Predator adaptations include things like camouflage or enhanced senses.",
+    "label": 0
+  },
+  {
+    "text": "Electrical power is calculated as the product of voltage and current.",
+    "label": 0
+  },
+  {
+    "text": "The signing of the Treaty of Tordesillas in 1494 divided newly discovered lands.",
+    "label": 0
+  },
+  {
+    "text": "Mountain formation often involves the collision of continental plates.",
+    "label": 0
+  },
+  {
+    "text": "Amino acids, uh, link together to form long chains called polypeptides, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Alchemy was a precursor to modern chemistry, though it also involved, you know, philosophical ideas.",
+    "label": 0
+  },
+  {
+    "text": "Rain gauges measure the amount of precipitation.",
+    "label": 0
+  },
+  {
+    "text": "Mitosis ensures genetic continuity in cell division.",
+    "label": 0
+  },
+  {
+    "text": "Copper can conduct electricity quite well.",
+    "label": 0
+  },
+  {
+    "text": "The invention of the telephone significantly impacted, umm, communication technologies.",
+    "label": 0
+  },
+  {
+    "text": "Different tectonic plate boundaries result in different geological features.",
+    "label": 0
+  },
+  {
+    "text": "Sulfur has the chemical symbol S.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, the Wars of the Roses were a series of civil wars in England.",
+    "label": 0
+  },
+  {
+    "text": "Biomimicry is, uh, designing products and processes that, you know, imitate nature.",
+    "label": 0
+  },
+  {
+    "text": "Okay, chemical energy is stored in the bonds between atoms and molecules.",
+    "label": 0
+  },
+  {
+    "text": "The history of navigation relied on stars and, umm, early maps.",
+    "label": 0
+  },
+  {
+    "text": "Ocean acidification poses risks to organisms with shells and skeletons.",
+    "label": 0
+  },
+  {
+    "text": "Water reacts with certain metals to produce hydrogen gas.",
+    "label": 0
+  },
+  {
+    "text": "The Byzantine Empire had a complex administration system.",
+    "label": 0
+  },
+  {
+    "text": "Some amphibians undergo metamorphosis.",
+    "label": 0
+  },
+  {
+    "text": "Force applied to an object can cause, like, a change in its momentum.",
+    "label": 0
+  },
+  {
+    "text": "The Emancipation Proclamation was issued during the American Civil War.",
+    "label": 0
+  },
+  {
+    "text": "Desert landscapes often feature unique geological formations shaped by wind erosion.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, enzymes are biological catalysts, you know.",
+    "label": 0
+  },
+  {
+    "text": "Resistors, electrical, limit the flow of current.",
+    "label": 0
+  },
+  {
+    "text": "The historical Roman road network facilitated, umm, transportation and trade.",
+    "label": 0
+  },
+  {
+    "text": "Certain species of migratory birds use celestial cues.",
+    "label": 0
+  },
+  {
+    "text": "Black holes are regions in spacetime where gravity is, uh, extremely strong.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Thermopylae was fought between the Greeks and Persians.",
+    "label": 0
+  },
+  {
+    "text": "Forest fire intensity is influenced by fuel type and, umm, weather conditions.",
+    "label": 0
+  },
+  {
+    "text": "The carbon cycle involves the exchange of carbon between the atmosphere, oceans, land, and living organisms.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Panama Canal created a vital shipping route.",
+    "label": 0
+  },
+  {
+    "text": "Reptiles, they breathe air using lungs.",
+    "label": 0
+  },
+  {
+    "text": "Electromagnetism is a fundamental force in physics.",
+    "label": 0
+  },
+  {
+    "text": "The signing of the Treaty of Westphalia in 1648 helped establish principles of state sovereignty.",
+    "label": 0
+  },
+  {
+    "text": "River systems transport, you know, sediments from higher elevations to lower ones.",
+    "label": 0
+  },
+  {
+    "text": "Vaccines stimulate the immune system to build, uh, protection against specific diseases.",
+    "label": 0
+  },
+  {
+    "text": "The concept of gravity was famously, umm, described by Isaac Newton.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, the Viking voyages explored vast areas of, uh, the Atlantic and European coasts.",
+    "label": 0
+  },
+  {
+    "text": "Humidity affects weather patterns and climate conditions, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, oxygen, vital for, like, respiration in many organisms.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Hastings occurred in the year 1066.",
+    "label": 0
+  },
+  {
+    "text": "Plant roots, you know, absorb water and nutrients from the soil.",
+    "label": 0
+  },
+  {
+    "text": "Oh, right, voltage pushes electric charge through a circuit.",
+    "label": 0
+  },
+  {
+    "text": "Historical records often come from, umm, written documents, archaeological finds, and oral traditions.",
+    "label": 0
+  },
+  {
+    "text": "Certain marine mammals use echolocation.",
+    "label": 0
+  },
+  {
+    "text": "Okay, kinetic energy is the energy of motion.",
+    "label": 0
+  },
+  {
+    "text": "The reign of Elizabeth I is often called the Elizabethan era.",
+    "label": 0
+  },
+  {
+    "text": "Tropical climates are found, umm, near the equator and are characterized by high temperatures and humidity.",
+    "label": 0
+  },
+  {
+    "text": "Sugar, simple sugar, its chemical formula has specific atoms.",
+    "label": 0
+  },
+  {
+    "text": "You know, the composition of a protein is determined by the sequence of its amino acids.",
+    "label": 0
+  },
+  {
+    "text": "Ohm's law describes the relationship between voltage, current, and resistance.",
+    "label": 0
+  },
+  {
+    "text": "Historical trade routes like the Silk Road, they facilitated, umm, cultural exchange too.",
+    "label": 0
+  },
+  {
+    "text": "Certain bird species build elaborate nests.",
+    "label": 0
+  },
+  {
+    "text": "Earth's core is composed, uh, primarily of iron and nickel.",
+    "label": 0
+  },
+  {
+    "text": "The first printing press with movable type is attributed to, you know, Gutenberg.",
+    "label": 0
+  },
+  {
+    "text": "Forest fires, you know, can lead to, umm, secondary ecological effects after the main burn.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, mitosis is, uh, part of the cell cycle, specifically nuclear division.",
+    "label": 0
+  },
+  {
+    "text": "Copper can be found as, umm, a native metal sometimes.",
+    "label": 0
+  },
+  {
+    "text": "The invention of the light bulb transformed daily life and industrial schedules.",
+    "label": 0
+  },
+  {
+    "text": "Subduction zones are areas where one tectonic plate, you know, slides beneath another.",
+    "label": 0
+  },
+  {
+    "text": "Sulfur can exist in various, uh, allotropic forms.",
+    "label": 0
+  },
+  {
+    "text": "The War of 1812 was fought between the United States and Great Britain.",
+    "label": 0
+  },
+  {
+    "text": "Biomimicry applies biological principles to, uh, solve engineering problems, for instance.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthetic organisms form the base of most, you know, food webs on Earth.",
+    "label": 0
+  },
+  {
+    "text": "Newton's first law... states an object's tendency to, umm, maintain its state of motion unless a force acts on it.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Peloponnesian War, described extensively by Thucydides.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, some insect species undertake long migratory flights.",
+    "label": 0
+  },
+  {
+    "text": "The chemical symbol for chlorine is Cl.",
+    "label": 0
+  },
+  {
+    "text": "You know, the Hanging Gardens of Babylon are considered one of the ancient wonders.",
+    "label": 0
+  },
+  {
+    "text": "Umm, adaptations to desert environments can include tolerance for high temperatures and limited water access.",
+    "label": 0
+  },
+  {
+    "text": "Transcription is the process where genetic information from DNA is copied into RNA.",
+    "label": 0
+  },
+  {
+    "text": "Ah, electric current flows from higher electric potential to lower electric potential.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Bosworth Field in 1485 marked the end of the Wars of the Roses.",
+    "label": 0
+  },
+  {
+    "text": "Okay, river delta formations involve deposition of sediment as the river flows into, like, a larger body of water.",
+    "label": 0
+  },
+  {
+    "text": "Okay, vaccines, they typically contain weakened or inactive forms of a pathogen.",
+    "label": 0
+  },
+  {
+    "text": "Gravity's strength, uh, diminishes with increasing distance between objects.",
+    "label": 0
+  },
+  {
+    "text": "The historical development of paper began, you know, in China.",
+    "label": 0
+  },
+  {
+    "text": "Different climate zones, they support different types of vegetation and wildlife.",
+    "label": 0
+  },
+  {
+    "text": "Hydrogen atoms... smallest and lightest among elements.",
+    "label": 0
+  },
+  {
+    "text": "Historical research requires evaluating the reliability of sources.",
+    "label": 0
+  },
+  {
+    "text": "Mammal offspring are, uh, typically nourished by milk from the mother.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy, stored energy due to, umm, position or state.",
+    "label": 0
+  },
+  {
+    "text": "The Elizabethan era was, you know, a period of significant cultural flourishing.",
+    "label": 0
+  },
+  {
+    "text": "Ocean currents are driven by various factors, including wind and temperature differences.",
+    "label": 0
+  },
+  {
+    "text": "Protein structure, you know, dictates its function within an organism.",
+    "label": 0
+  },
+  {
+    "text": "The history of mathematics includes contributions from ancient civilizations.",
+    "label": 0
+  },
+  {
+    "text": "Corrosion is the degradation of materials due to reactions, usually electrochemical ones, you know.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, chemical reactions release or, uh, absorb energy.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the architecture of ancient Egypt is known for its massive stone structures.",
+    "label": 0
+  },
+  {
+    "text": "Many species of, umm, fungi play vital roles as decomposers in ecosystems.",
+    "label": 0
+  },
+  {
+    "text": "Momentum... depends on both mass and velocity, that's a thing.",
+    "label": 0
+  },
+  {
+    "text": "The historical event known as the Stamp Act crisis in colonial America occurred before the Revolution.",
+    "label": 0
+  },
+  {
+    "text": "Different types of clouds can predict, uh, different kinds of weather, generally.",
+    "label": 0
+  },
+  {
+    "text": "Okay, DNA stores genetic information in the form of a sequence of base pairs.",
+    "label": 0
+  },
+  {
+    "text": "Electricity production can involve turbines spinning, powered by various sources like steam or, uh, wind.",
+    "label": 0
+  },
+  {
+    "text": "The historical period called the Bronze Age predates the Iron Age.",
+    "label": 0
+  },
+  {
+    "text": "The Earth's climate system is influenced by, umm, feedback loops between different components.",
+    "label": 0
+  },
+  {
+    "text": "Sulfur dioxide, you know, is a gas that can contribute to acid rain.",
+    "label": 0
+  },
+  {
+    "text": "Okay, so, the Mongol Empire... was one of the largest land empires in history.",
+    "label": 0
+  },
+  {
+    "text": "Adaptations in animals, uh, often relate to their specific ecological niche, I guess.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthesis, you know, is powered by, uh, light energy from the sun.",
+    "label": 0
+  },
+  {
+    "text": "You know, Newton's laws of motion are fundamental to classical mechanics.",
+    "label": 0
+  },
+  {
+    "text": "The historical figure of, umm, Alexander the Great... conquered vast territories.",
+    "label": 0
+  },
+  {
+    "text": "Different biomes, like tundras or savannas, have distinct characteristics.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, oxygen atoms typically form two bonds when bonding with carbon in organic molecules.",
+    "label": 0
+  },
+  {
+    "text": "The signing of the Treaty of Paris in 1783 officially ended the American Revolutionary War.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, freshwater ecosystems differ significantly from marine ones.",
+    "label": 0
+  },
+  {
+    "text": "Viruses require host cells, umm, to reproduce, as they cannot do so independently.",
+    "label": 0
+  },
+  {
+    "text": "Okay, Renaissance art often featured, uh, perspective and realism.",
+    "label": 0
+  },
+  {
+    "text": "Sea level rise, influenced by various factors, including thermal expansion.",
+    "label": 0
+  },
+  {
+    "text": "Historical documents provide a direct window, uh, into the past, sometimes fragmented though.",
+    "label": 0
+  },
+  {
+    "text": "Okay, prey species often have defenses like speed or, you know, camouflage.",
+    "label": 0
+  },
+  {
+    "text": "Watts are the unit of power, often used in electrical contexts.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Battle of Stalingrad was a turning point, umm, during World War II.",
+    "label": 0
+  },
+  {
+    "text": "Volcanic eruptions can, you know, have temporary cooling effects on the climate due to ash blocking sunlight.",
+    "label": 0
+  },
+  {
+    "text": "Lipids, umm, include fats and oils and serve various functions in organisms.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical records might, uh, require careful interpretation due to bias or missing information.",
+    "label": 0
+  },
+  {
+    "text": "Some fish species can live in, you know, both fresh and saltwater at different stages of their lives.",
+    "label": 0
+  },
+  {
+    "text": "The force of gravity, uh, is always attractive.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Declaration of the Rights of Man and of the Citizen was a key document of the French Revolution.",
+    "label": 0
+  },
+  {
+    "text": "Mountain summits... experience lower temperatures and air pressure.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the hydrogen bond is a type of intermolecular force involving hydrogen, uh, basically.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical clothing styles reflect, umm, social and economic conditions of the time.",
+    "label": 0
+  },
+  {
+    "text": "Carnivorous plants, you know, obtain some nutrients by trapping and consuming animals, usually insects.",
+    "label": 0
+  },
+  {
+    "text": "Alright, kinetic energy is related to the object's mass and the square of its velocity.",
+    "label": 0
+  },
+  {
+    "text": "The invention of vaccination is, uh, typically credited to Edward Jenner.",
+    "label": 0
+  },
+  {
+    "text": "Mangrove ecosystems are, umm, vulnerable to habitat destruction.",
+    "label": 0
+  },
+  {
+    "text": "Chlorine gas, it's Cl2, toxic element actually.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the building of the pyramids involved massive labor forces, over a long time you know.",
+    "label": 0
+  },
+  {
+    "text": "Some plant adaptations involve defense mechanisms against herbivores.",
+    "label": 0
+  },
+  {
+    "text": "Okay, electricity, umm, can be transmitted efficiently over long distances at high voltage.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical sources can sometimes be, uh, unreliable or biased.",
+    "label": 0
+  },
+  {
+    "text": "Oh, deep-sea marine life often adapted to conditions like high pressure and, umm, limited light.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy transformations, like stretching a spring or lifting an object, are a thing.",
+    "label": 0
+  },
+  {
+    "text": "The historical Black Death had a devastating impact on European populations.",
+    "label": 0
+  },
+  {
+    "text": "Desert plants like cacti... store water in their stems and roots.",
+    "label": 0
+  },
+  {
+    "text": "Alright, chemical formulas represent the ratio and types of atoms in a molecule, usually.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical texts can reveal different social customs and, uh, beliefs.",
+    "label": 0
+  },
+  {
+    "text": "Okay, bacteria, they're single-celled microorganisms that, you know, exist in diverse environments.",
+    "label": 0
+  },
+  {
+    "text": "Power consumption is, umm, measured in watts or kilowatts.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Battle of Gettysburg, fought in 1863, it was, umm, a key battle in the American Civil War.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, river erosion can carve deep valleys and, you know, canyons over geological time.",
+    "label": 0
+  },
+  {
+    "text": "Vaccine effectiveness can vary depending on the specific disease and, uh, individual factors.",
+    "label": 0
+  },
+  {
+    "text": "Gravity is the force that keeps, umm, planets orbiting the sun, like.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical development of sailing technology enabled long ocean voyages.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, different latitudes experience varying amounts of, uh, solar radiation, affecting climate zones.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, sodium, chemical symbol Na, is a reactive alkali metal.",
+    "label": 0
+  },
+  {
+    "text": "Historical events sometimes have unforeseen, umm, consequences.",
+    "label": 0
+  },
+  {
+    "text": "Insect metamorphosis... involves distinct developmental stages.",
+    "label": 0
+  },
+  {
+    "text": "Velocity measurement includes both speed and, umm, direction.",
+    "label": 0
+  },
+  {
+    "text": "The Magna Carta is considered, uh, an early step towards constitutional law.",
+    "label": 0
+  },
+  {
+    "text": "Ah, cloud patterns can, uh, indicate weather systems approaching an area.",
+    "label": 0
+  },
+  {
+    "text": "Translation in biology, you know, is the process of synthesizing proteins from mRNA.",
+    "label": 0
+  },
+  {
+    "text": "Conductivity, umm, describes a material's ability to, like, conduct electricity.",
+    "label": 0
+  },
+  {
+    "text": "Historical archaeological digs uncover, uh, evidence of past cultures and, umm, daily life.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, birds' skeletal systems are adapted for, you know, flight, being relatively lightweight.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the density of water changes with temperature, notably when freezing.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the history of farming revolutionized, uh, human civilization by enabling sedentary lifestyles.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, reef biodiversity... is measured by the variety of species present.",
+    "label": 0
+  },
+  {
+    "text": "Carbon exists in different forms like graphite and, umm, diamond.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the reign of, you know, Queen Victoria in the British Empire... was a significant era.",
+    "label": 0
+  },
+  {
+    "text": "Certain ocean fish species can live, uh, at immense depths under high pressure.",
+    "label": 0
+  },
+  {
+    "text": "Okay, a negative electric charge is, you know, typically carried by an electron.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the Parthenon architecture showcases, uh, the Doric order.",
+    "label": 0
+  },
+  {
+    "text": "You know, tropical rainforests have distinct layers of, umm, vegetation, the canopy and understory.",
+    "label": 0
+  },
+  {
+    "text": "The principle of action and reaction applies, uh, across all forces, seemingly.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical sources like personal diaries offer, umm, subjective perspectives.",
+    "label": 0
+  },
+  {
+    "text": "Okay, predator hunting strategies include methods like, you know, stalking or ambushing prey.",
+    "label": 0
+  {
+    "text": "Electric potential, or voltage, it drives the flow of current.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the Battle of Salamis, a key naval battle, occurred during the Greco-Persian Wars.",
+    "label": 0
+  },
+  {
+    "text": "River mouth features, you know, can be deltas or estuaries, umm, depending on, uh, tides and sediment.",
+    "label": 0
+  },
+  {
+    "text": "Okay, immunity... can be acquired naturally or, umm, through vaccination.",
+    "label": 0
+  },
+  {
+    "text": "Gravity plays a fundamental role in the formation and dynamics of galaxies.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the history of agriculture dates back, you know, thousands of years.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, biodiversity levels are often, umm, highest in tropical regions.",
+    "label": 0
+  },
+  {
+    "text": "Gold extraction methods include, uh, various mining techniques and processes.",
+    "label": 0
+  },
+  {
+    "text": "Historical Roman law influenced later, umm, legal systems.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain marine organisms form symbiotic relationships, like clownfish and, you know, anemones.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, resistance in electrical circuits dissipates energy as heat.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical architectural styles reflect, umm, cultural and technological advancements of the time, broadly speaking.",
+    "label": 0
+  },
+  {
+    "text": "Okay, desert landscapes feature sparse vegetation adapted to dry conditions.",
+    "label": 0
+  },
+  {
+    "text": "Translation errors during protein synthesis can affect cell function.",
+    "label": 0
+  },
+  {
+    "text": "Conductors allow electric charge, you know, to flow relatively freely.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical mapmaking involved, umm, increasingly precise methods over time.",
+    "label": 0
+  },
+  {
+    "text": "You know, reptile cold-bloodedness means their body temperature, uh, fluctuates with the environment.",
+    "label": 0
+  },
+  {
+    "text": "Water density anomalies near freezing temperature are quite interesting.",
+    "label": 0
+  },
+  {
+    "text": "The history of the telescope allowed, you know, astronomical discoveries.",
+    "label": 0
+  },
+  {
+    "text": "Corals are colonies of tiny animals called polyps, they build reefs.",
+    "label": 0
+  },
+  {
+    "text": "Hydrogen is highly flammable, uh, it's the most abundant element.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Mongol Empire's vastness facilitated, umm, cultural exchange across Asia and Europe, seemingly.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, mountain ecosystems feature distinct zones, umm, based on altitude.",
+    "label": 0
+  },
+  {
+    "text": "Molecular genetics focuses on the study of, uh, genes and their function.",
+    "label": 0
+  },
+  {
+    "text": "The Battle of Bunker Hill, an early engagement in the American Revolutionary War.",
+    "label": 0
+  },
+  {
+    "text": "Plant reproduction, you know, involves various mechanisms, depending on the species.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy conversion to kinetic energy... when an object falls.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the Viking longship design enabled both sailing and, uh, raiding coastal areas effectively.",
+    "label": 0
+  },
+  {
+    "text": "Umm, climate change models project various scenarios, influencing, you know, policy decisions.",
+    "label": 0
+  },
+  {
+    "text": "Sodium chloride crystals, rock salt essentially.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical sources can be classified as primary or, umm, secondary.",
+    "label": 0
+  },
+  {
+    "text": "Some bird songs are used, uh, for mating calls or, you know, defending territory.",
+    "label": 0
+  },
+  {
+    "text": "Jupiter's atmosphere is mostly, umm, hydrogen and helium, if I recall.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the construction of the Egyptian pyramids involved techniques that are, uh, still debated by archaeologists sometimes.",
+    "label": 0
+  },
+  {
+    "text": "Mammals... found on almost every continent.",
+    "label": 0
+  },
+  {
+    "text": "Alright, velocity is a vector quantity, it has magnitude and direction.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the Magna Carta... originally intended to protect the rights of nobles, not all common people.",
+    "label": 0
+  },
+  {
+    "text": "Cumulonimbus clouds are also known as, you know, thunderheads due to associated storms.",
+    "label": 0
+  },
+  {
+    "text": "Okay, DNA replication is essential before, umm, cell division.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, conductors typically have, uh, loosely bound electrons.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the Renaissance led to significant changes in artistic technique and, uh, perspective representation.",
+    "label": 0
+  },
+  {
+    "text": "Umm, marine ecosystems range from shallow coastal areas to the deepest ocean trenches.",
+    "label": 0
+  },
+  {
+    "text": "Hydrogen bonding... contributes to water's properties, like its surface tension and specific heat.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical accounts of ancient battles often rely on limited sources.",
+    "label": 0
+  },
+  {
+    "text": "Okay, symbiosis describes a close relationship, uh, between different species.",
+    "label": 0
+  },
+  {
+    "text": "Energy, you know, cannot be created or destroyed, it's just transformed, as per, umm, the law.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the Byzantine Empire... had a distinct artistic style influenced by, uh, both Roman and Greek traditions.",
+    "label": 0
+  },
+  {
+    "text": "Amphibian skin, you know, is permeable to water and gases.",
+    "label": 0
+  },
+  {
+    "text": "Okay, a force acting on an object, it can cause, uh, acceleration.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the invention of the internet drastically, umm, altered global communication and information access.",
+    "label": 0
+  },
+  {
+    "text": "Desertification is, you know, the process by which fertile land turns into, uh, desert, actually.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, enzymes... act as biological catalysts, speeding up reactions, you know.",
+    "label": 0
+  },
+  {
+    "text": "Alright, resistance is measured, umm, in a unit called ohms.",
+    "label": 0
+  },
+  {
+    "text": "The historical importance of iron lay in its strength and abundance.",
+    "label": 0
+  },
+  {
+    "text": "You know, different types of rocks form through different geological processes, igneous, sedimentary, metamorphic, etc.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, pathogens... include bacteria, viruses, and other microorganisms, potentially causing disease.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the classical music period spanned from, umm, the mid-18th to early 19th centuries.",
+    "label": 0
+  },
+  {
+    "text": "Average rainfall patterns... vary significantly across different regions.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical research methods include analyzing, uh, primary sources and, umm, synthesizing information.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, carnivorous animals obtain energy and nutrients from, uh, eating other animals.",
+    "label": 0
+  },
+  {
+    "text": "Electric power generation... can involve burning fossil fuels, hydropower, or renewables, you know.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Treaty of Versailles imposed, uh, reparations on Germany after World War I.",
+    "label": 0
+  },
+  {
+    "text": "Mountain streams often flow rapidly, you know, due to the steep gradient.",
+    "label": 0
+  },
+  {
+    "text": "Antibody structures are highly specific, allowing them to bind to, uh, specific antigens.",
+    "label": 0
+  },
+  {
+    "text": "Boiling point depends on pressure.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Industrial Revolution began with innovations, umm, in textile machinery and steam power, mostly.",
+    "label": 0
+  },
+  {
+    "text": "Alright, adaptations in, uh, desert fauna often include behaviors that avoid the hottest part of the day.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, chemical reactions... are represented using chemical equations.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the construction of the Eiffel Tower sparked controversy initially.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, ecological balance refers to, umm, the state where populations within an ecosystem remain relatively stable over time.",
+    "label": 0
+  },
+  {
+    "text": "Sulfur, vital element, used in various industrial processes, including, you know, manufacturing sulfuric acid.",
+    "label": 0
+  },
+  {
+    "text": "The invention of gunpowder, you know, originated in ancient China.",
+    "label": 0
+  },
+  {
+    "text": "Okay, forest fires can have both, uh, destructive and, umm, regenerative effects on an ecosystem.",
+    "label": 0
+  },
+  {
+    "text": "Mitosis... a process involved in growth and repair of tissues.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, copper corrosion, uh, can form a green patina over time.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical telephone system developed into, umm, the vast global communication network today.",
+    "label": 0
+  },
+  {
+    "text": "Ocean floor features include, uh, abyssal plains, ridges, and trenches.",
+    "label": 0
+  },
+  {
+    "text": "Sugar structure... simple sugars link to form more complex carbohydrates.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical artifacts can range from, umm, tools and weapons to pottery and textiles.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, mammal species... exhibit a wide range of sizes and, uh, life histories.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, potential energy... depends on the height in a gravitational field, typically.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Elizabethan era saw, uh, exploration and literary achievements.",
+    "label": 0
+  },
+  {
+    "text": "Ocean temperature variations drive large-scale current systems, like the Gulf Stream, you know.",
+    "label": 0
+  },
+  {
+    "text": "Okay, protein functions include catalysis, transport, structure, and signaling, you know.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical analysis involves identifying patterns and, umm, causes of past events.",
+    "label": 0
+  },
+  {
+    "text": "Alright, different types of electrical circuits, umm, parallel or series, behave differently.",
+    "label": 0
+  },
+  {
+    "text": "You know, the ancient city of Troy... historically famous from, uh, Greek mythology and archaeology.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain ecosystems, umm, have a higher resilience to disturbances due to their biodiversity levels.",
+    "label": 0
+  },
+  {
+    "text": "Water expands when it freezes.",
+    "label": 0
+  },
+  {
+    "text": "The historical practice of mummification, uh, in ancient Egypt involved preservation of bodies.",
+    "label": 0
+  },
+  {
+    "text": "Cloud formations, they, you know, indicate atmospheric conditions at different altitudes.",
+    "label": 0
+  },
+  {
+    "text": "Genetic mutation introduces variations, uh, in DNA sequences.",
+    "label": 0
+  },
+  {
+    "text": "Okay, electricity generated by solar panels converts, uh, light energy directly into electrical energy.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the Bronze Age ended with the wider adoption of iron smelting.",
+    "label": 0
+  },
+  {
+    "text": "Climate feedback loops can either amplify or, umm, dampen temperature changes.",
+    "label": 0
+  },
+  {
+    "text": "Sodium reacts violently, umm, with water, it's a property of the element.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical monuments serve as physical reminders of past, you know, cultures and events.",
+    "label": 0
+  },
+  {
+    "text": "Okay, animal migration patterns can be complex and, uh, follow specific routes.",
+    "label": 0
+  },
+  {
+    "text": "Alright, gravitational acceleration near Earth's surface is approximately 9.8 meters per second squared.",
+    "label": 0
+  },
+  {
+    "text": "The construction of the Palace of Versailles in France began in the 17th century.",
+    "label": 0
+  },
+  {
+    "text": "Ah, humid climates, they support dense vegetation due to abundant water.",
+    "label": 0
+  },
+  {
+    "text": "Okay, enzyme activity, umm, is affected by temperature and pH levels.",
+    "label": 0
+  },
+  {
+    "text": "Resistance values in circuits... can be added directly in a series configuration, differently in parallel.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical records may use units of measurement or terms that, umm, are unfamiliar today.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain predatory insects use camouflage or traps.",
+    "label": 0
+  },
+  {
+    "text": "Energy transfer occurs in various forms, like heat transfer or work being done, that kind of thing.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Byzantine military system adapted over time, influencing, uh, other armies.",
+    "label": 0
+  },
+  {
+    "text": "Forest ecosystems are, umm, home to a vast diversity of flora and fauna, potentially.",
+    "label": 0
+  },
+  {
+    "text": "You know, chemical equilibrium is the state where forward and reverse reaction rates are equal.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical artistic styles often reflect the prevalent societal values and, uh, beliefs.",
+    "label": 0
+  },
+  {
+    "text": "Alright, glacier movement shapes, uh, landscapes through erosion and deposition of, umm, sediments.",
+    "label": 0
+  },
+  {
+    "text": "Pathogen identification, involves techniques, potentially.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the classical music form of the symphony typically has, uh, four movements.",
+    "label": 0
+  },
+  {
+    "text": "Average sea levels have fluctuated, umm, throughout geological history.",
+    "label": 0
+  },
+  {
+    "text": "Historical narratives, you know, are often constructed based on interpretations of available evidence.",
+    "label": 0
+  },
+  {
+    "text": "Okay, parasite species... live in or on a host organism, benefiting, uh, at the host's expense.",
+    "label": 0
+  },
+  {
+    "text": "Work is done when a force causes displacement.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical event of the Space Race was a period of competition in space exploration, mostly, uh, between the US and Soviet Union.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the process of osmosis involves, you know, the movement of water across a selectively permeable membrane.",
+    "label": 0
+  },
+  {
+    "text": "Okay, copper alloys, like bronze and brass, have unique properties, they were used historically.",
+    "label": 0
+  },
+  {
+    "text": "The historical city of Tenochtitlan, the Aztec capital, was located on an island.",
+    "label": 0
+  },
+  {
+    "text": "Alright, adaptations for flight in birds include lightweight bones and feather structure.",
+    "label": 0
+  },
+  {
+    "text": "Ocean temperatures, umm, are influenced by solar radiation absorption.",
+    "label": 0
+  },
+  {
+    "text": "Okay, carbohydrates, simple and complex sugars basically, are a major source of energy.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the historical impact of maritime trade routes... connected distant civilizations.",
+    "label": 0
+  },
+  {
+    "text": "Corrosion can be mitigated using techniques like, uh, protective coatings or, umm, cathodic protection.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, certain chemical compounds are necessary for, umm, sustaining life.",
+    "label": 0
+  },
+  {
+    "text": "Alright, Roman mosaics, they're a form of ancient art, using small tiles, tesserae.",
+    "label": 0
+  },
+  {
+    "text": "Okay, bacterial reproduction is primarily through, umm, binary fission, a kind of asexual reproduction.",
+    "label": 0
+  },
+  {
+    "text": "Power efficiency... relates to how effectively energy is converted and used.",
+    "label": 0
+  },
+  {
+    "text": "The historical signing of the Treaty of Ghent, umm, ended the War of 1812.",
+    "label": 0
+  },
+  {
+    "text": "Okay, volcanic rock formations, you know, result from cooling and solidification of lava or, uh, magma.",
+    "label": 0
+  },
+  {
+    "text": "Antibodies... they tag pathogens for destruction by other immune cells.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical biographies provide, umm, detailed accounts of individual lives and their context.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, prey defenses can involve, umm, seeking shelter or having a protective outer layer.",
+    "label": 0
+  },
+  {
+    "text": "Energy cannot be lost.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical development of medicine involved understanding, umm, diseases and treatments, progressing over centuries.",
+    "label": 0
+  },
+  {
+    "text": "Desert animal adaptations include mechanisms to reduce water loss, you know, things like metabolic water.",
+    "label": 0
+  },
+  {
+    "text": "Chemical synthesis, uh, is the process of, umm, creating new chemical compounds, typically.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the invention of the automobile significantly, umm, impacted transportation and urban planning.",
+    "label": 0
+  },
+  {
+    "text": "Plate tectonics is a fundamental theory in, you know, geology.",
+    "label": 0
+  },
+  {
+    "text": "Sulfur odors... often associated with volcanic activity or rotten eggs.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the historical use of cavalry in warfare... was influential for many centuries.",
+    "label": 0
+  },
+  {
+    "text": "Alright, plant photosynthesis involves a series of complex chemical reactions.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, Newton's second law, uh, links force, mass, and acceleration in that famous equation.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the historical study of philosophy began in, you know, ancient Greece, commonly accepted view.",
+    "label": 0
+  },
+  {
+    "text": "Okay, different weather phenomena, umm, like cyclones and hurricanes, are distinct but related.",
+    "label": 0
+  },
+  {
+    "text": "Nucleotides are Adenine (A), Thymine (T), Guanine (G), and Cytosine (C) in DNA.",
+    "label": 0
+  },
+  {
+    "text": "Ah, conductors like metals have, uh, low electrical resistance generally.",
+    "label": 0
+  },
+  {
+    "text": "The historical building known as the Tower of London, its construction began shortly after the Norman Conquest.",
+    "label": 0
+  },
+  {
+    "text": "Okay, coastal erosion rates are affected by things like, uh, wave action, tide, and, you know, sea level changes.",
+    "label": 0
+  },
+  {
+    "text": "Virus structures, you know, can vary significantly between different types of viruses.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the classical music genre includes, uh, various forms like sonatas and concertos.",
+    "label": 0
+  },
+  {
+    "text": "Ocean pH levels, uh, dropping slowly.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical sources require cross-referencing for, umm, better accuracy and understanding.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, herbivore diets consist, you know, solely of plant material.",
+    "label": 0
+  },
+  {
+    "text": "Voltage can be produced by, uh, generators or chemical reactions in batteries.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the historical reign of Queen Elizabeth I was characterized by exploration and the arts.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, ecosystems exhibit complex interactions, uh, among their components, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Chemical compounds form when atoms bond together in specific ratios.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical Battle of Thermopylae was famous for, umm, a small Greek force defending against a large Persian army.",
+    "label": 0
+  },
+  {
+    "text": "Cloud type classification is based on, umm, appearance and altitude.",
+    "label": 0
+  },
+  {
+    "text": "Transcription takes place in, you know, the nucleus of eukaryotic cells.",
+    "label": 0
+  },
+  {
+    "text": "The invention of electricity generation and distribution, uh, transformed industries and daily life.",
+    "label": 0
+  },
+  {
+    "text": "Okay, geological timescales involve, umm, millions or billions of years.",
+    "label": 0
+  },
+  {
+    "text": "Sulfuric acid is used in, uh, the production of fertilizers, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical fall of Constantinople to the Ottoman Empire marked the end of the Byzantine Empire.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, bird wing shape and size, uh, affect their flight capabilities.",
+    "label": 0
+  },
+  {
+    "text": "Oxygen, chemical symbol O.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical records can sometimes, umm, contain biases or inaccuracies, making interpretation complex.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain fungi, you know, produce spores for reproduction and dispersal.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy is converted to, uh, kinetic energy, and vice versa, in physical systems.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical period of the Renaissance saw a renewed interest in, umm, classical learning and art, you know.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the average kinetic energy of particles in a substance, you know, relates to its temperature.",
+    "label": 0
+  },
+  {
+    "text": "Enzymes, uh, are proteins with specific shapes that allow them to bind to, umm, particular molecules.",
+    "label": 0
+  },
+  {
+    "text": "Resistance opposes the flow of, you know, electric current in a circuit.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the history of transportation evolved significantly from, uh, foot travel to wagons, steam engines, and, you know, cars.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, mountain ranges... are formed by complex geological processes over millions of years.",
+    "label": 0
+  },
+  {
+    "text": "Antibody production, part of the adaptive immune response, tailored to, umm, specific threats.",
+    "label": 0
+  },
+  {
+    "text": "Okay, boiling point depends on factors besides temperature.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the Industrial Revolution... brought about, you know, urbanization and significant social changes.",
+    "label": 0
+  },
+  {
+    "text": "You know, certain desert animals have adaptations to obtain water from their food.",
+    "label": 0
+  },
+  {
+    "text": "Chemical stoichiometry involves calculating the quantities of reactants and, uh, products in reactions, it's a thing.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the historical Roman architecture often utilized, uh, arches and concrete, innovative techniques at the time.",
+    "label": 0
+  },
+  {
+    "text": "Okay, symbiotic relationships can be, umm, mutualistic, commensalistic, or parasitic.",
+    "label": 0
+  },
+  {
+    "text": "Okay, power, you know, is the rate at which work is done or, uh, energy is transferred.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the history of printing technologies has evolved from movable type to modern digital methods.",
+    "label": 0
+  },
+  {
+    "text": "River erosion can occur through various processes like, umm, abrasion and, you know, dissolution.",
+    "label": 0
+  },
+  {
+    "text": "Vaccines... are generally safe and effective tools for, uh, disease prevention.",
+    "label": 0
+  },
+  {
+    "text": "Alright, gravity is, uh, responsible for objects falling towards the center of Earth.",
+    "label": 0
+  },
+  {
+    "text": "Historical seafaring skills required, you know, knowledge of navigation, shipbuilding, and celestial bodies, essentially.",
+    "label": 0
+  },
+  {
+    "text": "Different ocean zones, umm, the intertidal, the open ocean, the deep sea, each supporting distinct ecosystems.",
+    "label": 0
+  },
+  {
+    "text": "Hydrogen atoms each contain one proton and one electron, simplest element structure, uh, generally.",
+    "label": 0
+  },
+  {
+    "text": "Historical studies can focus on, uh, specific periods, regions, or, umm, themes.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, bird species exhibit incredible diversity, you know, in size, habitat, and behavior.",
+    "label": 0
+  },
+  {
+    "text": "Okay, Jupiter's Great Red Spot is a, umm, persistent storm, has been there for hundreds of years.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical significance of the Silk Road was its role in connecting cultures and, uh, economies across vast distances.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, mammalian characteristics support, umm, warm-bloodedness and active lifestyles, you know.",
+    "label": 0
+  },
+  {
+    "text": "Velocity can be constant or changing over time, leads to acceleration if it changes.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Magna Carta has influenced later documents concerning, umm, rights and liberties.",
+    "label": 0
+  },
+  {
+    "text": "Cloud height... can vary significantly from low-level stratocumulus to high-level cirrus.",
+    "label": 0
+  },
+  {
+    "text": "DNA analysis... can be used in, you know, fields like forensics and genetic research.",
+    "label": 0
+  },
+  {
+    "text": "Electric fields exert force on charged particles.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical paintings and sculptures often reflect, uh, the religious and philosophical beliefs of their time, basically.",
+    "label": 0
+  },
+  {
+    "text": "Okay, reef fish diversity supports the health and resilience of coral reef ecosystems.",
+    "label": 0
+  },
+  {
+    "text": "The cohesive forces between water molecules, you know, contribute to its surface tension.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the history of timekeeping, from sundials to atomic clocks, reflects scientific progress.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, atmospheric composition is, umm, relatively stable over time, though influenced by things like, uh, emissions or volcanic activity.",
+    "label": 0
+  },
+  {
+    "text": "The element fluorine, uh, highly reactive nonmetal.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Mongol conquests, you know, had far-reaching effects, including facilitating trade across the empire, which is a thing.",
+    "label": 0
+  },
+  {
+    "text": "Alright, mountain climbers often face challenges like low oxygen levels at high altitudes, umm, physiological adjustments needed.",
+    "label": 0
+  },
+  {
+    "text": "You know, biological catalysts are enzymes, proteins accelerating chemical reactions.",
+    "label": 0
+  },
+  {
+    "text": "Ohm's law... a fundamental relationship in electric circuits, uh, linking voltage, current, and resistance.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical economic systems, from, you know, barter to complex global markets, illustrate changing methods of trade and, uh, resource allocation.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, camouflage, a predator or prey adaptation, blends in, you know, with the surroundings.",
+    "label": 0
+  },
+  {
+    "text": "Okay, energy can be converted, umm, from one form to another, like chemical energy to thermal energy during combustion.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the Byzantine legal code, umm, codified Roman law, influencing legal systems, even today, some parts.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, forest layers provide different habitats for, uh, different species, from the forest floor to the canopy.",
+    "label": 0
+  },
+  {
+    "text": "Okay, acid-base reactions involve the transfer of, umm, protons, generally.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical artistic periods, they often correspond to broader cultural and societal shifts.",
+    "label": 0
+  },
+  {
+    "text": "Alright, river systems are important for, uh, transporting water, nutrients, and sediment across continents.",
+    "label": 0
+  },
+  {
+    "text": "Pathogen characteristics, include, umm, modes of transmission and how they cause disease.",
+    "label": 0
+  },
+  {
+    "text": "Okay, classical music composition often follows established structures, uh, sonata form, concerto, etc.",
+    "label": 0
+  },
+  {
+    "text": "Average rainfall patterns, uh, create distinct ecological regions.",
+    "label": 0
+  },
+  {
+    "text": "Historical historians use various methods to, umm, interpret and reconstruct the past, comparing sources, assessing biases.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, parasites, they include, uh, organisms like ticks or tapeworms, potentially affecting, umm, host health negatively.",
+    "label": 0
+  },
+  {
+    "text": "Work calculated as force multiplied by distance.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical period known as the Scientific Revolution transformed, umm, scientific thought and methodology, you know, pretty fundamentally.",
+    "label": 0
+  },
+  {
+    "text": "Okay, osmosis is driven by differences in solute concentration.",
+    "label": 0
+  },
+  {
+    "text": "Copper cookware is, uh, known for its even heating properties, actually.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical construction techniques of the pyramids were highly sophisticated, umm, given the tools of the time.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, adaptation is, uh, an evolutionary process, where organisms become better suited to their environments over, you know, time.",
+    "label": 0
+  },
+  {
+    "text": "Ocean depth increases significantly beyond the continental shelves.",
+    "label": 0
+  },
+  {
+    "text": "Okay, proteins are involved in, umm, virtually all cell functions.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical records may, umm, contradict each other, requiring, uh, careful evaluation to, umm, arrive at, you know, the most likely scenario.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, mammal vision... varies widely between species depending on lifestyle, you know, nocturnal or diurnal.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, stored energy types, uh, include chemical energy, mechanical potential energy, thermal energy.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the historical Magna Carta addressed grievances between the King and his nobles.",
+    "label": 0
+  },
+  {
+    "text": "You know, cirrocumulus clouds form, uh, at high altitudes, typically look like ripples.",
+    "label": 0
+  },
+  {
+    "text": "DNA repair mechanisms help correct errors in the, umm, genetic sequence.",
+    "label": 0
+  },
+  {
+    "text": "Conductor materials... have low resistance to electric flow.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical figures, you know, often faced unique challenges based on, umm, the social and political context of their time.",
+    "label": 0
+  },
+  {
+    "text": "Okay, coral reefs are sometimes called, umm, the 'rainforests of the sea' due to their high biodiversity, you know.",
+    "label": 0
+  },
+  {
+    "text": "Water's structure and bonding give it properties, uh, unique and important for life.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, the historical evolution of weapons technologies reflects changing strategies and, umm, materials.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, atmospheric dust particles, they can affect weather patterns, you know.",
+    "label": 0
+  },
+  {
+    "text": "Okay, sodium is essential, uh, for nerve and muscle function in animals.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical period known as the Cold War involved tension and, uh, rivalry between superpowers, but no direct conflict, generally speaking.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, different types of deserts include, umm, hot deserts, cold deserts, and coastal deserts.",
+    "label": 0
+  },
+  {
+    "text": "Alright, molecular biology studies include topics like, uh, gene expression and regulation.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Battle of Austerlitz in 1805 was a significant victory for Napoleon.",
+    "label": 0
+  },
+  {
+    "text": "Okay, plants can reproduce, umm, both sexually and asexually, you know, depending on the species and, uh, conditions.",
+    "label": 0
+  },
+  {
+    "text": "Kinetic energy transformation... like a moving car braking, converts kinetic energy to thermal energy from friction.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Viking period, uh, saw raids and settlement across various parts of, umm, Europe.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, climate zones influence not only ecosystems but also human activities, uh, farming methods and settlement patterns, for example.",
+    "label": 0
+  },
+  {
+    "text": "Chlorine is a disinfectant, uh, element.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical accounts are, umm, often biased due to the perspective of the person recording them.",
+    "label": 0
+  },
+  {
+    "text": "Okay, bird navigation during migration can involve multiple cues, uh, sunlight, magnetic fields, maybe even, uh, scent, you know.",
+    "label": 0
+  },
+  {
+    "text": "Jupiter's moon Europa, you know, might have a subsurface ocean.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the construction of the Eiffel Tower demonstrated, uh, innovative engineering using iron structures at that time.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, terrestrial ecosystems, umm, include forests, grasslands, deserts, and, you know, tundra.",
+    "label": 0
+  },
+  {
+    "text": "Acceleration... rate of change of velocity, a key physics concept, actually.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Magna Carta, initially drafted, aimed to, umm, limit the power of the King, generally speaking.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, nimbostratus clouds... associated with widespread, prolonged precipitation, you know.",
+    "label": 0
+  },
+  {
+    "text": "Alright, translation in biology, occurs on ribosomes within cells.",
+    "label": 0
+  },
+  {
+    "text": "Insulators have high electrical resistance.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical textiles and fashion trends provide clues about, umm, past technologies, trade routes, and, uh, social norms.",
+    "label": 0
+  },
+  {
+    "text": "Okay, shallow coastal marine environments, you know, include estuaries, coral reefs, and, uh, kelp forests, highly productive usually.",
+    "label": 0
+  },
+  {
+    "text": "Okay, properties of water include its solvent properties and high surface tension.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical shift from manual labor to machine production marked the Industrial Revolution.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, ecological communities within ecosystems involve populations of different species, uh, interacting, generally.",
+    "label": 0
+  },
+  {
+    "text": "Chemical equilibrium... doesn't mean the reaction has stopped, but forward and reverse rates, umm, are equal.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical pottery styles and, uh, materials reveal aspects of technology, trade, and art, maybe even foodways.",
+    "label": 0
+  },
+  {
+    "text": "Okay, decomposition, by bacteria and fungi, recycles nutrients, crucial process in ecosystems.",
+    "label": 0
+  },
+  {
+    "text": "Pressure measurement is done in Pascals or other units.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical invention of the wheel had a fundamental impact, umm, on transportation and machinery.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, glaciated landscapes feature u-shaped valleys and, umm, fjords.",
+    "label": 0
+  },
+  {
+    "text": "Okay, vaccines typically generate a memory immune response.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, classical sculpture often depicted human forms with idealized proportions.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical flood records are sometimes used, umm, to assess risk and patterns of natural disasters.",
+    "label": 0
+  },
+  {
+    "text": "You know, insect flight involves complex coordination of wings and muscles.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, sodium... its properties are, uh, significantly different from its compounds, like sodium chloride.",
+    "label": 0
+  },
+  {
+    "text": "The Mongol Empire was divided, umm, into several khanates after the death of Genghis Khan.",
+    "label": 0
+  },
+  {
+    "text": "Okay, bird eggs vary, umm, greatly in size, color, and spotting patterns.",
+    "label": 0
+  },
+  {
+    "text": "Molecular structure determines, umm, a substance's chemical properties.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical American Revolutionary War resulted in the independence of the United States.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, desert animal fur or scales often blend in, uh, with the sandy environment.",
+    "label": 0
+  },
+  {
+    "text": "Chemical synthesis can be challenging for complex molecules, requiring, you know, multiple steps and optimization.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the invention of gunpowder led to, umm, significant changes in warfare, including artillery use.",
+    "label": 0
+  },
+  {
+    "text": "Plate boundaries can be convergent, divergent, or, umm, transform, each creating distinct features, like, volcanoes or fault lines.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, sulfur, uh, a nonmetal, occurs naturally near volcanic areas.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical primary sources provide, umm, firsthand accounts of events, often unique but maybe limited.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, animal migration cues, they can include things like, uh, position of the sun, or landscape features.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthetic pigments, you know, absorb light energy, typically chlorophyll.",
+    "label": 0
+  },
+  {
+    "text": "The historical Battle of Waterloo marked the final defeat, uh, of Napoleon.",
+    "label": 0
+  },
+  {
+    "text": "You know, cloud classification follows standard categories, high, medium, and low level.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, genetics involves the study of, umm, genes and inheritance.",
+    "label": 0
+  },
+  {
+    "text": "Electricity flows through closed circuits, that's essential.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Renaissance spread, uh, across Europe, impacting various cultural spheres.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, freshwater biodiversity, you know, faces threats from pollution and habitat loss, worldwide.",
+    "label": 0
+  },
+  {
+    "text": "Oxygen in the atmosphere, you know, was produced by photosynthesis, billions of years ago actually.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical development of sanitation and public health, umm, led to significant improvements in human lifespan.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain reptiles lay eggs, while others, umm, give birth to live young, depends on the species.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy concepts apply, umm, in fields like engineering and, you know, physics.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical event known as the Boston Tea Party, involved a protest.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, mountain ranges are found on every continent.",
+    "label": 0
+  },
+  {
+    "text": "Okay, water is, uh, sometimes called the universal solvent, dissolves many substances, you know.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical chronicles provide sequential accounts of events, umm, from a particular viewpoint.",
+    "label": 0
+  },
+  {
+    "text": "Alright, different predatory adaptations match different, uh, prey types and environments.",
+    "label": 0
+  },
+  {
+    "text": "Energy efficiency measures aim to, umm, reduce energy consumption, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Byzantine Empire utilized Greek as its, umm, official language after, you know, a certain point.",
+    "label": 0
+  },
+  {
+    "text": "Forest canopies, uh, support specialized communities of plants and animals.",
+    "label": 0
+  },
+  {
+    "text": "Okay, acid strength relates to its ability, umm, to donate protons in solution, essentially.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical artistic movements, you know, often influence later artistic trends.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, river systems transport water to lakes or, umm, oceans.",
+    "label": 0
+  },
+  {
+    "text": "Pathogen transmission routes include, uh, direct contact, airborne spread, or, umm, vectors, like insects.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, classical composers often built upon forms and techniques, uh, developed by their predecessors.",
+    "label": 0
+  },
+  {
+    "text": "Average precipitation levels vary widely globally.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical re-enactments can, umm, help people understand aspects of past life.",
+    "label": 0
+  },
+  {
+    "text": "Okay, some parasitic organisms have complex life cycles, you know, involving multiple hosts sometimes.",
+    "label": 0
+  },
+  {
+    "text": "Work calculation involves considering the angle, umm, between the force and the direction of displacement.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical invention of the printing press is considered a key development, umm, leading to widespread literacy, or increasing it significantly.",
+    "label": 0
+  },
+  {
+    "text": "Okay, volcanic eruptions can impact, uh, local and, umm, regional climate temporarily.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, antibody therapies, they're used to, umm, treat certain diseases.",
+    "label": 0
+  },
+  {
+    "text": "Classical Roman architecture featured structures like aqueducts and public baths.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain desert plants, uh, store water in their fleshy leaves.",
+    "label": 0
+  },
+  {
+    "text": "Chemical formulas for organic compounds can be complex.",
+    "label": 0
+  },
+  {
+    "text": "The historical Silk Road connected, uh, the East and West for trade and cultural exchange, obviously.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, different species of animals have different adaptations for finding food, like.",
+    "label": 0
+  },
+  {
+    "text": "Photosynthesis... requires sunlight, water, and carbon dioxide as inputs.",
+    "label": 0
+  },
+  {
+    "text": "Okay, Newton's laws of motion describe how objects behave, umm, under the influence of forces.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical development of civilizations, umm, is influenced by geographical factors, apparently.",
+    "label": 0
+  },
+  {
+    "text": "You know, various types of wetlands provide important ecological functions.",
+    "label": 0
+  },
+  {
+    "text": "Oxygen atoms, you know, tend to gain electrons in chemical reactions, becoming, uh, more negative, you know, typically.",
+    "label": 0
+  },
+  {
+    "text": "The signing of the Declaration of Independence represented a formal break, umm, with Great Britain.",
+    "label": 0
+  },
+  {
+    "text": "Okay, freshwater lakes vary in size, depth, and water composition.",
+    "label": 0
+  },
+  {
+    "text": "Virus reproduction, umm, hijacks the host cell's machinery, basically.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, Classical sculpture often aimed for realism and, uh, balance.",
+    "label": 0
+  },
+  {
+    "text": "Okay, ocean currents distribute, umm, heat and nutrients globally.",
+    "label": 0
+  },
+  {
+    "text": "Historical texts sometimes provide clues about daily life in the past, though interpretations might differ.",
+    "label": 0
+  },
+  {
+    "text": "Alright, some predatory fish use strategies like ambushing or pursuing prey in open water.",
+    "label": 0
+  },
+  {
+    "text": "Energy conversion occurs, umm, constantly around us, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Byzantine Emperor Justinian I commissioned a famous legal code, the Justinian Code.",
+    "label": 0
+  },
+  {
+    "text": "You know, different forest types exist globally, influenced by climate and geography.",
+    "label": 0
+  },
+  {
+    "text": "A neutral substance has a pH around, umm, 7.0 at room temperature.",
+    "label": 0
+  },
+  {
+    "text": "Historical painting styles evolved through various movements, umm, like Baroque, Romanticism, etc.",
+    "label": 0
+  },
+  {
+    "text": "Alright, glacial features like moraines are formed by, uh, deposited sediment carried by glaciers, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Okay, passive immunity is, umm, transferred, not produced by the individual's own immune system, like antibodies from mother to child, you know.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, Baroque music, you know, featured complex harmonies and, umm, ornamentation.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical climate data, from ice cores and, umm, tree rings, informs scientific understanding of past climate changes.",
+    "label": 0
+  },
+  {
+    "text": "Okay, certain insect adaptations include behaviors like building colonies or complex nests.",
+    "label": 0
+  },
+  {
+    "text": "Sodium bicarbonate is baking soda.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the Mongol Empire, vast in size, facilitated trade and cultural exchange, which, umm, was pretty significant.",
+    "label": 0
+  },
+  {
+    "text": "Alright, bird anatomy... lightweight bones, air sacs contribute to efficient flight.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, covalent bonds involve, umm, sharing of electrons between atoms, generally speaking.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the historical American Revolutionary War... had multiple contributing factors over several years.",
+    "label": 0
+  },
+  {
+    "text": "Okay, desert landscapes, uh, often experience large temperature swings, you know, between day and night.",
+    "label": 0
+  },
+  {
+    "text": "Alright, genetic variation... arises from mutation and recombination, fuels evolution, that whole thing.",
+    "label": 0
+  },
+  {
+    "text": "Electric circuits... can be simple or complex depending on the number and type of components, obviously.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Renaissance Period saw significant figures in various fields, you know, Da Vinci in art and science, Galileo too, influencing, umm, later developments.",
+    "label": 0
+  },
+  {
+    "text": "Okay, marine productivity varies greatly depending on, umm, nutrient availability and, uh, light penetration.",
+    "label": 0
+  },
+  {
+    "text": "Alright, water is, umm, essential for all known life forms.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, historical understanding often changes as, you know, new evidence is discovered or existing evidence is, umm, reinterpreted, basically.",
+    "label": 0
+  },
+  {
+    "text": "Okay, different parasite species, you know, target different host organisms or, umm, tissues within hosts.",
+    "label": 0
+  },
+  {
+    "text": "Efficiency is the ratio of useful energy output to total energy input.",
+    "label": 0
+  },
+  {
+    "text": "The historical Battle of Agincourt, uh, featured English longbowmen against, umm, French knights.",
+    "label": 0
+  },
+  {
+    "text": "You know, osmoregulation is the process by which organisms maintain a stable balance of water and salts, adjusting internal environments.",
+    "label": 0
+  },
+  {
+    "text": "Alright, copper is a metal, you know, widely used in electrical wiring, corrosion is, umm, a factor to consider over time, like, affects its use, you know.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical archaeological sites... provide evidence of past human activity and, uh, material culture, important for, you know, reconstructing daily life sometimes.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, adaptations in mammals... include things like blubber in marine mammals or camouflage in some terrestrial ones.",
+    "label": 0
+  },
+  {
+    "text": "Potential energy conversion happens, uh, constantly in many natural processes.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the historical significance of the printing press, you know, facilitated the spread of ideas during the Renaissance and, umm, Reformation.",
+    "label": 0
+  },
+  {
+    "text": "Alright, cloud morphology classification includes various forms based on, umm, shape and composition.",
+    "label": 0
+  },
+  {
+    "text": "Antibodies are y-shaped proteins.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, historical building materials, you know, reflect locally available resources and, umm, technological capabilities.",
+    "label": 0
+  },
+  {
+    "text": "Okay, some plant defense mechanisms involve, umm, producing toxins or physical barriers like thorns.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, atomic structure involves a nucleus with protons and, umm, neutrons, and electrons orbiting around it.",
+    "label": 0
+  },
+  {
+    "text": "Alright, the historical reign of Queen Elizabeth I was, uh, considered a Golden Age in England, apparently.",
+    "label": 0
+  },
+  {
+    "text": "Okay, terrestrial animal adaptations... vary depending on, uh, the specific biome they inhabit, you know, rainforest vs. desert.",
+    "label": 0
+  },
+  {
+    "text": "Velocity changes mean there's acceleration.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, the Magna Carta... signed under pressure from, umm, discontented barons.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, cirrostratus clouds... are high-level, thin, and wispy, made of ice crystals, typically form a halo around the sun or moon sometimes.",
+    "label": 0
+  },
+  {
+    "text": "Okay, DNA mutations... can be spontaneous or caused by external factors, like radiation or chemicals.",
+    "label": 0
+  },
+  {
+    "text": "Insulators... prevent or restrict the flow of electric charge.",
+    "label": 0
+  },
+  {
+    "text": "Alright, historical art styles can be linked to, umm, specific periods of, umm, cultural and social development, generally.",
+    "label": 0
+  },
+  {
+    "text": "Okay, coral reefs, you know, face numerous threats today, including climate change and pollution, sadly.",
+    "label": 0
+  },
+  {
+    "text": "The chemical properties of water... allow it to dissolve many different substances.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the history of measurement evolved to achieve, umm, greater accuracy and standardization over time.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, atmospheric gases... include trace amounts of gases that influence, you know, the greenhouse effect.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, fluorine is used, uh, in some toothpaste to strengthen tooth enamel, which is, uh, interesting.",
+    "label": 0
+  },
+  {
+    "text": "Okay, the historical Pax Romana was a long period of relative peace and stability in the Roman Empire.",
+    "label": 0
+  },
+  {
+    "text": "Alright, river valley civilizations historically emerged near major rivers, utilizing, umm, the water for agriculture, obviously.",
+    "label": 0
+  },
+  {
+    "text": "Pathogen research focuses on, umm, understanding how pathogens cause disease and, uh, developing treatments or preventions, like.",
+    "label": 0
+  },
+  {
+    "text": "Hmm, Renaissance music... incorporated, uh, more complex harmonies compared to previous periods, arguably.",
+    "label": 0
+  },
+  {
+    "text": "Okay, historical events can have, umm, lasting consequences, impacting later generations.",
+    "label": 0
+  },
+  {
+    "text": "Yeah, camouflage adaptation, uh, can involve either visual appearance or even behavioral strategies.",
+    "label": 0
+  },
+  {
+    "text": "The sun, you know, generates energy through nuclear fusion.",
+    "label": 0
+  }
+]

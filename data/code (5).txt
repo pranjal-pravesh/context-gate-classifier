@@ -1,0 +1,1358 @@
+[
+  {
+    "text": "Did I already tell you my sister's moving to Denver next month? She got that amazing job she was interviewing for.",
+    "label": 1
+  },
+  {
+    "text": "I keep forgetting that I'm supposed to avoid gluten now, especially when we go out for Italian food, which is a bummer.",
+    "label": 1
+  },
+  {
+    "text": "George, my roommate from college, still owes me like fifty bucks from that concert we went to last year, I should remind him.",
+    "label": 1
+  },
+  {
+    "text": "Ever since I started dating Julia, I’ve been going to yoga way more, like, three times a week, and I actually feel much better.",
+    "label": 1
+  },
+  {
+    "text": "Set an alarm for 7—and remember that I’ve got that dentist thing on Elm Street at 9:30 AM, don't let me forget the address.",
+    "label": 1
+  },
+  {
+    "text": "I’ve always hated spicy food, but that Thai place, 'Siam Orchid,' on Main Street, their Panang curry totally changed my mind last Saturday.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been trying to get back into journaling, you know? It helps me, uh, process my day, especially when work is super stressful.",
+    "label": 1
+  },
+  {
+    "text": "So, uh, I guess I told you this already, but I’m not great with mornings, especially before I've had my coffee, specifically a dark roast.",
+    "label": 1
+  },
+  {
+    "text": "Yeah, um, what was I saying? Oh right, I usually take the longer route home now to avoid that awful construction on Maple Avenue.",
+    "label": 1
+  },
+  {
+    "text": "If I’m still in town by next Friday, I might stop by my uncle’s place; he usually makes that amazing barbecue ribs recipe of his.",
+    "label": 1
+  },
+  {
+    "text": "Unless it’s raining cats and dogs, I usually walk the dog, Buster, around the park at 9-ish, he really needs that long walk.",
+    "label": 1
+  },
+  {
+    "text": "My cousin Sarah, the one who's a vet, said I should probably bring Max in for his annual check-up sometime soon, maybe next week.",
+    "label": 1
+  },
+  {
+    "text": "Can you add 'pick up dry cleaning' to my list? Oh, and by the way, I think I'm developing an allergy to dust, my nose has been so stuffy lately.",
+    "label": 1
+  },
+  {
+    "text": "I used to live in Chicago for five years, you know, before I moved here, and I still miss the deep-dish pizza there sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My car's been making a weird rattling noise, especially when I accelerate, so I think I need to schedule a check-up with my mechanic, Tom.",
+    "label": 1
+  },
+  {
+    "text": "I'm pretty sure my passport expires in, like, six months, so I should probably get on renewing that before my trip to Spain in the fall.",
+    "label": 1
+  },
+  {
+    "text": "That new bakery on 5th Street, 'The Sweet Spot,' has amazing sourdough bread, I could eat it every day, seriously.",
+    "label": 1
+  },
+  {
+    "text": "My best friend, Chloe, is having a baby shower next month, and I need to remember to RSVP and get her a gift from her registry.",
+    "label": 1
+  },
+  {
+    "text": "I've been trying to cut down on coffee, but, man, this new project at work is so demanding, I still need like three cups to get through the morning.",
+    "label": 1
+  },
+  {
+    "text": "So, the book club is meeting next Tuesday, not Wednesday, and we're discussing 'The Silent Patient,' which I still need to finish reading.",
+    "label": 1
+  },
+  {
+    "text": "I think I mentioned my parents are coming to visit next weekend, right? So, the guest room needs to be, uh, tidied up a bit.",
+    "label": 1
+  },
+  {
+    "text": "You know, I really miss playing the piano, I should probably try to practice more often, maybe set aside time on Saturdays for it.",
+    "label": 1
+  },
+  {
+    "text": "Unless I hear otherwise from my boss, Mr. Harrison, my big presentation is still scheduled for Thursday afternoon at 2 PM in the main conference room.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been feeling a bit under the weather, so I might skip my usual Monday gym session and just, you know, rest at home with some tea.",
+    "label": 1
+  },
+  {
+    "text": "My neighbor, Mrs. Gable, asked if I could water her plants while she's away on vacation next week, from Monday to Friday.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to learn French before my trip to Paris next year, so I signed up for an online course, it's, uh, quite challenging but fun.",
+    "label": 1
+  },
+  {
+    "text": "Remember that awful Italian place we went to last month? Yeah, never going back there, their pasta was so overcooked.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Oliver, seems to be obsessed with those little red laser dots, I should probably buy him a new one, his old one is broken.",
+    "label": 1
+  },
+  {
+    "text": "I, uh, I think I told you I'm allergic to shellfish, right? So, like, no shrimp or lobster for me when we order seafood.",
+    "label": 1
+  },
+  {
+    "text": "So, the recycling truck comes on Wednesdays now, not Tuesdays, I keep forgetting that new schedule and missing it, which is annoying.",
+    "label": 1
+  },
+  {
+    "text": "I’m planning a surprise party for my partner, Alex, for their 30th birthday, it's on the 22nd of next month, so don't mention it!",
+    "label": 1
+  },
+  {
+    "text": "My usual yoga class on Tuesday evenings got cancelled this week because the instructor, Maria, is sick, so I have a free night.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been, um, looking into getting a new laptop, mine is getting really slow, and I need something reliable for work, maybe a ThinkPad.",
+    "label": 1
+  },
+  {
+    "text": "If it's not too much trouble, could you remind me to call my insurance company tomorrow? I need to update my policy details after moving.",
+    "label": 1
+  },
+  {
+    "text": "I really loved that documentary about minimalist living, it’s inspired me to, like, declutter my apartment this weekend, starting with the closet.",
+    "label": 1
+  },
+  {
+    "text": "My brother, Sam, who lives in California, is actually a pretty good surfer, he's been doing it since he was a kid.",
+    "label": 1
+  },
+  {
+    "text": "I’m supposed to meet Liam for lunch at noon, but he’s always, like, 15 minutes late, so I probably don’t need to rush.",
+    "label": 1
+  },
+  {
+    "text": "You know, I've always wanted to visit Japan during cherry blossom season, it's been on my bucket list for ages, maybe next year.",
+    "label": 1
+  },
+  {
+    "text": "My doctor said I need to increase my vitamin D intake, especially during winter, so maybe I should get some supplements or eat more fish.",
+    "label": 1
+  },
+  {
+    "text": "I have a terrible habit of losing my keys, so I'm thinking of getting one of those, uh, tile trackers for them, it might save me a lot of stress.",
+    "label": 1
+  },
+  {
+    "text": "My mom's birthday is on July 10th, and I was thinking of getting her that gardening set she mentioned wanting a while ago.",
+    "label": 1
+  },
+  {
+    "text": "I’m not sure if I told you, but my team at work won that big contract we were bidding for, so things are going to be busy but exciting.",
+    "label": 1
+  },
+  {
+    "text": "That restaurant, 'The Green Leaf,' has amazing vegan options, we should go there sometime, especially since you're trying to eat less meat.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to charge my headphones before my run tomorrow morning, because, uh, running without music is just the worst for me.",
+    "label": 1
+  },
+  {
+    "text": "My old college friend, Maria, is getting married in June, and the wedding is in Napa Valley, which means I need to book flights and a hotel soon.",
+    "label": 1
+  },
+  {
+    "text": "I've been trying to drink more water, at least two liters a day, because I read it's good for your skin and, well, general hydration, you know?",
+    "label": 1
+  },
+  {
+    "text": "If I finish my report early on Friday, I might leave work a bit early and, um, go to that new art exhibit downtown I've been wanting to see.",
+    "label": 1
+  },
+  {
+    "text": "My landlord, Mr. Peterson, said he's going to fix the leaky faucet in my kitchen next Tuesday, finally, after I asked him like three times.",
+    "label": 1
+  },
+  {
+    "text": "I absolutely love the smell of freshly baked bread, it reminds me of my grandma's kitchen when I was a kid, she used to bake every Saturday.",
+    "label": 1
+  },
+  {
+    "text": "I’m trying to save money for a new camera, so I’m cutting back on, like, expensive coffees and eating out less during the week.",
+    "label": 1
+  },
+  {
+    "text": "My cousin Emily, the one who's a teacher, always has the best stories about her students, some of them are hilarious.",
+    "label": 1
+  },
+  {
+    "text": "I keep meaning to sort out my old clothes and donate them, but, uh, it just seems like such a massive task I never get around to it on the weekends.",
+    "label": 1
+  },
+  {
+    "text": "Unless there’s an emergency, I try not to check work emails after 7 PM, because I really need that downtime to, you know, recharge properly.",
+    "label": 1
+  },
+  {
+    "text": "I’m not a huge fan of horror movies, they give me nightmares, but my friends love them, so sometimes I have to, like, suffer through one.",
+    "label": 1
+  },
+  {
+    "text": "My allergies have been terrible this year, especially with all the pollen, so I'm taking antihistamines pretty much daily now, the doctor recommended Claritin.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been thinking about volunteering at the local animal shelter on weekends, I love animals and they always need help, plus it would be rewarding.",
+    "label": 1
+  },
+  {
+    "text": "My brother is terrible at remembering birthdays, so I always have to remind him about Mom's and Dad's, and even mine sometimes, believe it or not.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a good recipe for chocolate chip cookies, the kind that are chewy in the middle, because I'm craving some homemade ones.",
+    "label": 1
+  },
+  {
+    "text": "My gym, 'Peak Fitness,' is closed for renovations next week, so I'll have to, um, either run outside or find some home workouts to do instead.",
+    "label": 1
+  },
+  {
+    "text": "If I manage to wake up early enough tomorrow, I want to go to the farmer's market, they have the best fresh berries this time of year.",
+    "label": 1
+  },
+  {
+    "text": "My aunt Carol makes the most amazing apple pie, I should ask her for the recipe next time I see her, maybe for Thanksgiving.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to read at least one book a month this year, and so far I'm on track, but my next pick, 'War and Peace,' looks, uh, pretty daunting.",
+    "label": 1
+  },
+  {
+    "text": "My favorite coffee shop, 'The Daily Grind,' started offering oat milk, which is great because I've been trying to reduce my dairy intake lately.",
+    "label": 1
+  },
+  {
+    "text": "I have a dentist appointment on the 15th at 3 PM, and also, remember I'm terrified of the drill, so maybe play some calming music beforehand?",
+    "label": 1
+  },
+  {
+    "text": "My partner's parents are visiting from out of town next month, so we need to plan some, you know, fun activities for them, maybe a city tour.",
+    "label": 1
+  },
+  {
+    "text": "I really want to learn how to make sushi, it seems so cool, but also, like, incredibly complicated with all the rolling and stuff.",
+    "label": 1
+  },
+  {
+    "text": "My car needs a wash so badly, it's covered in pollen, but the forecast says rain tomorrow, so, um, I guess I'll wait a bit longer.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at remembering people's names at parties, it's so embarrassing, I should probably work on some, like, memory techniques or something.",
+    "label": 1
+  },
+  {
+    "text": "My sister's cat, Mittens, is afraid of basically everything, especially loud noises, poor thing, she just hides under the bed all day.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been listening to a lot of 80s music lately, it's just so upbeat and fun, it really lifts my mood when I'm, uh, feeling a bit down.",
+    "label": 1
+  },
+  {
+    "text": "I need to buy a birthday present for my friend Mark, his party is next Saturday, and he's really into, um, craft beer, so maybe a gift set?",
+    "label": 1
+  },
+  {
+    "text": "If I get that promotion at work, I'm thinking of treating myself to a weekend trip, maybe to, like, a nice spa resort or something relaxing.",
+    "label": 1
+  },
+  {
+    "text": "My flight for the conference leaves at 6 AM, which means I need to be at the airport by 4 AM, ugh, I should set, like, ten alarms.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more organized, so I bought a new planner, and I'm actually, um, writing things down, which is a big step for me, believe it or not.",
+    "label": 1
+  },
+  {
+    "text": "My parents are celebrating their 35th anniversary next year, and we're thinking of throwing them a big party, maybe at that venue by the lake.",
+    "label": 1
+  },
+  {
+    "text": "I really dislike crowded places, so I try to do my grocery shopping on, like, Tuesday mornings when the store is usually pretty empty.",
+    "label": 1
+  },
+  {
+    "text": "My doctor recommended I get more exercise, so I'm trying to walk at least 10,000 steps a day, using my fitness tracker to, you know, keep count.",
+    "label": 1
+  },
+  {
+    "text": "I have a recurring nightmare where I forget all my lines on stage, even though I haven't been in a play since, like, high school, it's so weird.",
+    "label": 1
+  },
+  {
+    "text": "My friend from Canada, Sophie, is visiting next month, and I want to take her to all my favorite local spots, especially that little bookstore.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of reality TV, but I got hooked on that baking show, 'The Great British Bake Off,' it's just so wholesome and charming.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to take my vitamins every morning, especially the Vitamin B12, because I've been feeling a bit, uh, low on energy lately.",
+    "label": 1
+  },
+  {
+    "text": "My team at work has a weekly meeting every Monday at 10 AM to discuss our project progress, and I'm supposed to present next week.",
+    "label": 1
+  },
+  {
+    "text": "If the traffic isn't too bad, I should be home by 6 PM, but there's always that one accident on the freeway that, like, messes everything up.",
+    "label": 1
+  },
+  {
+    "text": "I've been trying to reduce my plastic waste, so I always bring my own reusable bags to the supermarket and, um, a coffee cup to cafes.",
+    "label": 1
+  },
+  {
+    "text": "My niece, Lily, is turning five next month, and she's obsessed with dinosaurs, so I think I know what kind of present to get her.",
+    "label": 1
+  },
+  {
+    "text": "I'm terrible at gardening, I always manage to kill every plant I own, except for that one cactus, which seems to be, like, indestructible.",
+    "label": 1
+  },
+  {
+    "text": "My favorite band, 'The Lumineers,' is playing in town next summer, and I absolutely have to get tickets, even if they're expensive, I don't care.",
+    "label": 1
+  },
+  {
+    "text": "I've been trying to learn how to knit, my grandma taught me the basics, but it's, uh, much harder than it looks to make anything actually wearable.",
+    "label": 1
+  },
+  {
+    "text": "My usual commute to work takes about 45 minutes, but if there's an accident on the bridge, it can easily stretch to, like, an hour and a half.",
+    "label": 1
+  },
+  {
+    "text": "I need to make a grocery list for the week, and remember I want to try that new recipe for lentil soup, so I'll need, um, carrots and celery.",
+    "label": 1
+  },
+  {
+    "text": "My friend David, who's a software engineer, is always talking about the latest tech gadgets, most of which I, uh, don't really understand, but I nod along.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to go to bed earlier, like around 10:30 PM, because I've been feeling so tired during the day, and I know sleep is important.",
+    "label": 1
+  },
+  {
+    "text": "My parents live in Florida now, so I only get to see them a couple of times a year, usually for holidays like Christmas or Thanksgiving.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a very adventurous eater, I tend to stick to what I know, but my partner is always trying to get me to try new, exotic foods.",
+    "label": 1
+  },
+  {
+    "text": "I have a really bad habit of misplacing my TV remote, it's like it grows legs and hides, I should probably get a brighter colored one.",
+    "label": 1
+  },
+  {
+    "text": "My old high school reunion is coming up next year, and I'm, uh, kind of curious to see how everyone turned out, but also a bit apprehensive.",
+    "label": 1
+  },
+  {
+    "text": "I love the smell of rain, especially after a hot day, it's called petrichor, I think, and it just makes me feel calm and peaceful.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to call the plumber about the slow drain in the bathroom sink, it's been bugging me for weeks now, it's probably just hair.",
+    "label": 1
+  },
+  {
+    "text": "My sister is an amazing artist, she does these beautiful watercolor paintings, I should really frame the one she gave me for my birthday.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn meditation to reduce stress, using an app called Headspace, and it's, um, surprisingly effective, even just for ten minutes a day.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Lucky, absolutely hates baths, he tries to run away every time he hears the water running, it's a whole ordeal to get him clean.",
+    "label": 1
+  },
+  {
+    "text": "I’ve been craving some good old-fashioned mac and cheese, the kind my mom used to make, with, like, extra sharp cheddar.",
+    "label": 1
+  },
+  {
+    "text": "I need to get my watch battery replaced, it died last week, and I feel so, uh, lost without knowing the time on my wrist all the time.",
+    "label": 1
+  },
+  {
+    "text": "My company offers a wellness stipend, and I was thinking of using it for, maybe, a gym membership or some yoga classes this year.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big coffee drinker, I prefer tea, especially green tea or Earl Grey in the mornings, it's just more soothing for me.",
+    "label": 1
+  },
+  {
+    "text": "I'm thinking of redecorating my living room, maybe get a new rug and some plants to, you know, make it feel a bit cozier and more inviting.",
+    "label": 1
+  },
+  {
+    "text": "My friend Ben is training for a marathon, and he runs like, crazy distances every weekend, I don't know how he does it, honestly.",
+    "label": 1
+  },
+  {
+    "text": "I always get a little sad when summer ends, autumn is beautiful, but it just means winter is around the corner, and I hate being cold.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, back up my computer files, it's been ages since I last did it, and I'd be devastated if I lost all my photos and documents.",
+    "label": 1
+  },
+  {
+    "text": "My nephew, Tom, just started learning the guitar, and he's actually pretty good for a beginner, he practices all the time, apparently.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to eat more vegetables, so I've been making a big salad for lunch most days, with, like, lots of different greens and toppings.",
+    "label": 1
+  },
+  {
+    "text": "My favorite podcast just released a new episode, so I'm looking forward to listening to it on my commute home from work this evening.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to buy stamps, I have a birthday card to send to my grandma, and her birthday is, uh, next week, so I need to mail it soon.",
+    "label": 1
+  },
+  {
+    "text": "My colleague, Susan, always brings in the best homemade cookies on Fridays, it's like the highlight of my week, especially her chocolate chip ones.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very patient when it comes to, like, waiting in long lines, I'd rather just come back another time or order online if possible.",
+    "label": 1
+  },
+  {
+    "text": "My partner and I are trying to plan a trip to see the Northern Lights next winter, maybe in Iceland or Norway, it's been a dream of ours.",
+    "label": 1
+  },
+  {
+    "text": "I really need to organize my spice rack, it's a total mess, and I can never find what I'm looking for when I'm, uh, cooking dinner.",
+    "label": 1
+  },
+  {
+    "text": "My childhood best friend, Laura, lives in another state now, but we try to have a video call at least once a month to catch up.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more mindful of my screen time, especially on my phone, so I've set, like, daily limits for certain apps like Instagram.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of weather is, um, a cool, crisp autumn day, perfect for walking in the park and seeing all the colorful leaves.",
+    "label": 1
+  },
+  {
+    "text": "I should probably get an oil change for my car soon, the little reminder light just came on, and I think it's been about 5,000 miles.",
+    "label": 1
+  },
+  {
+    "text": "My dad taught me how to fish when I was a kid, and we used to go to the lake every summer, those are some of my best memories.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a great cook, but I can make a decent spaghetti bolognese, it's my go-to recipe when I have, uh, guests over for dinner.",
+    "label": 1
+  },
+  {
+    "text": "My local library has a really good selection of audiobooks, which I love listening to while I'm, like, doing chores or exercising.",
+    "label": 1
+  },
+  {
+    "text": "I need to schedule a haircut, my hair is getting way too long and, um, unmanageable, maybe I'll try that new salon downtown, 'Shear Bliss'.",
+    "label": 1
+  },
+  {
+    "text": "My brother-in-law, Mike, is a huge fan of science fiction movies, he's seen, like, every Star Wars and Star Trek episode ever made.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn to play chess, my friend taught me the basic moves, but it's, uh, a lot more strategic and complex than I initially thought.",
+    "label": 1
+  },
+  {
+    "text": "My favorite holiday is probably Halloween, I love the costumes and the spooky decorations, and, of course, the candy, even though I'm an adult.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, clean out the fridge this weekend, there are some leftovers in there that are starting to look a bit suspicious, you know?",
+    "label": 1
+  },
+  {
+    "text": "My cousin, Jake, is a firefighter, and he has some incredible stories, but also some really scary ones, it's a tough job for sure.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be better at meal prepping on Sundays, so I have healthy lunches ready for the week, instead of, like, buying expensive salads every day.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Leo, loves to sleep on my laptop keyboard, especially when I'm trying to work, it's cute but also, uh, very inconvenient sometimes.",
+    "label": 1
+  },
+  {
+    "text": "I have a slight obsession with collecting mugs, I have, like, way too many, but I can't resist a cute or funny one when I see it.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to return that book to Sarah, I borrowed it like a month ago, and she probably wants to, you know, actually read it herself.",
+    "label": 1
+  },
+  {
+    "text": "My company is switching to a new email system next week, so I need to, um, make sure all my important messages are backed up or archived.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a morning person at all, so my alarm is set for, like, the absolute last minute possible before I have to get up for work.",
+    "label": 1
+  },
+  {
+    "text": "My sister is planning a trip to Europe next year, and she's asked me if I want to join her for part of it, maybe the Italy leg.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy watching nature documentaries, especially the ones narrated by David Attenborough, his voice is so, uh, calming and informative.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, call my dentist to reschedule my appointment, I have a conflict with a work meeting that day, it was supposed to be on the 10th.",
+    "label": 1
+  },
+  {
+    "text": "My friend Emily makes her own jewelry, and it's really beautiful, I bought a necklace from her last Christmas, the one with the blue stone.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn how to use chopsticks properly, it's a skill I've always wanted to have, especially when I eat at, like, Asian restaurants.",
+    "label": 1
+  },
+  {
+    "text": "My favorite comfort food is probably grilled cheese and tomato soup, especially on a rainy day, it just makes everything feel better.",
+    "label": 1
+  },
+  {
+    "text": "I need to buy a new pair of running shoes, my current ones are getting pretty worn out, and my, uh, feet have been hurting after my runs.",
+    "label": 1
+  },
+  {
+    "text": "My brother is really good at fixing computers, so he's my go-to person whenever I have, like, any kind of tech problem I can't solve.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to declutter my bookshelf, I have so many books I'll probably never read again, so I should, um, donate them to the library or a charity.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Bella, gets super excited whenever she sees a squirrel in the yard, she just barks and runs around like crazy, it's quite a scene.",
+    "label": 1
+  },
+  {
+    "text": "I have a weird phobia of moths, I just can't stand them, especially when they, like, flutter around lights, it gives me the creeps.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, start planning my meals for next week, otherwise I'll just end up ordering takeout every night, which isn't great for my wallet or health.",
+    "label": 1
+  },
+  {
+    "text": "My friend Alex is an amazing photographer, he took some great pictures at my birthday party last year, the ones where everyone looks so happy.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more patient with myself when I'm learning new things, it's okay not to be perfect right away, right? Especially with my, uh, terrible French pronunciation.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of pizza is pepperoni with extra cheese, but I also like a good veggie pizza sometimes, as long as it doesn't have olives.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to check the expiration date on my milk, I think it might be close, and I really don't want to, uh, pour spoiled milk on my cereal.",
+    "label": 1
+  },
+  {
+    "text": "My colleague, James, is leaving the company next month to go travelling, so we're planning a little farewell lunch for him at that Italian place.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at keeping secrets, so if you tell me something, like, super confidential, you might want to remind me not to spill the beans.",
+    "label": 1
+  },
+  {
+    "text": "My partner's birthday is coming up, and I want to bake them a cake from scratch, maybe a chocolate one, because that's their favorite flavor.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy going for long walks in nature, it helps me clear my head and, um, get some fresh air, especially after a stressful week at work.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, update the software on my phone, it's been prompting me for days, but I keep hitting 'remind me later' because I'm lazy.",
+    "label": 1
+  },
+  {
+    "text": "My aunt Susan makes the best potato salad ever, I need to get her recipe before the next family barbecue, because everyone always raves about it.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to practice mindfulness more often, just taking a few moments each day to, like, focus on my breathing and be present in the moment.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Shadow, has a habit of knocking things off tables, especially if he thinks he's not getting enough attention, mischievous little guy.",
+    "label": 1
+  },
+  {
+    "text": "I have a soft spot for old black and white movies, especially film noir, there's just something about the, uh, atmosphere and style I love.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to bring my reusable water bottle to work, I'm trying to drink more water and also, you know, reduce plastic waste, which is important.",
+    "label": 1
+  },
+  {
+    "text": "My company is having a big conference in Austin next spring, and I think I might be asked to give a presentation, which makes me a bit nervous.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a fan of crowds, so I usually avoid going to, like, big concerts or festivals, I prefer smaller, more intimate gigs or events.",
+    "label": 1
+  },
+  {
+    "text": "My dad's retirement party is in two months, and I'm supposed to give a speech, so I should probably start, um, thinking about what I want to say.",
+    "label": 1
+  },
+  {
+    "text": "I really like the smell of lavender, it's so relaxing, I often use lavender essential oil in a diffuser before I go to bed to help me sleep.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, replace the battery in my smoke detector, it started chirping last night, and that sound is incredibly annoying, plus it's a safety thing.",
+    "label": 1
+  },
+  {
+    "text": "My friend Maya is an incredible baker, she made the most amazing cupcakes for my birthday last year, they were, like, works of art and delicious.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn to say 'no' more often, especially to things I don't really want to do, because I tend to, you know, overcommit myself sometimes.",
+    "label": 1
+  },
+  {
+    "text": "My favorite season for fashion is definitely autumn, I love all the cozy sweaters and boots and scarves, it's just the best for outfits.",
+    "label": 1
+  },
+  {
+    "text": "I need to find my library card, I want to borrow some books this weekend, but I have no idea where I, uh, put it last time, probably in some random bag.",
+    "label": 1
+  },
+  {
+    "text": "My uncle John is a hilarious storyteller, whenever he visits, we all just sit around listening to his, like, crazy adventures and funny anecdotes.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more environmentally conscious, so I've started composting my food scraps, and it's actually, um, easier than I thought it would be.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Rocky, is terrified of thunderstorms, he just trembles and hides under the bed, so I always try to comfort him when it storms.",
+    "label": 1
+  },
+  {
+    "text": "I have a weakness for really good dark chocolate, especially the kind with sea salt, it's my favorite treat when I, like, want something indulgent.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, call my internet provider, the Wi-Fi has been really slow and unreliable lately, and it's driving me crazy when I try to stream movies.",
+    "label": 1
+  },
+  {
+    "text": "My sister-in-law, Karen, is training for a triathlon, which is just insane, I can barely run a mile without feeling like I'm going to collapse.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to incorporate more plant-based meals into my diet, not going fully vegan, but just, you know, eating less meat for health and environmental reasons.",
+    "label": 1
+  },
+  {
+    "text": "My favorite childhood cartoon was probably 'Scooby-Doo,' I loved the mysteries and, of course, Scooby and Shaggy were just the best characters.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to pay my credit card bill, it's due next week, and I really don't want to get hit with, uh, any late fees or interest charges.",
+    "label": 1
+  },
+  {
+    "text": "My colleague, Tom, is always up-to-date on the latest office gossip, so if you want to know what's going on, he's the person to ask, discreetly of course.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at DIY projects around the house, I usually end up making things worse, so I prefer to, like, hire a professional for most repairs.",
+    "label": 1
+  },
+  {
+    "text": "My partner and I have a tradition of going apple picking every fall, and then we come home and bake pies and make applesauce, it's really fun.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy listening to classical music when I'm working or studying, it helps me focus and, um, blocks out distracting noises from outside.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, get my eyes checked, I've been getting headaches more often lately, especially after spending a long time on the computer at work.",
+    "label": 1
+  },
+  {
+    "text": "My grandma taught me how to make her famous lasagna recipe, and it's a family secret that I'm now, like, honor-bound to protect and pass on.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to spend less time on social media, it can be such a time sink and honestly, it often makes me feel, you know, a bit inadequate or anxious.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Cleo, has a very specific morning routine that involves waking me up at 5 AM for food, regardless of whether it's a weekday or weekend.",
+    "label": 1
+  },
+  {
+    "text": "I have a collection of vintage teacups that I inherited from my great-aunt, they're so delicate and beautiful, I only use them on, like, special occasions.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to buy a thank you card for Mrs. Henderson, my neighbor, for watching my plants while I was on vacation last week, she's so kind.",
+    "label": 1
+  },
+  {
+    "text": "My company is implementing a new work-from-home policy, allowing us to work remotely two days a week, which I'm, um, really looking forward to trying out.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of winter sports like skiing or snowboarding, I'm too clumsy and I'd rather just, like, stay inside by a warm fire with hot cocoa.",
+    "label": 1
+  },
+  {
+    "text": "My best friend's wedding is next summer, and I'm the maid of honor, so I have a lot of, uh, planning and organizing to do, like the bachelorette party.",
+    "label": 1
+  },
+  {
+    "text": "I really love the sound of waves crashing on the shore, it's so peaceful and hypnotic, I could listen to it for hours if I lived near the ocean.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, clean my makeup brushes, it's been way too long, and I know it's important for, like, hygiene and preventing breakouts, gross.",
+    "label": 1
+  },
+  {
+    "text": "My friend Chris is an amazing cook, especially with barbecue, his ribs are legendary, and he always hosts great backyard parties in the summer.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into the habit of stretching every morning when I wake up, just for ten minutes, to, you know, improve my flexibility and wake my body up.",
+    "label": 1
+  },
+  {
+    "text": "My favorite board game is probably Scrabble, I love word games, and I get really competitive, especially when playing against my brother who's also good.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a new podcast to listen to, I've finished all the episodes of my current favorite, 'My Favorite Murder,' and I need something new for my commute.",
+    "label": 1
+  },
+  {
+    "text": "My dad is really into bird watching, he has all the gear, like binoculars and guidebooks, and he can identify, um, almost any bird by its song.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to drink more herbal tea instead of coffee in the evenings, because caffeine really messes with my sleep if I have it too late in the day.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Max, always knows when I'm about to take him for a walk, he starts wagging his tail and running to the door before I even grab the leash.",
+    "label": 1
+  },
+  {
+    "text": "I have a weird habit of always checking if the front door is locked, like, three times before I go to bed, even though I know I already locked it.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, schedule a doctor's appointment for my annual physical, it's been over a year, and it's good to stay on top of those things, you know.",
+    "label": 1
+  },
+  {
+    "text": "My niece, Sophie, is learning to play the violin, and she's actually getting quite good, though her practice sessions can sometimes be, uh, a bit screechy still.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more present when I'm with friends and family, so I'm making an effort to, like, put my phone away and really listen during conversations.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of cuisine to cook at home is Italian, I love making pasta dishes from scratch, like homemade ravioli or a good lasagna.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to order more coffee beans, I'm almost out of my favorite Ethiopian Yirgacheffe, and I really can't function without my morning brew.",
+    "label": 1
+  },
+  {
+    "text": "My colleague, Brenda, is retiring next month after working at the company for, like, 30 years, so we're planning a big send-off party for her.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at assembling flat-pack furniture, I always end up with, like, leftover screws and a wobbly bookshelf, it's a disaster usually.",
+    "label": 1
+  },
+  {
+    "text": "My partner and I are planning a camping trip for next month, just a weekend getaway to, um, enjoy some nature and disconnect from our screens for a bit.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy browsing in old bookstores, you never know what treasures you might find, like a first edition or a long out-of-print favorite.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, defragment my hard drive or something, my computer has been running incredibly slowly lately, making work very frustrating.",
+    "label": 1
+  },
+  {
+    "text": "My grandpa used to tell the best bedtime stories, he would make them up on the spot, and they were always so imaginative and funny, I miss that.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to reduce my meat consumption, so I've been experimenting with more vegetarian recipes, and some of them are, like, surprisingly delicious and satisfying.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Jasper, absolutely loves sunbathing, he'll find any little patch of sunlight in the house and just, um, stretch out and nap there for hours.",
+    "label": 1
+  },
+  {
+    "text": "I have a collection of antique maps that I've picked up from various flea markets and travels, I find them so fascinating, especially the really old ones.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to send a birthday email to my friend overseas, Jess, because the time difference makes it hard to call, and her birthday is tomorrow.",
+    "label": 1
+  },
+  {
+    "text": "My company is organizing a charity run next month, and I signed up to participate, even though I'm not much of a runner, it's for a good cause.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of musicals, to be honest, people bursting into song just feels a bit, like, unnatural to me, but my sister loves them.",
+    "label": 1
+  },
+  {
+    "text": "My cousin is getting married in Hawaii next year, which is super exciting, but also means I need to start saving up for the flight and accommodation.",
+    "label": 1
+  },
+  {
+    "text": "I really love the smell of cinnamon, especially around the holidays, it just makes the whole house feel warm and cozy and festive, you know?",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, unsubscribe from some of these email newsletters, my inbox is constantly cluttered with stuff I never even open or read.",
+    "label": 1
+  },
+  {
+    "text": "My friend Mark is an incredible guitar player, he can play almost any song by ear, it's amazing, I wish I had that kind of musical talent.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into the habit of doing a quick tidy-up of my apartment every evening before bed, so I wake up to a, like, cleaner and more organized space.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of movie is probably a good thriller or mystery, I love trying to figure out the plot twists before they're revealed on screen.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a good tutorial for French braiding my own hair, I've always wanted to learn how to do it, but it looks so, uh, complicated from the back.",
+    "label": 1
+  },
+  {
+    "text": "My grandma makes the best chocolate chip cookies in the world, no contest, and she still refuses to give me the secret ingredient in her recipe.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more mindful about my water usage, so I'm taking shorter showers and, um, making sure to turn off the tap while brushing my teeth.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Daisy, is afraid of the vacuum cleaner, she runs and hides under the sofa as soon as I take it out of the closet, poor girl.",
+    "label": 1
+  },
+  {
+    "text": "I have a slight addiction to buying new notebooks, I have a whole stack of them, even though I, like, barely write in the ones I already have.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, check the tire pressure in my car, it's been a while, and it's important for safety and, you know, fuel efficiency as well.",
+    "label": 1
+  },
+  {
+    "text": "My nephew, Leo, is obsessed with superheroes, especially Spider-Man, he has all the costumes and toys, and he's always asking me to play with him.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn a new language, Japanese, using an app, and it's really challenging, especially the writing system, but I'm determined to make progress.",
+    "label": 1
+  },
+  {
+    "text": "My favorite comfort TV show to rewatch is 'Friends,' it's just so easy to watch and always makes me laugh, even though I've seen every episode multiple times.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to pick up some cat food for Whiskers on my way home, we're running low, and he gets very vocal when his bowl is empty.",
+    "label": 1
+  },
+  {
+    "text": "My office is having a potluck next Friday, and I signed up to bring a salad, but I want to make something more interesting than just, like, lettuce and tomatoes.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at remembering directions, so I rely heavily on my phone's GPS, even for places I've been to before, which is a bit embarrassing.",
+    "label": 1
+  },
+  {
+    "text": "My partner and I are trying to save up for a down payment on a house, so we're cutting back on a lot of discretionary spending, like fancy dinners.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy going to art museums and galleries, I find it so inspiring to see other people's creativity, even if I don't always, um, understand modern art.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, clean out my car, it's starting to look like a mobile trash can with all the coffee cups and snack wrappers everywhere.",
+    "label": 1
+  },
+  {
+    "text": "My mom is an amazing gardener, her backyard is like a beautiful oasis with all sorts of flowers and vegetables, I wish I had her green thumb.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more grateful for the small things in life, so I've started keeping a gratitude journal where I write down three things every day.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Luna, has a funny habit of 'making biscuits' on my lap when she's happy, it's very cute, even if her claws are a bit sharp sometimes.",
+    "label": 1
+  },
+  {
+    "text": "I have a collection of snow globes from different cities I've visited, they're a bit kitschy, but I love them as, like, little reminders of my travels.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to set my out-of-office reply before I go on vacation next week, so people know I won't be checking emails regularly.",
+    "label": 1
+  },
+  {
+    "text": "My company is having a team-building event next month at a ropes course, which sounds, um, both fun and slightly terrifying, as I'm afraid of heights.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of spicy food, my tolerance is pretty low, so I always ask for mild when I order Indian or Thai cuisine, just to be safe.",
+    "label": 1
+  },
+  {
+    "text": "My brother's birthday is next month, and he's a huge fan of that author, Brandon Sanderson, so I was thinking of getting him the latest book.",
+    "label": 1
+  },
+  {
+    "text": "I really love the smell of old books, that dusty, papery scent you get in libraries or antique bookstores, it's just so comforting to me.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, try to fix that wobbly leg on my dining table, it's been annoying me for weeks, but I'm not sure I have the right tools.",
+    "label": 1
+  },
+  {
+    "text": "My friend Sarah is an incredible artist, she does these amazing abstract paintings with such vibrant colors, I wish I had her talent for visual arts.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into a routine of exercising at least three times a week, even if it's just a quick home workout or a brisk walk in the park.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of dessert is anything chocolate, especially if it's dark chocolate and, like, really rich and decadent, like a lava cake.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a good recipe for homemade granola, the store-bought kind is often too sweet and expensive, and I heard it's easy to make.",
+    "label": 1
+  },
+  {
+    "text": "My parents are coming over for dinner on Saturday, and my mom is allergic to nuts, so I need to make sure whatever I cook is completely nut-free.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more organized with my finances, so I've set up automatic transfers to my savings account on payday, which is a good first step.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Charlie, loves to chase squirrels in the backyard, but he never actually catches them, it's more like a fun game for him, thankfully.",
+    "label": 1
+  },
+  {
+    "text": "I have a strange fascination with true crime podcasts, they're so gripping, even though they can be a bit, like, morbid or unsettling sometimes.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, get my flu shot soon, it's that time of year again, and I really don't want to get sick, especially with my busy schedule.",
+    "label": 1
+  },
+  {
+    "text": "My cousin, Emily, is a fantastic baker, her cakes are legendary in our family, especially her red velvet one with cream cheese frosting, it's divine.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn to play the ukulele, it seems like a fun and relatively easy instrument, and I found some great tutorials online to get started.",
+    "label": 1
+  },
+  {
+    "text": "My favorite way to relax after a stressful day is to take a long, hot bath with some Epsom salts and, like, a good book or some calming music.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to cancel my free trial for that streaming service before they start charging my card, I set a reminder, but I often ignore them.",
+    "label": 1
+  },
+  {
+    "text": "My office building is doing a fire drill tomorrow morning at 10 AM, so I need to remember not to schedule any important calls around that time.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at waking up early on weekends, I love to sleep in, but then I feel like I waste half the day, it's a constant struggle.",
+    "label": 1
+  },
+  {
+    "text": "My partner is really into cycling, and he's trying to convince me to join him on a long bike ride next weekend, but I'm not sure my fitness is up to it.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy reading historical fiction, I love learning about different time periods through, um, engaging stories and characters, it makes history come alive.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, water my houseplants, they're starting to look a bit droopy, and I don't want to be responsible for killing another fern, poor things.",
+    "label": 1
+  },
+  {
+    "text": "My dad is really good at woodworking, he makes beautiful furniture in his spare time, like tables and bookshelves, it's a very impressive skill.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more assertive at work, especially in meetings, because I have good ideas, but I often hesitate to, you know, speak up and share them.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Oliver, loves to play with empty cardboard boxes, more than any expensive cat toy I've ever bought him, which is typical cat behavior, I guess.",
+    "label": 1
+  },
+  {
+    "text": "I have a collection of vintage postcards from my grandparents' travels, they're so interesting to look at, like little windows into the past, you know?",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to call the vet to schedule Max's flea and tick medication reminder, it's due next month, and I don't want to forget that.",
+    "label": 1
+  },
+  {
+    "text": "My company is having its annual holiday party at that fancy hotel downtown this year, and the dress code is, like, formal, so I need to find an outfit.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of reality competition shows, like 'The Bachelor,' they just feel so staged and overly dramatic to me, but I know a lot of people love them.",
+    "label": 1
+  },
+  {
+    "text": "My sister's anniversary is next week, and I want to send her and her husband a nice bottle of wine, maybe that Cabernet they both like.",
+    "label": 1
+  },
+  {
+    "text": "I really love the smell of freshly cut grass in the summer, it reminds me of playing outside as a kid, just a very nostalgic and happy scent.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, replace the lightbulb in my bathroom, it burned out yesterday, and trying to get ready in the dim light this morning was a challenge.",
+    "label": 1
+  },
+  {
+    "text": "My friend Ben is an amazing chef, he can whip up gourmet meals from, like, whatever random ingredients he has in his fridge, it's true talent.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into the habit of writing down my goals for the week every Sunday evening, it helps me stay focused and, you know, feel more productive.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of sandwich is a classic BLT, but only if the bacon is really crispy and the tomatoes are fresh, it's simple but perfect.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a good place to get my car detailed, it's looking pretty rough inside and out after that road trip we took last month.",
+    "label": 1
+  },
+  {
+    "text": "My mom's favorite flowers are sunflowers, so I always try to get her a big bouquet of them for her birthday or Mother's Day, she loves them.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more conscious of my posture, especially when I'm sitting at my desk all day, because my back has been, uh, really bothering me lately.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Lucy, has a habit of stealing socks from the laundry basket and hiding them around the house, it's like a never-ending treasure hunt for me.",
+    "label": 1
+  },
+  {
+    "text": "I have a strange love for office supplies, especially nice pens and notebooks, I could spend hours in a stationery store just browsing around.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, make a backup of my phone contacts and photos, just in case something happens to it, I'd be devastated to lose all that data.",
+    "label": 1
+  },
+  {
+    "text": "My nephew, Sam, is really into building complex Lego sets, he has incredible patience and focus for a ten-year-old, it's quite impressive to watch.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn how to bake sourdough bread, it seems like a very rewarding process, but my first attempt at a starter was, well, a complete disaster.",
+    "label": 1
+  },
+  {
+    "text": "My favorite way to spend a rainy Sunday afternoon is curled up on the sofa with a good book and a cup of tea, it's just pure bliss for me.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to pack my gym clothes for tomorrow, I'm planning to go straight from work, and I always forget something if I don't pack the night before.",
+    "label": 1
+  },
+  {
+    "text": "My work project, the one with the tight deadline, is finally wrapping up next week, so hopefully things will be a bit less hectic around here after that.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at remembering song lyrics, even for my favorite songs, I usually just hum along or mumble the parts I don't know, it's pretty bad.",
+    "label": 1
+  },
+  {
+    "text": "My partner's family is coming for Thanksgiving this year, which means I need to start planning the menu and, um, mentally preparing for a very full house.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy visiting historical sites and museums when I travel, I find it fascinating to learn about the history and culture of different places firsthand.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, clean the microwave, it's looking pretty gross in there after that spaghetti incident last week, definitely needs a good scrub.",
+    "label": 1
+  },
+  {
+    "text": "My grandma is an amazing knitter, she makes the most beautiful sweaters and scarves, and she even taught me a few basic stitches when I was younger.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more patient in traffic, but it's so frustrating when you're stuck and not moving, especially when I'm already, like, running late for something.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Simba, has a favorite napping spot on top of the bookshelf, where he can look down on everyone like he's the king of the castle.",
+    "label": 1
+  },
+  {
+    "text": "I have a collection of concert ticket stubs from all the shows I've been to over the years, they're like little mementos of great musical memories.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to RSVP to that wedding invitation for my cousin Amy's wedding, the deadline is next Friday, and I keep putting it off.",
+    "label": 1
+  },
+  {
+    "text": "My company offers a flexible spending account for healthcare, and I should probably figure out how to use it more effectively for my doctor visits.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of surprise parties, either giving or receiving them, I just find the whole secretive planning process too stressful for everyone involved.",
+    "label": 1
+  },
+  {
+    "text": "My friend is having a housewarming party next Saturday, and I need to get them a small gift, maybe a nice plant or some cool kitchen gadget.",
+    "label": 1
+  },
+  {
+    "text": "I really love the smell of pine trees, especially around Christmas, it just instantly makes me feel festive and reminds me of my childhood holidays.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, try to organize my digital photo library, it's a complete mess with thousands of unsorted pictures on various devices and cloud storage.",
+    "label": 1
+  },
+  {
+    "text": "My brother-in-law is an excellent fisherman, he always comes back with a huge catch whenever he goes out on his boat, and sometimes he shares.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into the habit of making my bed every morning, they say it sets a positive tone for the rest of the day, so we'll see if that's true.",
+    "label": 1
+  },
+  {
+    "text": "My favorite type of cookie is oatmeal raisin, which I know is a controversial opinion, but I just love the chewy texture and the spices.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a good tailor to alter a dress I bought for an upcoming wedding, it's a bit too long, and I'm not skilled enough to do it myself.",
+    "label": 1
+  },
+  {
+    "text": "My aunt makes this incredible seven-layer dip for parties, and it's always the first thing to disappear from the snack table, I need her recipe.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more mindful of my food waste, so I'm planning my meals more carefully and, um, trying to use up leftovers creatively instead of tossing them.",
+    "label": 1
+  },
+  {
+    "text": "My dog, Bailey, gets incredibly excited when the mail carrier comes, he barks and wags his tail like it's the most thrilling event of the day, every day.",
+    "label": 1
+  },
+  {
+    "text": "I have a weirdly good memory for movie quotes, I can often recite lines from films I haven't seen in years, it's a useless but fun talent.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, um, check the batteries in my TV remote, it's been acting a bit flaky lately, and it's annoying when it doesn't respond properly.",
+    "label": 1
+  },
+  {
+    "text": "My son, Alex, has his soccer game this Saturday at 10 AM at the Northwood Park field, and I promised I'd be there to cheer him on from the sidelines.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to learn calligraphy, it looks so elegant, but my handwriting is terrible, so it's a real challenge to make the letters look, you know, graceful.",
+    "label": 1
+  },
+  {
+    "text": "My favorite way to de-stress is by listening to a really engaging audiobook while I go for a long walk, it's like a mini-escape from reality for me.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to buy more of that special tea my friend recommended, the 'Sleepytime Extra,' because it actually helps me unwind before bed.",
+    "label": 1
+  },
+  {
+    "text": "My work anniversary is next month, I think it's my fifth year with the company, which feels like a pretty significant milestone to me, actually.",
+    "label": 1
+  },
+  {
+    "text": "I'm not very good at keeping plants alive, I tend to either overwater or underwater them, so I mostly stick to, like, very low-maintenance succulents now.",
+    "label": 1
+  },
+  {
+    "text": "My spouse, Jamie, is running a half-marathon next month, and I'm so proud of their dedication to training, even when the weather is terrible outside.",
+    "label": 1
+  },
+  {
+    "text": "I really enjoy putting together jigsaw puzzles, especially the really challenging ones with, like, a thousand pieces or more, it's very meditative for me.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, schedule a pest control service, I saw a suspicious-looking spider in the bathroom this morning, and I'm not taking any chances.",
+    "label": 1
+  },
+  {
+    "text": "My mother-in-law, bless her heart, always gives me the most, um, unique gifts for my birthday, often handmade things that are... interesting, to say the least.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to be more adventurous with my cooking, so I bought a new cookbook with recipes from Southeast Asia, and I'm excited to try some of them.",
+    "label": 1
+  },
+  {
+    "text": "My cat, Midnight, has a sixth sense for when I'm about to open a can of tuna, he'll appear out of nowhere and start meowing insistently at my feet.",
+    "label": 1
+  },
+  {
+    "text": "I have a small collection of vinyl records from my favorite artists, and I love the ritual of putting one on the turntable and just, like, listening intently.",
+    "label": 1
+  },
+  {
+    "text": "I need to remember to take out the trash tonight, because pickup is early tomorrow morning, and I always forget until I hear the truck on the street.",
+    "label": 1
+  },
+  {
+    "text": "My company is encouraging us to take more vacation time this year, so I'm thinking of planning a trip to the mountains for some hiking in the fall.",
+    "label": 1
+  },
+  {
+    "text": "I'm not a big fan of crowded shopping malls, especially during the holidays, I'd much rather do my shopping online from the comfort of my own home.",
+    "label": 1
+  },
+  {
+    "text": "My daughter, Olivia, has her school play next Friday evening, and she has a speaking part, so we're all going to go and support her, she's a bit nervous.",
+    "label": 1
+  },
+  {
+    "text": "I really love the smell of rain on hot asphalt, that earthy petrichor scent, it's just one of those specific smells that makes me feel surprisingly good.",
+    "label": 1
+  },
+  {
+    "text": "I should probably, uh, try to clean the windows, they're covered in streaks and fingerprints, and it's making the whole house look a bit dingy and dark.",
+    "label": 1
+  },
+  {
+    "text": "My friend, David, who I've known since kindergarten, is moving to Australia next year for work, which is amazing for him but I'll miss him a lot.",
+    "label": 1
+  },
+  {
+    "text": "I'm trying to get into the habit of reading for at least 30 minutes before bed instead of scrolling on my phone, because it helps me sleep better.",
+    "label": 1
+  },
+  {
+    "text": "My favorite ice cream flavor is mint chocolate chip, but it has to be the green kind, not the white kind, because the color just makes it taste better.",
+    "label": 1
+  },
+  {
+    "text": "I need to find a reliable dog walker for Buster because I'm going to be working longer hours next month, and he needs his midday walk and potty break.",
+    "label": 1
+  }
+]

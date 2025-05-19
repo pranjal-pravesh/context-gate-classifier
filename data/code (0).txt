@@ -1,0 +1,3262 @@
+[
+  {
+    "text": "My favorite color is blue.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the living room light, please.",
+    "label": 0
+  },
+  {
+    "text": "Set a timer for 15 minutes.",
+    "label": 0
+  },
+  {
+    "text": "I prefer to be called by my first name.",
+    "label": 1
+  },
+  {
+    "text": "Add milk to the shopping list.",
+    "label": 0
+  },
+  {
+    "text": "What's the weather like outside?",
+    "label": 0
+  },
+  {
+    "text": "My name is actually spelled with a PH, not an F.",
+    "label": 1
+  },
+  {
+    "text": "Play some relaxing music.",
+    "label": 0
+  },
+  {
+    "text": "Could you remember that I'm allergic to peanuts?",
+    "label": 1
+  },
+  {
+    "text": "Where is the nearest coffee shop?",
+    "label": 0
+  },
+  {
+    "text": "I usually leave for work around 8 AM.",
+    "label": 1
+  },
+  {
+    "text": "Call Mom.",
+    "label": 0
+  },
+  {
+    "text": "What does my schedule look like today?",
+    "label": 0
+  },
+  {
+    "text": "I prefer classical music when I'm studying.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a joke.",
+    "label": 0
+  },
+  {
+    "text": "My wife's name is Sarah.",
+    "label": 1
+  },
+  {
+    "text": "Increase the volume.",
+    "label": 0
+  },
+  {
+    "text": "I need subtitles enabled for all videos by default.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to take the trash out tonight.",
+    "label": 0
+  },
+  {
+    "text": "My dog's name is Buster.",
+    "label": 1
+  },
+  {
+    "text": "Search the web for current events.",
+    "label": 0
+  },
+  {
+    "text": "We have two kids, a boy and a girl.",
+    "label": 1
+  },
+  {
+    "text": "Okay, thanks.",
+    "label": 0
+  },
+  {
+    "text": "My home address is 123 Elm Street, Anytown.",
+    "label": 1
+  },
+  {
+    "text": "Navigate me home.",
+    "label": 0
+  },
+  {
+    "text": "I prefer using Fahrenheit for temperature.",
+    "label": 1
+  },
+  {
+    "text": "How far away is the moon?",
+    "label": 0
+  },
+  {
+    "text": "I typically work out in the mornings.",
+    "label": 1
+  },
+  {
+    "text": "Shuffle this playlist.",
+    "label": 0
+  },
+  {
+    "text": "My go-to coffee order is a black Americano.",
+    "label": 1
+  },
+  {
+    "text": "Set an alarm for 6 AM tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "I'm originally from Texas.",
+    "label": 1
+  },
+  {
+    "text": "What time is my first meeting?",
+    "label": 0
+  },
+  {
+    "text": "We're planning a trip to Italy next year.",
+    "label": 1
+  },
+  {
+    "text": "Pause the video.",
+    "label": 0
+  },
+  {
+    "text": "My dentist's name is Dr. Smith.",
+    "label": 1
+  },
+  {
+    "text": "Check my email.",
+    "label": 0
+  },
+  {
+    "text": "I'm a big fan of science fiction novels.",
+    "label": 1
+  },
+  {
+    "text": "Convert 100 dollars to euros.",
+    "label": 0
+  },
+  {
+    "text": "My car is registered under my name.",
+    "label": 1
+  },
+  {
+    "text": "Turn off the TV.",
+    "label": 0
+  },
+  {
+    "text": "I need my groceries delivered in the evenings.",
+    "label": 1
+  },
+  {
+    "text": "Tell me the news headlines.",
+    "label": 0
+  },
+  {
+    "text": "I keep my thermostat set to 72 degrees in the summer.",
+    "label": 1
+  },
+  {
+    "text": "Dim the lights.",
+    "label": 0
+  },
+  {
+    "text": "My parents live in Florida.",
+    "label": 1
+  },
+  {
+    "text": "Did the team win last night?",
+    "label": 0
+  },
+  {
+    "text": "I wear glasses for reading.",
+    "label": 1
+  },
+  {
+    "text": "How do you spell 'quarantine'?",
+    "label": 0
+  },
+  {
+    "text": "I am lactose intolerant, so please note that for food orders.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to call my doctor's office tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "My usual route to work involves highway 5.",
+    "label": 1
+  },
+  {
+    "text": "What's the current time in Tokyo?",
+    "label": 0
+  },
+  {
+    "text": "My cat needs a specific kind of food.",
+    "label": 1
+  },
+  {
+    "text": "Add eggs and bread to the grocery list.",
+    "label": 0
+  },
+  {
+    "text": "I bank with this credit union.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a fact about elephants.",
+    "label": 0
+  },
+  {
+    "text": "My budget for entertainment is around $50 a week.",
+    "label": 1
+  },
+  {
+    "text": "Give me directions to the nearest post office.",
+    "label": 0
+  },
+  {
+    "text": "I prefer notifications silenced during work hours.",
+    "label": 1
+  },
+  {
+    "text": "Show me pictures of kittens.",
+    "label": 0
+  },
+  {
+    "text": "My birthday is in December.",
+    "label": 1
+  },
+  {
+    "text": "Start a workout timer for 30 minutes.",
+    "label": 0
+  },
+  {
+    "text": "I work remotely most days.",
+    "label": 1
+  },
+  {
+    "text": "Skip this song.",
+    "label": 0
+  },
+  {
+    "text": "I live on the third floor.",
+    "label": 1
+  },
+  {
+    "text": "Translate 'thank you' into French.",
+    "label": 0
+  },
+  {
+    "text": "We're getting a new puppy next month.",
+    "label": 1
+  },
+  {
+    "text": "What is the capital of Australia?",
+    "label": 0
+  },
+  {
+    "text": "I dislike cilantro, just so you know.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the dry cleaning later.",
+    "label": 0
+  },
+  {
+    "text": "My usual commute is about 45 minutes.",
+    "label": 1
+  },
+  {
+    "text": "Search for cheap flights to Paris.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders for medication three times a day.",
+    "label": 1
+  },
+  {
+    "text": "Mute my phone.",
+    "label": 0
+  },
+  {
+    "text": "My emergency contact is my sister, Jane.",
+    "label": 1
+  },
+  {
+    "text": "How many calories are in an apple?",
+    "label": 0
+  },
+  {
+    "text": "I prefer plain text for emails.",
+    "label": 1
+  },
+  {
+    "text": "What movies are playing tonight?",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to learn Spanish.",
+    "label": 1
+  },
+  {
+    "text": "Set the mood to 'Chill'.",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up time on weekdays is 5:30 AM.",
+    "label": 1
+  },
+  {
+    "text": "Find me a good pizza place nearby.",
+    "label": 0
+  },
+  {
+    "text": "We have a hybrid car.",
+    "label": 1
+  },
+  {
+    "text": "Give me the definition of 'serendipity'.",
+    "label": 0
+  },
+  {
+    "text": "My favorite author is Stephen King.",
+    "label": 1
+  },
+  {
+    "text": "Is the front door locked?",
+    "label": 0
+  },
+  {
+    "text": "I volunteer at the local library.",
+    "label": 1
+  },
+  {
+    "text": "Check my steps count for today.",
+    "label": 0
+  },
+  {
+    "text": "My investment portfolio is mostly in tech stocks.",
+    "label": 1
+  },
+  {
+    "text": "Remind me about the dentist appointment next Tuesday.",
+    "label": 0
+  },
+  {
+    "text": "I use Google Calendar for all my appointments.",
+    "label": 1
+  },
+  {
+    "text": "What's the square root of 144?",
+    "label": 0
+  },
+  {
+    "text": "I live alone in this apartment.",
+    "label": 1
+  },
+  {
+    "text": "How long will it take to get there?",
+    "label": 0
+  },
+  {
+    "text": "My doctor advised me to avoid red meat.",
+    "label": 1
+  },
+  {
+    "text": "Please turn on the kitchen light.",
+    "label": 0
+  },
+  {
+    "text": "I prefer my coffee with a splash of oat milk.",
+    "label": 1
+  },
+  {
+    "text": "Set my status to 'Away'.",
+    "label": 0
+  },
+  {
+    "text": "My brother's name is Tom.",
+    "label": 1
+  },
+  {
+    "text": "Cancel the last timer.",
+    "label": 0
+  },
+  {
+    "text": "I have a recurring meeting every Monday at 10 AM.",
+    "label": 1
+  },
+  {
+    "text": "Tell me what's trending on Twitter.",
+    "label": 0
+  },
+  {
+    "text": "We're planning a backyard renovation.",
+    "label": 1
+  },
+  {
+    "text": "Roll a die.",
+    "label": 0
+  },
+  {
+    "text": "I track my weight daily.",
+    "label": 1
+  },
+  {
+    "text": "Flip a coin.",
+    "label": 0
+  },
+  {
+    "text": "My son's school is called Northwood Elementary.",
+    "label": 1
+  },
+  {
+    "text": "How's the stock market doing?",
+    "label": 0
+  },
+  {
+    "text": "I enjoy gardening as a hobby.",
+    "label": 1
+  },
+  {
+    "text": "Send a message to David saying 'Meet me at the park'.",
+    "label": 0
+  },
+  {
+    "text": "My email address is user@example.com.",
+    "label": 1
+  },
+  {
+    "text": "Look up the history of the Roman Empire.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders set for my appointments automatically.",
+    "label": 1
+  },
+  {
+    "text": "How much water should I drink per day?",
+    "label": 0
+  },
+  {
+    "text": "I prefer fiction over non-fiction.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to water the plants every other day.",
+    "label": 0
+  },
+  {
+    "text": "My lease is up in three months.",
+    "label": 1
+  },
+  {
+    "text": "Set a repeating alarm for weekdays at 7:30 AM.",
+    "label": 0
+  },
+  {
+    "text": "I own this house.",
+    "label": 1
+  },
+  {
+    "text": "Are there any local events happening this weekend?",
+    "label": 0
+  },
+  {
+    "text": "I collect stamps.",
+    "label": 1
+  },
+  {
+    "text": "Search for vegetarian recipes.",
+    "label": 0
+  },
+  {
+    "text": "My current gym membership is at Gold's Gym.",
+    "label": 1
+  },
+  {
+    "text": "Where did I last put my keys?",
+    "label": 0
+  },
+  {
+    "text": "I use this profile name online.",
+    "label": 1
+  },
+  {
+    "text": "Give me the score of the game.",
+    "label": 0
+  },
+  {
+    "text": "I prefer organic groceries when possible.",
+    "label": 1
+  },
+  {
+    "text": "What's the air quality index right now?",
+    "label": 0
+  },
+  {
+    "text": "My family doctor is named Dr. Chen.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the kids from practice.",
+    "label": 0
+  },
+  {
+    "text": "I am trying to save money for a down payment on a car.",
+    "label": 1
+  },
+  {
+    "text": "Clear all notifications.",
+    "label": 0
+  },
+  {
+    "text": "I was born in 1990.",
+    "label": 1
+  },
+  {
+    "text": "Take me to the nearest gas station.",
+    "label": 0
+  },
+  {
+    "text": "My partner's job is as a teacher.",
+    "label": 1
+  },
+  {
+    "text": "What is the date tomorrow?",
+    "label": 0
+  },
+  {
+    "text": "I need grocery deliveries scheduled for Fridays.",
+    "label": 1
+  },
+  {
+    "text": "Lower the display brightness.",
+    "label": 0
+  },
+  {
+    "text": "My sister has a nut allergy, remember that if you're suggesting recipes for when she visits.",
+    "label": 1
+  },
+  {
+    "text": "What did you say the first time?",
+    "label": 0
+  },
+  {
+    "text": "My full name is Jane Elizabeth Doe.",
+    "label": 1
+  },
+  {
+    "text": "Is the temperature going to drop later?",
+    "label": 0
+  },
+  {
+    "text": "I like spicy food.",
+    "label": 1
+  },
+  {
+    "text": "Read my last message.",
+    "label": 0
+  },
+  {
+    "text": "I am learning how to play the guitar.",
+    "label": 1
+  },
+  {
+    "text": "Set a timer for nine minutes, fifty seconds.",
+    "label": 0
+  },
+  {
+    "text": "My primary language is English.",
+    "label": 1
+  },
+  {
+    "text": "Did I miss any calls?",
+    "label": 0
+  },
+  {
+    "text": "I live in a town outside the city.",
+    "label": 1
+  },
+  {
+    "text": "Can you spell that out for me?",
+    "label": 0
+  },
+  {
+    "text": "My default search engine is DuckDuckGo.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the history of the Eiffel Tower.",
+    "label": 0
+  },
+  {
+    "text": "I use an iPhone.",
+    "label": 1
+  },
+  {
+    "text": "Who was the first president of the United States?",
+    "label": 0
+  },
+  {
+    "text": "My father passed away last year.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to fill the bird feeder this weekend.",
+    "label": 0
+  },
+  {
+    "text": "I have two chronic conditions I'd like reminders about.",
+    "label": 1
+  },
+  {
+    "text": "What's the recipe for scrambled eggs?",
+    "label": 0
+  },
+  {
+    "text": "My ringtone is set to 'Ocean Waves'.",
+    "label": 0
+  },
+  {
+    "text": "Please add garlic bread to the delivery order for next week.",
+    "label": 0
+  },
+  {
+    "text": "I require closed captions on television.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from my album 'Hawaii Trip'.",
+    "label": 0
+  },
+  {
+    "text": "My favorite sport is basketball.",
+    "label": 1
+  },
+  {
+    "text": "How many ounces in a cup?",
+    "label": 0
+  },
+  {
+    "text": "My preferred time zone is Eastern Time.",
+    "label": 1
+  },
+  {
+    "text": "Stop the music.",
+    "label": 0
+  },
+  {
+    "text": "I generally eat breakfast around 7:30 AM.",
+    "label": 1
+  },
+  {
+    "text": "Set the light color to red.",
+    "label": 0
+  },
+  {
+    "text": "I like my room to be dark when I sleep.",
+    "label": 1
+  },
+  {
+    "text": "Lock the back door.",
+    "label": 0
+  },
+  {
+    "text": "My work laptop is a Dell.",
+    "label": 1
+  },
+  {
+    "text": "Create a reminder for every Tuesday morning.",
+    "label": 0
+  },
+  {
+    "text": "I am a student at the local university.",
+    "label": 1
+  },
+  {
+    "text": "When does the store open today?",
+    "label": 0
+  },
+  {
+    "text": "My usual doctor's appointment is for a check-up every six months.",
+    "label": 1
+  },
+  {
+    "text": "Ask me a trivia question about history.",
+    "label": 0
+  },
+  {
+    "text": "I prefer decaf coffee after 3 PM.",
+    "label": 1
+  },
+  {
+    "text": "Siri, open the map application.",
+    "label": 0
+  },
+  {
+    "text": "My younger sister is coming to visit next week.",
+    "label": 1
+  },
+  {
+    "text": "Find information on sustainable living.",
+    "label": 0
+  },
+  {
+    "text": "I subscribe to the New York Times.",
+    "label": 1
+  },
+  {
+    "text": "Turn down the volume by two notches.",
+    "label": 0
+  },
+  {
+    "text": "I keep track of my budget using this app.",
+    "label": 1
+  },
+  {
+    "text": "Send a pre-written message.",
+    "label": 0
+  },
+  {
+    "text": "My passport expires next year.",
+    "label": 1
+  },
+  {
+    "text": "How much does it cost to mail a letter?",
+    "label": 0
+  },
+  {
+    "text": "I am a vegetarian.",
+    "label": 1
+  },
+  {
+    "text": "Read my notifications aloud.",
+    "label": 0
+  },
+  {
+    "text": "My preferred contact method is email.",
+    "label": 1
+  },
+  {
+    "text": "Show me today's sports scores.",
+    "label": 0
+  },
+  {
+    "text": "I wear contact lenses.",
+    "label": 1
+  },
+  {
+    "text": "Add that event to my calendar.",
+    "label": 0
+  },
+  {
+    "text": "My brother lives overseas.",
+    "label": 1
+  },
+  {
+    "text": "What was the last thing I asked you?",
+    "label": 0
+  },
+  {
+    "text": "I try to walk 10,000 steps every day.",
+    "label": 1
+  },
+  {
+    "text": "Show me restaurants that deliver to my address.",
+    "label": 0
+  },
+  {
+    "text": "I grew up in a small town.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to stretch hourly.",
+    "label": 0
+  },
+  {
+    "text": "My insurance provider is Blue Cross.",
+    "label": 1
+  },
+  {
+    "text": "How do I change my password?",
+    "label": 0
+  },
+  {
+    "text": "I meditate for 10 minutes each morning.",
+    "label": 1
+  },
+  {
+    "text": "Find lyrics for this song.",
+    "label": 0
+  },
+  {
+    "text": "My son starts college in the fall.",
+    "label": 1
+  },
+  {
+    "text": "What is the forecast for the weekend?",
+    "label": 0
+  },
+  {
+    "text": "I use this username for most online services.",
+    "label": 1
+  },
+  {
+    "text": "Enable focus mode.",
+    "label": 0
+  },
+  {
+    "text": "My doctor told me to increase my fiber intake.",
+    "label": 1
+  },
+  {
+    "text": "Tell me the capital cities of South American countries.",
+    "label": 0
+  },
+  {
+    "text": "I prefer text message reminders over emails.",
+    "label": 1
+  },
+  {
+    "text": "Read my horoscope.",
+    "label": 0
+  },
+  {
+    "text": "My preferred route home avoids the main highway during rush hour.",
+    "label": 1
+  },
+  {
+    "text": "Lower the blind in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "My favorite season is autumn.",
+    "label": 1
+  },
+  {
+    "text": "Play music by The Beatles.",
+    "label": 0
+  },
+  {
+    "text": "I always have tea before bed.",
+    "label": 1
+  },
+  {
+    "text": "Search for local art museums.",
+    "label": 0
+  },
+  {
+    "text": "My anniversary is in May.",
+    "label": 1
+  },
+  {
+    "text": "How do you pronounce this word?",
+    "label": 0
+  },
+  {
+    "text": "I need my car serviced every 5,000 miles.",
+    "label": 1
+  },
+  {
+    "text": "Check my balance.",
+    "label": 0
+  },
+  {
+    "text": "I'm saving up for a new camera.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from the 'Nature' album.",
+    "label": 0
+  },
+  {
+    "text": "My blood type is O Positive.",
+    "label": 1
+  },
+  {
+    "text": "Open the camera.",
+    "label": 0
+  },
+  {
+    "text": "I prefer vegetarian meals for delivery.",
+    "label": 1
+  },
+  {
+    "text": "What's the temperature of the water?",
+    "label": 0
+  },
+  {
+    "text": "My gym is located downtown.",
+    "label": 1
+  },
+  {
+    "text": "Find me a podcast about true crime.",
+    "label": 0
+  },
+  {
+    "text": "I am training for a half marathon next spring.",
+    "label": 1
+  },
+  {
+    "text": "Set the lights to a warmer tone.",
+    "label": 0
+  },
+  {
+    "text": "My preferred method of payment online is PayPal.",
+    "label": 1
+  },
+  {
+    "text": "Check for traffic on my route to work.",
+    "label": 0
+  },
+  {
+    "text": "My kids are sensitive to loud noises.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to book a restaurant reservation.",
+    "label": 0
+  },
+  {
+    "text": "I use dark mode on all my devices.",
+    "label": 1
+  },
+  {
+    "text": "Show me directions to this address.",
+    "label": 0
+  },
+  {
+    "text": "My pet hamster's name is Squeaky.",
+    "label": 1
+  },
+  {
+    "text": "Call the last number that called me.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders to stand up and stretch hourly.",
+    "label": 1
+  },
+  {
+    "text": "How long does it take to boil an egg?",
+    "label": 0
+  },
+  {
+    "text": "My father's name is Robert.",
+    "label": 1
+  },
+  {
+    "text": "Play the song 'Imagine'.",
+    "label": 0
+  },
+  {
+    "text": "I generally don't like unexpected phone calls.",
+    "label": 1
+  },
+  {
+    "text": "Check the flight status of American Airlines 123.",
+    "label": 0
+  },
+  {
+    "text": "I wear size large for shirts.",
+    "label": 1
+  },
+  {
+    "text": "Can you remind me what my upcoming events are?",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to read one book per week.",
+    "label": 1
+  },
+  {
+    "text": "Where can I buy tickets for the concert?",
+    "label": 0
+  },
+  {
+    "text": "My usual bedtime on weekdays is 11 PM.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the outside lights.",
+    "label": 0
+  },
+  {
+    "text": "I require sugar-free options for drinks.",
+    "label": 1
+  },
+  {
+    "text": "Search for images of redwood trees.",
+    "label": 0
+  },
+  {
+    "text": "My daughter's favorite color is pink.",
+    "label": 1
+  },
+  {
+    "text": "What is the nearest library?",
+    "label": 0
+  },
+  {
+    "text": "I have sensitive skin and use specific detergents.",
+    "label": 1
+  },
+  {
+    "text": "Read out the last text message.",
+    "label": 0
+  },
+  {
+    "text": "My preferred navigation app is Waze.",
+    "label": 1
+  },
+  {
+    "text": "Open the camera app.",
+    "label": 0
+  },
+  {
+    "text": "I'm saving for retirement aggressively.",
+    "label": 1
+  },
+  {
+    "text": "Is there a cheaper option?",
+    "label": 0
+  },
+  {
+    "text": "My primary banking is done online.",
+    "label": 1
+  },
+  {
+    "text": "Set the bedroom temperature to 68 degrees.",
+    "label": 0
+  },
+  {
+    "text": "I require notifications to be delivered quietly.",
+    "label": 1
+  },
+  {
+    "text": "Send an email to my boss.",
+    "label": 0
+  },
+  {
+    "text": "My preferred unit for distance is miles.",
+    "label": 1
+  },
+  {
+    "text": "Show me directions for public transit.",
+    "label": 0
+  },
+  {
+    "text": "My favorite holiday is Halloween.",
+    "label": 1
+  },
+  {
+    "text": "Can you look up the movie times?",
+    "label": 0
+  },
+  {
+    "text": "I enjoy cooking as a way to relax.",
+    "label": 1
+  },
+  {
+    "text": "Lock all doors.",
+    "label": 0
+  },
+  {
+    "text": "I live near a park.",
+    "label": 1
+  },
+  {
+    "text": "Play sounds of rainfall.",
+    "label": 0
+  },
+  {
+    "text": "My preferred time to check emails is the morning.",
+    "label": 1
+  },
+  {
+    "text": "Where did I leave my phone?",
+    "label": 0
+  },
+  {
+    "text": "I'm planning to retire in about ten years.",
+    "label": 1
+  },
+  {
+    "text": "Set a repeating reminder for every first Monday of the month.",
+    "label": 0
+  },
+  {
+    "text": "My daughter needs rides to soccer practice on Tuesdays and Thursdays.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the picture settings.",
+    "label": 0
+  },
+  {
+    "text": "I always pack my lunch for work.",
+    "label": 1
+  },
+  {
+    "text": "Add this song to my 'Liked Songs' playlist.",
+    "label": 0
+  },
+  {
+    "text": "My son is sensitive to bright flashing lights.",
+    "label": 1
+  },
+  {
+    "text": "Translate this sentence into Spanish.",
+    "label": 0
+  },
+  {
+    "text": "I drink filtered water exclusively.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to drink a glass of water now.",
+    "label": 0
+  },
+  {
+    "text": "My work requires me to travel often.",
+    "label": 1
+  },
+  {
+    "text": "What's the exchange rate for dollars to yen?",
+    "label": 0
+  },
+  {
+    "text": "I prefer shopping for groceries on the weekends.",
+    "label": 1
+  },
+  {
+    "text": "Search for the definition of 'vicissitude'.",
+    "label": 0
+  },
+  {
+    "text": "My sister's husband's name is Mark.",
+    "label": 1
+  },
+  {
+    "text": "Report an error.",
+    "label": 0
+  },
+  {
+    "text": "I save all important documents to cloud storage.",
+    "label": 1
+  },
+  {
+    "text": "What's on my agenda for tomorrow morning?",
+    "label": 0
+  },
+  {
+    "text": "My ideal temperature for sleeping is around 65 degrees.",
+    "label": 1
+  },
+  {
+    "text": "Siri, open Google Chrome.",
+    "label": 0
+  },
+  {
+    "text": "I try to avoid driving during rush hour.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about today's top financial news.",
+    "label": 0
+  },
+  {
+    "text": "My emergency medical information includes this detail.",
+    "label": 1
+  },
+  {
+    "text": "Give me walking directions.",
+    "label": 0
+  },
+  {
+    "text": "I have two bicycles that need storage.",
+    "label": 1
+  },
+  {
+    "text": "Turn off all the lights in the house.",
+    "label": 0
+  },
+  {
+    "text": "My cat is named Mittens.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about famous landmarks.",
+    "label": 0
+  },
+  {
+    "text": "I live on the east side of the city.",
+    "label": 1
+  },
+  {
+    "text": "How do I get rid of a stubborn stain?",
+    "label": 0
+  },
+  {
+    "text": "I prefer quiet notifications at all times.",
+    "label": 1
+  },
+  {
+    "text": "Please turn on the speaker.",
+    "label": 0
+  },
+  {
+    "text": "My younger brother is a high school student.",
+    "label": 1
+  },
+  {
+    "text": "Calculate a tip for 55 dollars at 18 percent.",
+    "label": 0
+  },
+  {
+    "text": "I have a garden in my backyard where I grow vegetables.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the mail today.",
+    "label": 0
+  },
+  {
+    "text": "My doctor suggested I get more exercise.",
+    "label": 1
+  },
+  {
+    "text": "Show me available public transportation routes.",
+    "label": 0
+  },
+  {
+    "text": "I use this particular email address for personal matters.",
+    "label": 1
+  },
+  {
+    "text": "What's the current pollution level?",
+    "label": 0
+  },
+  {
+    "text": "I dislike flying.",
+    "label": 1
+  },
+  {
+    "text": "Search for flight details for United Airlines flight 54.",
+    "label": 0
+  },
+  {
+    "text": "My car model is a Toyota Camry.",
+    "label": 1
+  },
+  {
+    "text": "Find my keys using the tile tracker.",
+    "label": 0
+  },
+  {
+    "text": "I get migraines often.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a restaurant that is open late.",
+    "label": 0
+  },
+  {
+    "text": "I always read reviews before making a purchase.",
+    "label": 1
+  },
+  {
+    "text": "Lock the screen.",
+    "label": 0
+  },
+  {
+    "text": "My primary health insurance covers this hospital.",
+    "label": 1
+  },
+  {
+    "text": "When does the library close?",
+    "label": 0
+  },
+  {
+    "text": "I have a strict dietary plan.",
+    "label": 1
+  },
+  {
+    "text": "Where is my parked car?",
+    "label": 0
+  },
+  {
+    "text": "My preference is to use Metric units for cooking.",
+    "label": 1
+  },
+  {
+    "text": "Can you find me a plumber?",
+    "label": 0
+  },
+  {
+    "text": "My job involves working with children.",
+    "label": 1
+  },
+  {
+    "text": "What does the acronym NASA stand for?",
+    "label": 0
+  },
+  {
+    "text": "I usually go grocery shopping on Sundays.",
+    "label": 1
+  },
+  {
+    "text": "Take a photo.",
+    "label": 0
+  },
+  {
+    "text": "My best friend's name is Lisa.",
+    "label": 1
+  },
+  {
+    "text": "Record a video.",
+    "label": 0
+  },
+  {
+    "text": "I have an ongoing subscription to this service.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pack for the trip tomorrow morning.",
+    "label": 0
+  },
+  {
+    "text": "My home's main circuit breaker is in the basement.",
+    "label": 1
+  },
+  {
+    "text": "Find similar songs to this one.",
+    "label": 0
+  },
+  {
+    "text": "I usually read for an hour before bed.",
+    "label": 1
+  },
+  {
+    "text": "Tell me something interesting.",
+    "label": 0
+  },
+  {
+    "text": "I don't eat pork.",
+    "label": 1
+  },
+  {
+    "text": "Set my away message.",
+    "label": 0
+  },
+  {
+    "text": "My security code for entering the building is 1234#.",
+    "label": 1
+  },
+  {
+    "text": "Unlock my phone.",
+    "label": 0
+  },
+  {
+    "text": "My father is hard of hearing, so speak slowly if he is nearby.",
+    "label": 1
+  },
+  {
+    "text": "Call this number.",
+    "label": 0
+  },
+  {
+    "text": "I live in a historic district.",
+    "label": 1
+  },
+  {
+    "text": "Add an event to my work calendar.",
+    "label": 0
+  },
+  {
+    "text": "My retirement account is managed by this company.",
+    "label": 1
+  },
+  {
+    "text": "When does the tide go out today?",
+    "label": 0
+  },
+  {
+    "text": "I prefer using credit card over debit card for online purchases.",
+    "label": 1
+  },
+  {
+    "text": "Search for jobs hiring in my area.",
+    "label": 0
+  },
+  {
+    "text": "My pet requires medication twice a day.",
+    "label": 1
+  },
+  {
+    "text": "Find directions for walking home.",
+    "label": 0
+  },
+  {
+    "text": "I plan to retire somewhere warm.",
+    "label": 1
+  },
+  {
+    "text": "Where is the emergency exit?",
+    "label": 0
+  },
+  {
+    "text": "I don't have any children.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the weather history for today.",
+    "label": 0
+  },
+  {
+    "text": "My sister prefers tea over coffee.",
+    "label": 1
+  },
+  {
+    "text": "Order me a pizza from the usual place.",
+    "label": 0
+  },
+  {
+    "text": "I volunteer on Saturdays at the animal shelter.",
+    "label": 1
+  },
+  {
+    "text": "Play that album again.",
+    "label": 0
+  },
+  {
+    "text": "My lease requires me to notify my landlord of any changes.",
+    "label": 1
+  },
+  {
+    "text": "What was the score of the basketball game?",
+    "label": 0
+  },
+  {
+    "text": "I always leave a large tip for good service.",
+    "label": 1
+  },
+  {
+    "text": "Check if the train is on time.",
+    "label": 0
+  },
+  {
+    "text": "My favorite place to travel is Japan.",
+    "label": 1
+  },
+  {
+    "text": "Give me updates on the election.",
+    "label": 0
+  },
+  {
+    "text": "I am getting a dental implant soon.",
+    "label": 1
+  },
+  {
+    "text": "Search for nearby parks with walking trails.",
+    "label": 0
+  },
+  {
+    "text": "My husband's preferred method of coffee preparation is pour-over.",
+    "label": 1
+  },
+  {
+    "text": "Mute the conversation.",
+    "label": 0
+  },
+  {
+    "text": "I only use hypoallergenic products.",
+    "label": 1
+  },
+  {
+    "text": "Show me my list of contacts.",
+    "label": 0
+  },
+  {
+    "text": "My weight fluctuates.",
+    "label": 0
+  },
+  {
+    "text": "I try to follow a schedule during the week.",
+    "label": 1
+  },
+  {
+    "text": "Ask me something difficult.",
+    "label": 0
+  },
+  {
+    "text": "My grandmother lives with us.",
+    "label": 1
+  },
+  {
+    "text": "Check my battery level.",
+    "label": 0
+  },
+  {
+    "text": "I am subscribed to this email newsletter.",
+    "label": 1
+  },
+  {
+    "text": "Turn on night mode.",
+    "label": 0
+  },
+  {
+    "text": "My car has a unique license plate number.",
+    "label": 1
+  },
+  {
+    "text": "How much disk space is left?",
+    "label": 0
+  },
+  {
+    "text": "I prefer to walk or bike when the weather is nice.",
+    "label": 1
+  },
+  {
+    "text": "Scan this document.",
+    "label": 0
+  },
+  {
+    "text": "My family name has specific origins.",
+    "label": 1
+  },
+  {
+    "text": "Find a good recipe for chicken curry.",
+    "label": 0
+  },
+  {
+    "text": "I prefer vegetarian meals but occasionally eat fish.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the porch light.",
+    "label": 0
+  },
+  {
+    "text": "My mortgage is handled by this bank.",
+    "label": 1
+  },
+  {
+    "text": "What is the current time zone?",
+    "label": 0
+  },
+  {
+    "text": "I generally go to the gym after work.",
+    "label": 1
+  },
+  {
+    "text": "Send feedback.",
+    "label": 0
+  },
+  {
+    "text": "My preferred vacation is somewhere near a beach.",
+    "label": 1
+  },
+  {
+    "text": "Give me driving instructions to this location.",
+    "label": 0
+  },
+  {
+    "text": "I have several financial goals for the next five years.",
+    "label": 1
+  },
+  {
+    "text": "Record this voice memo.",
+    "label": 0
+  },
+  {
+    "text": "My brother has dietary restrictions.",
+    "label": 1
+  },
+  {
+    "text": "Check for software updates.",
+    "label": 0
+  },
+  {
+    "text": "I follow a specific sleep schedule on weekends.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a scientific fact.",
+    "label": 0
+  },
+  {
+    "text": "My workplace is downtown.",
+    "label": 1
+  },
+  {
+    "text": "Is the grocery store open now?",
+    "label": 0
+  },
+  {
+    "text": "I like minimalist design.",
+    "label": 1
+  },
+  {
+    "text": "Scan this QR code.",
+    "label": 0
+  },
+  {
+    "text": "My car needs an oil change next month.",
+    "label": 1
+  },
+  {
+    "text": "Take notes during this meeting.",
+    "label": 0
+  },
+  {
+    "text": "I only use natural cleaning products.",
+    "label": 1
+  },
+  {
+    "text": "Find nearby charging stations for electric cars.",
+    "label": 0
+  },
+  {
+    "text": "My favorite types of movies are documentaries.",
+    "label": 1
+  },
+  {
+    "text": "Lower the blinds in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "I use two factor authentication for my accounts.",
+    "label": 1
+  },
+  {
+    "text": "Turn up the temperature by one degree.",
+    "label": 0
+  },
+  {
+    "text": "My preferred temperature in the evening is slightly cooler.",
+    "label": 1
+  },
+  {
+    "text": "Show me flights from New York to London.",
+    "label": 0
+  },
+  {
+    "text": "I get my news from specific sources.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a story.",
+    "label": 0
+  },
+  {
+    "text": "My work ID badge number is 5678.",
+    "label": 1
+  },
+  {
+    "text": "What is the latest stock market data?",
+    "label": 0
+  },
+  {
+    "text": "I like my notifications sorted by priority.",
+    "label": 1
+  },
+  {
+    "text": "Where was that picture taken?",
+    "label": 0
+  },
+  {
+    "text": "I usually read paper books rather than e-books.",
+    "label": 1
+  },
+  {
+    "text": "Check my upcoming reminders.",
+    "label": 0
+  },
+  {
+    "text": "My primary doctor is Dr. Jones.",
+    "label": 1
+  },
+  {
+    "text": "Define 'ubiquitous'.",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to cut down on sugar intake.",
+    "label": 1
+  },
+  {
+    "text": "What's the time difference between here and Sydney?",
+    "label": 0
+  },
+  {
+    "text": "I need grocery suggestions based on a low-carb diet.",
+    "label": 1
+  },
+  {
+    "text": "Set the smart lock to automatically lock at 10 PM.",
+    "label": 0
+  },
+  {
+    "text": "My mother requires assistance with her medication reminders.",
+    "label": 1
+  },
+  {
+    "text": "Turn the lights blue.",
+    "label": 0
+  },
+  {
+    "text": "I like instrumental music while working.",
+    "label": 1
+  },
+  {
+    "text": "Order another unit of this product.",
+    "label": 0
+  },
+  {
+    "text": "My financial advisor is with this firm.",
+    "label": 1
+  },
+  {
+    "text": "How old is the Earth?",
+    "label": 0
+  },
+  {
+    "text": "I keep my car washed regularly.",
+    "label": 1
+  },
+  {
+    "text": "What time does the bank close today?",
+    "label": 0
+  },
+  {
+    "text": "I have a history of migraines in my family.",
+    "label": 1
+  },
+  {
+    "text": "Recommend a place for dinner tonight.",
+    "label": 0
+  },
+  {
+    "text": "My commute involves walking.",
+    "label": 1
+  },
+  {
+    "text": "Record the audio of this call.",
+    "label": 0
+  },
+  {
+    "text": "My pet has specific food allergies.",
+    "label": 1
+  },
+  {
+    "text": "Check for severe weather alerts.",
+    "label": 0
+  },
+  {
+    "text": "I usually listen to podcasts during my commute.",
+    "label": 1
+  },
+  {
+    "text": "Show me local cafes with outdoor seating.",
+    "label": 0
+  },
+  {
+    "text": "My internet provider is this company.",
+    "label": 1
+  },
+  {
+    "text": "What's playing on TV?",
+    "label": 0
+  },
+  {
+    "text": "I am responsible for my parent's appointments.",
+    "label": 1
+  },
+  {
+    "text": "Silence my phone.",
+    "label": 0
+  },
+  {
+    "text": "My sister's birthday is next month.",
+    "label": 1
+  },
+  {
+    "text": "Play white noise.",
+    "label": 0
+  },
+  {
+    "text": "I prefer using recycled products.",
+    "label": 1
+  },
+  {
+    "text": "Search for vintage clothing stores.",
+    "label": 0
+  },
+  {
+    "text": "My allergy list includes specific items.",
+    "label": 1
+  },
+  {
+    "text": "How much is gas today?",
+    "label": 0
+  },
+  {
+    "text": "I track my spending using a budget app.",
+    "label": 1
+  },
+  {
+    "text": "Navigate using the fastest route.",
+    "label": 0
+  },
+  {
+    "text": "My kid's school dismissal time is 3:30 PM.",
+    "label": 1
+  },
+  {
+    "text": "What's the schedule for the next train?",
+    "label": 0
+  },
+  {
+    "text": "I always back up my files weekly.",
+    "label": 1
+  },
+  {
+    "text": "Give me a recipe for apple crumble.",
+    "label": 0
+  },
+  {
+    "text": "My insurance details are updated as of last month.",
+    "label": 1
+  },
+  {
+    "text": "Where did I charge my watch?",
+    "label": 0
+  },
+  {
+    "text": "I usually go for a run on Tuesday mornings.",
+    "label": 1
+  },
+  {
+    "text": "Show me my fitness data for this week.",
+    "label": 0
+  },
+  {
+    "text": "My significant other prefers notifications off at night.",
+    "label": 1
+  },
+  {
+    "text": "Check if the basement door is locked.",
+    "label": 0
+  },
+  {
+    "text": "I drink four cups of water every morning.",
+    "label": 1
+  },
+  {
+    "text": "Read aloud a passage from the current article.",
+    "label": 0
+  },
+  {
+    "text": "My preferred coffee brand is local.",
+    "label": 1
+  },
+  {
+    "text": "Turn on eco mode for the heating.",
+    "label": 0
+  },
+  {
+    "text": "I try to eat mostly plant-based meals.",
+    "label": 1
+  },
+  {
+    "text": "Send a short text message.",
+    "label": 0
+  },
+  {
+    "text": "My primary reason for using an assistant is organization.",
+    "label": 1
+  },
+  {
+    "text": "How hot was it yesterday?",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up sound is a gentle melody.",
+    "label": 1
+  },
+  {
+    "text": "Delete the photo.",
+    "label": 0
+  },
+  {
+    "text": "I keep my home inventory in a digital format.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the bass on the speaker.",
+    "label": 0
+  },
+  {
+    "text": "My partner works late on Tuesdays.",
+    "label": 1
+  },
+  {
+    "text": "Remind me when the game starts.",
+    "label": 0
+  },
+  {
+    "text": "I prefer delivery instructions left at the front door.",
+    "label": 1
+  },
+  {
+    "text": "Search for information on electric vehicle tax credits.",
+    "label": 0
+  },
+  {
+    "text": "My sister is getting married next year.",
+    "label": 1
+  },
+  {
+    "text": "How many ounces are in a gallon?",
+    "label": 0
+  },
+  {
+    "text": "I'm learning how to speak Italian.",
+    "label": 1
+  },
+  {
+    "text": "Open this website.",
+    "label": 0
+  },
+  {
+    "text": "My usual weekend routine starts around 9 AM.",
+    "label": 1
+  },
+  {
+    "text": "Play the next song in the queue.",
+    "label": 0
+  },
+  {
+    "text": "My child has a specific learning difference.",
+    "label": 1
+  },
+  {
+    "text": "What are the phases of the moon this month?",
+    "label": 0
+  },
+  {
+    "text": "I use a budgeting app to track expenses.",
+    "label": 1
+  },
+  {
+    "text": "Read me the reviews for this product.",
+    "label": 0
+  },
+  {
+    "text": "My parents need reminders for their appointments.",
+    "label": 1
+  },
+  {
+    "text": "Is it raining outside right now?",
+    "label": 0
+  },
+  {
+    "text": "I like notifications quiet during personal focus time.",
+    "label": 1
+  },
+  {
+    "text": "Navigate back home.",
+    "label": 0
+  },
+  {
+    "text": "My brother is deployed overseas currently.",
+    "label": 1
+  },
+  {
+    "text": "What time did the sun set yesterday?",
+    "label": 0
+  },
+  {
+    "text": "I have a favorite recipe I use often.",
+    "label": 1
+  },
+  {
+    "text": "Find my car in the parking garage.",
+    "label": 0
+  },
+  {
+    "text": "My medical history includes this procedure.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about geographical facts.",
+    "label": 0
+  },
+  {
+    "text": "I prefer to communicate via text when possible.",
+    "label": 1
+  },
+  {
+    "text": "Check the stock ticker for NASDAQ.",
+    "label": 0
+  },
+  {
+    "text": "My preferred investment strategy is long-term growth.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the equalizer settings.",
+    "label": 0
+  },
+  {
+    "text": "I get my oil changes done at this garage.",
+    "label": 1
+  },
+  {
+    "text": "Set the heat to come on at 6 AM.",
+    "label": 0
+  },
+  {
+    "text": "My energy supplier is this company.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a gift for my mother's birthday.",
+    "label": 0
+  },
+  {
+    "text": "I have specific dietary requirements for religious reasons.",
+    "label": 1
+  },
+  {
+    "text": "Record this meeting.",
+    "label": 0
+  },
+  {
+    "text": "My children are homeschooled.",
+    "label": 1
+  },
+  {
+    "text": "How much did I spend today?",
+    "label": 0
+  },
+  {
+    "text": "My preferred streaming service for TV is Netflix.",
+    "label": 1
+  },
+  {
+    "text": "Where is my tablet?",
+    "label": 0
+  },
+  {
+    "text": "I am trying to track my calories consumed.",
+    "label": 1
+  },
+  {
+    "text": "Read the article on this webpage.",
+    "label": 0
+  },
+  {
+    "text": "My go-to place for takeout is this specific restaurant.",
+    "label": 1
+  },
+  {
+    "text": "Send a payment of 50 dollars to John.",
+    "label": 0
+  },
+  {
+    "text": "My passport number is important.",
+    "label": 1
+  },
+  {
+    "text": "Find the contact information for the local police station.",
+    "label": 0
+  },
+  {
+    "text": "I prefer my workout routine logged automatically.",
+    "label": 1
+  },
+  {
+    "text": "How humid is it outside?",
+    "label": 0
+  },
+  {
+    "text": "My parents prefer video calls over regular calls.",
+    "label": 1
+  },
+  {
+    "text": "Order paper towels.",
+    "label": 0
+  },
+  {
+    "text": "I have sensitive hearing.",
+    "label": 1
+  },
+  {
+    "text": "Remind me about the library book that's due.",
+    "label": 0
+  },
+  {
+    "text": "My children attend extracurricular activities on Tuesdays.",
+    "label": 1
+  },
+  {
+    "text": "Ask me a science question.",
+    "label": 0
+  },
+  {
+    "text": "My favorite color for home decor is green.",
+    "label": 1
+  },
+  {
+    "text": "Check the status of my online order.",
+    "label": 0
+  },
+  {
+    "text": "I usually volunteer during the holidays.",
+    "label": 1
+  },
+  {
+    "text": "Scan this item to get its price.",
+    "label": 0
+  },
+  {
+    "text": "My preferred time for deliveries is in the afternoon.",
+    "label": 1
+  },
+  {
+    "text": "Where did the stock market close yesterday?",
+    "label": 0
+  },
+  {
+    "text": "I have multiple health conditions that require medication.",
+    "label": 1
+  },
+  {
+    "text": "Search for travel advisories for this country.",
+    "label": 0
+  },
+  {
+    "text": "My kids are home from school by 4 PM.",
+    "label": 1
+  },
+  {
+    "text": "Read my notifications from today.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders to log my blood sugar levels.",
+    "label": 1
+  },
+  {
+    "text": "Open the calendar app.",
+    "label": 0
+  },
+  {
+    "text": "My usual check-in time for flights is three hours before departure.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about constellations.",
+    "label": 0
+  },
+  {
+    "text": "I prefer contactless payments.",
+    "label": 1
+  },
+  {
+    "text": "What is the next phase of the moon?",
+    "label": 0
+  },
+  {
+    "text": "My favorite place to relax is my backyard.",
+    "label": 1
+  },
+  {
+    "text": "Give me driving directions, avoiding highways.",
+    "label": 0
+  },
+  {
+    "text": "I like listening to audiobooks during long drives.",
+    "label": 1
+  },
+  {
+    "text": "Where did the Titanic sink?",
+    "label": 0
+  },
+  {
+    "text": "My current weight is something I monitor.",
+    "label": 1
+  },
+  {
+    "text": "Recommend a podcast on history.",
+    "label": 0
+  },
+  {
+    "text": "I require notifications to vibrate.",
+    "label": 1
+  },
+  {
+    "text": "Set a geofence reminder for when I leave the office.",
+    "label": 0
+  },
+  {
+    "text": "My pet sitter's number is saved under 'Pet Sitter'.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the audio input source.",
+    "label": 0
+  },
+  {
+    "text": "I get a haircut every six weeks.",
+    "label": 1
+  },
+  {
+    "text": "Search for nearby public pools.",
+    "label": 0
+  },
+  {
+    "text": "My children are both teenagers.",
+    "label": 1
+  },
+  {
+    "text": "Play the last song played.",
+    "label": 0
+  },
+  {
+    "text": "I am a non-smoker.",
+    "label": 1
+  },
+  {
+    "text": "Translate this page into German.",
+    "label": 0
+  },
+  {
+    "text": "My blood pressure is monitored regularly.",
+    "label": 1
+  },
+  {
+    "text": "How tall is the Eiffel Tower?",
+    "label": 0
+  },
+  {
+    "text": "I prefer quiet places for focused work.",
+    "label": 1
+  },
+  {
+    "text": "Set the scene to 'Dinner Party'.",
+    "label": 0
+  },
+  {
+    "text": "My work routine includes frequent breaks.",
+    "label": 1
+  },
+  {
+    "text": "Find similar artists to Taylor Swift.",
+    "label": 0
+  },
+  {
+    "text": "I don't share my location with unknown apps.",
+    "label": 1
+  },
+  {
+    "text": "Take me back to the main menu.",
+    "label": 0
+  },
+  {
+    "text": "My mother-in-law's birthday is next month.",
+    "label": 1
+  },
+  {
+    "text": "Read the instructions for this recipe.",
+    "label": 0
+  },
+  {
+    "text": "I require voice feedback to be turned off at night.",
+    "label": 1
+  },
+  {
+    "text": "How far is it to the next town?",
+    "label": 0
+  },
+  {
+    "text": "My allergy to dairy is severe.",
+    "label": 1
+  },
+  {
+    "text": "Add butter to the list for tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "I own several smart home devices.",
+    "label": 1
+  },
+  {
+    "text": "Turn the fan on.",
+    "label": 0
+  },
+  {
+    "text": "My home is secured with this alarm system.",
+    "label": 1
+  },
+  {
+    "text": "Check the outside cameras.",
+    "label": 0
+  },
+  {
+    "text": "I have specific protein goals each day.",
+    "label": 1
+  },
+  {
+    "text": "Search for movies released this year.",
+    "label": 0
+  },
+  {
+    "text": "My preferred type of vacation is camping.",
+    "label": 1
+  },
+  {
+    "text": "Is my scheduled workout still happening?",
+    "label": 0
+  },
+  {
+    "text": "I use this browser for all my online activity.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the desk lamp.",
+    "label": 0
+  },
+  {
+    "text": "My son plays soccer every weekend.",
+    "label": 1
+  },
+  {
+    "text": "Calculate my mortgage payment.",
+    "label": 0
+  },
+  {
+    "text": "I am trying to pay off my credit card debt.",
+    "label": 1
+  },
+  {
+    "text": "What does my schedule look like for next week?",
+    "label": 0
+  },
+  {
+    "text": "My family includes a teenager.",
+    "label": 1
+  },
+  {
+    "text": "Show me my recent call history.",
+    "label": 0
+  },
+  {
+    "text": "I have an advanced directive on file.",
+    "label": 1
+  },
+  {
+    "text": "Lock the front door.",
+    "label": 0
+  },
+  {
+    "text": "My favorite type of coffee is cold brew.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to take the car for inspection next month.",
+    "label": 0
+  },
+  {
+    "text": "I prefer getting alerts on my watch only.",
+    "label": 1
+  },
+  {
+    "text": "Read the latest text from my sister.",
+    "label": 0
+  },
+  {
+    "text": "My son requires tutoring after school.",
+    "label": 1
+  },
+  {
+    "text": "Set my out of office reply.",
+    "label": 0
+  },
+  {
+    "text": "I plan meals based on a weekly schedule.",
+    "label": 1
+  },
+  {
+    "text": "How tall is the tallest building in the world?",
+    "label": 0
+  },
+  {
+    "text": "My brother requires specific food preparations due to his allergies.",
+    "label": 1
+  },
+  {
+    "text": "What is the wind speed?",
+    "label": 0
+  },
+  {
+    "text": "I avoid foods with artificial sweeteners.",
+    "label": 1
+  },
+  {
+    "text": "Look up restaurants in the neighborhood.",
+    "label": 0
+  },
+  {
+    "text": "My retirement account type is a 401k.",
+    "label": 1
+  },
+  {
+    "text": "Remind me about the vet appointment next week.",
+    "label": 0
+  },
+  {
+    "text": "I check my investments daily.",
+    "label": 1
+  },
+  {
+    "text": "Give me the history of jazz music.",
+    "label": 0
+  },
+  {
+    "text": "My medical emergency bracelet details my conditions.",
+    "label": 1
+  },
+  {
+    "text": "Where is the nearest pharmacy?",
+    "label": 0
+  },
+  {
+    "text": "I don't use public social media accounts.",
+    "label": 1
+  },
+  {
+    "text": "Suggest some nearby walking trails.",
+    "label": 0
+  },
+  {
+    "text": "My blood pressure tends to run high.",
+    "label": 1
+  },
+  {
+    "text": "Call emergency services if needed.",
+    "label": 0
+  },
+  {
+    "text": "I prefer podcasts that are longer than an hour.",
+    "label": 1
+  },
+  {
+    "text": "Set the alarm for Friday at 8 AM.",
+    "label": 0
+  },
+  {
+    "text": "My dog needs his grooming appointment rescheduled.",
+    "label": 1
+  },
+  {
+    "text": "Scan this document into PDF.",
+    "label": 0
+  },
+  {
+    "text": "I rely on my smart watch for fitness tracking.",
+    "label": 1
+  },
+  {
+    "text": "Turn off my computer after 30 minutes of inactivity.",
+    "label": 0
+  },
+  {
+    "text": "My preferred time to go to bed is around midnight on weekends.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the history of artificial intelligence.",
+    "label": 0
+  },
+  {
+    "text": "My doctor recommends frequent physical therapy.",
+    "label": 1
+  },
+  {
+    "text": "Check the price of gold.",
+    "label": 0
+  },
+  {
+    "text": "I have a unique collection of antique maps.",
+    "label": 1
+  },
+  {
+    "text": "Set my volume level to 50 percent.",
+    "label": 0
+  },
+  {
+    "text": "My preferred grocery store is Safeway.",
+    "label": 1
+  },
+  {
+    "text": "Read aloud my most recent messages.",
+    "label": 0
+  },
+  {
+    "text": "I typically arrive at work around 8:45 AM.",
+    "label": 1
+  },
+  {
+    "text": "Add cereal to the breakfast list.",
+    "label": 0
+  },
+  {
+    "text": "My work hours are flexible.",
+    "label": 1
+  },
+  {
+    "text": "Is there traffic on my usual way home?",
+    "label": 0
+  },
+  {
+    "text": "I enjoy hiking on the weekends.",
+    "label": 1
+  },
+  {
+    "text": "Set the oven timer for 20 minutes.",
+    "label": 0
+  },
+  {
+    "text": "My favorite dessert is apple pie.",
+    "label": 1
+  },
+  {
+    "text": "Give me directions to the closest park.",
+    "label": 0
+  },
+  {
+    "text": "I usually call my parents on Sundays.",
+    "label": 1
+  },
+  {
+    "text": "What's the elevation here?",
+    "label": 0
+  },
+  {
+    "text": "My car uses unleaded fuel.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to defrost the chicken in the morning.",
+    "label": 0
+  },
+  {
+    "text": "I prefer using voice commands for complex tasks.",
+    "label": 1
+  },
+  {
+    "text": "Where is the fuse box?",
+    "label": 0
+  },
+  {
+    "text": "My son has soccer practice today after school.",
+    "label": 1
+  },
+  {
+    "text": "Recommend a restaurant that's good for a date night.",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to increase my savings rate.",
+    "label": 1
+  },
+  {
+    "text": "Find instructions on how to assemble this furniture.",
+    "label": 0
+  },
+  {
+    "text": "My investment portfolio focuses on renewable energy.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the temperature down slightly.",
+    "label": 0
+  },
+  {
+    "text": "I have multiple online accounts for shopping.",
+    "label": 1
+  },
+  {
+    "text": "What movies won the most Oscars?",
+    "label": 0
+  },
+  {
+    "text": "My preferred method for reminders is via audio alert.",
+    "label": 1
+  },
+  {
+    "text": "Set a reminder for when I arrive at home.",
+    "label": 0
+  },
+  {
+    "text": "My father requires help managing his prescriptions.",
+    "label": 1
+  },
+  {
+    "text": "Unlock this device.",
+    "label": 0
+  },
+  {
+    "text": "I am the executor of my father's will.",
+    "label": 1
+  },
+  {
+    "text": "What is the average price of gas today?",
+    "label": 0
+  },
+  {
+    "text": "I prefer notifications grouped by app.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to do the laundry today.",
+    "label": 0
+  },
+  {
+    "text": "My birthday falls on a holiday sometimes.",
+    "label": 1
+  },
+  {
+    "text": "Show me flights leaving from this airport.",
+    "label": 0
+  },
+  {
+    "text": "I use this app for all my banking needs.",
+    "label": 1
+  },
+  {
+    "text": "Define 'verbose'.",
+    "label": 0
+  },
+  {
+    "text": "My medical condition requires regular check-ups.",
+    "label": 1
+  },
+  {
+    "text": "Search for articles on climate change.",
+    "label": 0
+  },
+  {
+    "text": "I have specific fitness goals I'm working towards.",
+    "label": 1
+  },
+  {
+    "text": "Turn off the lights.",
+    "label": 0
+  },
+  {
+    "text": "My dog's breed is a Golden Retriever.",
+    "label": 1
+  },
+  {
+    "text": "Is there an updated forecast?",
+    "label": 0
+  },
+  {
+    "text": "I like getting notifications summary in the morning.",
+    "label": 1
+  },
+  {
+    "text": "Read out my new emails.",
+    "label": 0
+  },
+  {
+    "text": "My go-to brand for electronics is Apple.",
+    "label": 1
+  },
+  {
+    "text": "Check the surf report for the local beach.",
+    "label": 0
+  },
+  {
+    "text": "My younger brother is visiting next weekend.",
+    "label": 1
+  },
+  {
+    "text": "Set the scene to 'Movie Night'.",
+    "label": 0
+  },
+  {
+    "text": "I prefer waking up gradually with smart lights.",
+    "label": 1
+  },
+  {
+    "text": "Find me the nearest urgent care clinic.",
+    "label": 0
+  },
+  {
+    "text": "My favorite board game is Settlers of Catan.",
+    "label": 1
+  },
+  {
+    "text": "Can you spell that word again?",
+    "label": 0
+  },
+  {
+    "text": "My family's travel history is mainly domestic.",
+    "label": 1
+  },
+  {
+    "text": "Add 'coffee filters' to the shopping list.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders for specific appointments with their details.",
+    "label": 1
+  },
+  {
+    "text": "Play music by a different artist.",
+    "label": 0
+  },
+  {
+    "text": "My primary internet usage is for work.",
+    "label": 1
+  },
+  {
+    "text": "Show me historical data for this stock.",
+    "label": 0
+  },
+  {
+    "text": "I follow a gluten-free diet.",
+    "label": 1
+  },
+  {
+    "text": "Navigate me back to my previous location.",
+    "label": 0
+  },
+  {
+    "text": "My home has specific dimensions.",
+    "label": 1
+  },
+  {
+    "text": "What is the fastest land animal?",
+    "label": 0
+  },
+  {
+    "text": "I get annual physical check-ups.",
+    "label": 1
+  },
+  {
+    "text": "How do you make bread?",
+    "label": 0
+  },
+  {
+    "text": "My cat needs flea medication monthly.",
+    "label": 1
+  },
+  {
+    "text": "Search for articles about climate change.",
+    "label": 0
+  },
+  {
+    "text": "I am looking to buy a new car next year.",
+    "label": 1
+  },
+  {
+    "text": "Record this show.",
+    "label": 0
+  },
+  {
+    "text": "My preferred route for my morning walk is through the park.",
+    "label": 1
+  },
+  {
+    "text": "Dim the room lights.",
+    "label": 0
+  },
+  {
+    "text": "My work schedule can vary weekly.",
+    "label": 0
+  },
+  {
+    "text": "My favorite ice cream flavor is pistachio.",
+    "label": 1
+  },
+  {
+    "text": "Recommend a historical fiction book.",
+    "label": 0
+  },
+  {
+    "text": "I check my glucose levels every morning.",
+    "label": 1
+  },
+  {
+    "text": "Add sugar to the kitchen inventory.",
+    "label": 0
+  },
+  {
+    "text": "My parents' anniversary is in August.",
+    "label": 1
+  },
+  {
+    "text": "Play classical music quietly.",
+    "label": 0
+  },
+  {
+    "text": "I prefer the blinds closed when I'm not home.",
+    "label": 1
+  },
+  {
+    "text": "Lock the house.",
+    "label": 0
+  },
+  {
+    "text": "My son is highly sensitive to certain fabrics.",
+    "label": 1
+  },
+  {
+    "text": "Find me a reputable moving company.",
+    "label": 0
+  },
+  {
+    "text": "I track my water intake daily.",
+    "label": 1
+  },
+  {
+    "text": "Check if I have any pending tasks for today.",
+    "label": 0
+  },
+  {
+    "text": "My usual check-out time at hotels is later than average.",
+    "label": 1
+  },
+  {
+    "text": "Translate 'Hello, how are you?' into French.",
+    "label": 0
+  },
+  {
+    "text": "My daughter has violin lessons on Wednesdays.",
+    "label": 1
+  },
+  {
+    "text": "What's the highest mountain in the world?",
+    "label": 0
+  },
+  {
+    "text": "I prefer getting confirmations for appointments.",
+    "label": 1
+  },
+  {
+    "text": "Mute everything.",
+    "label": 0
+  },
+  {
+    "text": "My family doctor's contact information is in my contacts.",
+    "label": 1
+  },
+  {
+    "text": "Search for flights from this city.",
+    "label": 0
+  },
+  {
+    "text": "I own property in another state.",
+    "label": 1
+  },
+  {
+    "text": "Where's my laptop?",
+    "label": 0
+  },
+  {
+    "text": "My investment portfolio includes retirement funds.",
+    "label": 1
+  },
+  {
+    "text": "What's the history of the internet?",
+    "label": 0
+  },
+  {
+    "text": "I usually take the stairs instead of the elevator.",
+    "label": 1
+  },
+  {
+    "text": "Set an appointment for next Thursday.",
+    "label": 0
+  },
+  {
+    "text": "My pet bird's name is chirpy.",
+    "label": 1
+  },
+  {
+    "text": "Play ocean waves sound.",
+    "label": 0
+  },
+  {
+    "text": "I have a sensitive sleep cycle.",
+    "label": 1
+  },
+  {
+    "text": "Show me my calendar for the week.",
+    "label": 0
+  },
+  {
+    "text": "My husband prefers reminders via text message.",
+    "label": 1
+  },
+  {
+    "text": "Unlock the back door.",
+    "label": 0
+  },
+  {
+    "text": "I am training for a physical challenge.",
+    "label": 1
+  },
+  {
+    "text": "Give me walking directions to the grocery store.",
+    "label": 0
+  },
+  {
+    "text": "My address for work is different from my home address.",
+    "label": 1
+  },
+  {
+    "text": "Check my work email.",
+    "label": 0
+  },
+  {
+    "text": "I prefer getting package deliveries at the back door.",
+    "label": 1
+  },
+  {
+    "text": "Search for parks with playgrounds.",
+    "label": 0
+  },
+  {
+    "text": "My car insurance details.",
+    "label": 1
+  },
+  {
+    "text": "How much sunlight does a plant need?",
+    "label": 0
+  },
+  {
+    "text": "I get regular massages for muscle tension.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pay the electricity bill.",
+    "label": 0
+  },
+  {
+    "text": "My child has a specific medical condition.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about animal facts.",
+    "label": 0
+  },
+  {
+    "text": "I avoid sugar as much as possible.",
+    "label": 1
+  },
+  {
+    "text": "Check my voice mail messages.",
+    "label": 0
+  },
+  {
+    "text": "My weight loss goal for this year is ten pounds.",
+    "label": 1
+  },
+  {
+    "text": "What are the main cities in Canada?",
+    "label": 0
+  },
+  {
+    "text": "I use this banking app primarily.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a list of common fruits.",
+    "label": 0
+  },
+  {
+    "text": "My default location is my home address.",
+    "label": 1
+  },
+  {
+    "text": "Send a group message to my family.",
+    "label": 0
+  },
+  {
+    "text": "I track my runs using this app.",
+    "label": 1
+  },
+  {
+    "text": "Can you play some calming music?",
+    "label": 0
+  },
+  {
+    "text": "My preferred volume for sleep is very low.",
+    "label": 1
+  },
+  {
+    "text": "Find me a nearby hardware store.",
+    "label": 0
+  },
+  {
+    "text": "My wife's dietary preference is gluten-free.",
+    "label": 1
+  },
+  {
+    "text": "Read today's horoscope for Scorpio.",
+    "label": 0
+  },
+  {
+    "text": "I only buy fair-trade coffee.",
+    "label": 1
+  },
+  {
+    "text": "Show me the temperature tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up light setting.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the thermostat in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "I don't answer calls from unknown numbers.",
+    "label": 1
+  },
+  {
+    "text": "Find flights under 300 dollars.",
+    "label": 0
+  },
+  {
+    "text": "My significant other has a medical condition that needs consideration.",
+    "label": 1
+  },
+  {
+    "text": "What are the top news stories right now?",
+    "label": 0
+  },
+  {
+    "text": "I prefer ordering through the app for takeout.",
+    "label": 1
+  },
+  {
+    "text": "Turn the heat up.",
+    "label": 0
+  },
+  {
+    "text": "My preferred mode of transportation is walking.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the civil war.",
+    "label": 0
+  },
+  {
+    "text": "My blood sugar requires regular monitoring and reminders.",
+    "label": 1
+  },
+  {
+    "text": "Look up movies currently playing.",
+    "label": 0
+  },
+  {
+    "text": "My go-to store for electronics is Best Buy.",
+    "label": 1
+  },
+  {
+    "text": "Silence the timer.",
+    "label": 0
+  },
+  {
+    "text": "I require alarms with snooze options.",
+    "label": 1
+  },
+  {
+    "text": "Give me trivia about space.",
+    "label": 0
+  },
+  {
+    "text": "My investment goal is long-term security.",
+    "label": 1
+  },
+  {
+    "text": "When is the earliest flight to Chicago?",
+    "label": 0
+  },
+  {
+    "text": "I track my reading progress with this app.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from vacation last year.",
+    "label": 0
+  },
+  {
+    "text": "My daughter's age.",
+    "label": 1
+  },
+  {
+    "text": "Lock my computer.",
+    "label": 0
+  },
+  {
+    "text": "I only allow notifications from essential apps.",
+    "label": 1
+  },
+  {
+    "text": "Check the camera feed from the living room.",
+    "label": 0
+  },
+  {
+    "text": "My financial information includes this detail.",
+    "label": 1
+  },
+  {
+    "text": "Find me information about the history of the local area.",
+    "label": 0
+  },
+  {
+    "text": "My weight management plan involves diet and exercise.",
+    "label": 1
+  },
+  {
+    "text": "Search for open restaurants now.",
+    "label": 0
+  },
+  {
+    "text": "My favorite hobby is painting.",
+    "label": 1
+  },
+  {
+    "text": "Turn off the alarm.",
+    "label": 0
+  },
+  {
+    "text": "I prefer audio summaries of news articles.",
+    "label": 1
+  },
+  {
+    "text": "What was the price of this item yesterday?",
+    "label": 0
+  },
+  {
+    "text": "My workout routine is logged here.",
+    "label": 1
+  },
+  {
+    "text": "Give me instructions for using this feature.",
+    "label": 0
+  },
+  {
+    "text": "I require glucose level reminders daily.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a good book.",
+    "label": 0
+  },
+  {
+    "text": "My son needs a ride to his friend's house today.",
+    "label": 1
+  },
+  {
+    "text": "Scan the barcode.",
+    "label": 0
+  },
+  {
+    "text": "My allergies are severe and life-threatening.",
+    "label": 1
+  },
+  {
+    "text": "How many miles away is the airport?",
+    "label": 0
+  },
+  {
+    "text": "My daughter's favorite food is pasta.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about quantum physics.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders about taking my pet's medication.",
+    "label": 1
+  },
+  {
+    "text": "Look up information on a specific historical figure.",
+    "label": 0
+  },
+  {
+    "text": "My family celebrates specific holidays.",
+    "label": 1
+  },
+  {
+    "text": "Give me directions to the bank.",
+    "label": 0
+  },
+  {
+    "text": "My wife is an early riser.",
+    "label": 1
+  },
+  {
+    "text": "Record a message.",
+    "label": 0
+  },
+  {
+    "text": "I avoid caffeine after midday.",
+    "label": 1
+  },
+  {
+    "text": "Set the thermostat in the kids' room.",
+    "label": 0
+  },
+  {
+    "text": "My energy levels are usually low in the afternoons.",
+    "label": 1
+  },
+  {
+    "text": "Show me popular destinations for travel.",
+    "label": 0
+  },
+  {
+    "text": "My daughter has specific requirements for her school.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the audio levels separately.",
+    "label": 0
+  }
+]

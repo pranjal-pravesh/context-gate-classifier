@@ -1,0 +1,2410 @@
+[
+  {
+    "text": "Uh, I think my favorite color is definitely blue.",
+    "label": 1
+  },
+  {
+    "text": "Could you, umm, just turn on the living room light for me?",
+    "label": 0
+  },
+  {
+    "text": "So, set a timer, like, for fifteen minutes?",
+    "label": 0
+  },
+  {
+    "text": "I prefer being called, uh, just by my first name, okay?",
+    "label": 1
+  },
+  {
+    "text": "Hey, add milk to the shopping list, will ya?",
+    "label": 0
+  },
+  {
+    "text": "What's the weather like, umm, outside right now?",
+    "label": 0
+  },
+  {
+    "text": "My name is actually spelled with a PH, you know, not an F.",
+    "label": 1
+  },
+  {
+    "text": "Okay, like, play some relaxing music now.",
+    "label": 0
+  },
+  {
+    "text": "Could you, uh, kinda remember that I'm allergic to peanuts?",
+    "label": 1
+  },
+  {
+    "text": "Where is the nearest, umm, like, coffee shop?",
+    "label": 0
+  },
+  {
+    "text": "I usually leave for work, I guess, around, uh, eight AM.",
+    "label": 1
+  },
+  {
+    "text": "Call Mom for me.",
+    "label": 0
+  },
+  {
+    "text": "Umm, what does my schedule look like today?",
+    "label": 0
+  },
+  {
+    "text": "I prefer classical music when I'm, like, studying.",
+    "label": 1
+  },
+  {
+    "text": "Uh, tell me a joke.",
+    "label": 0
+  },
+  {
+    "text": "My wife's name is, umm, Sarah.",
+    "label": 1
+  },
+  {
+    "text": "Increase the volume, please.",
+    "label": 0
+  },
+  {
+    "text": "I need subtitles enabled for all videos by, like, default.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to take the trash out, you know, tonight.",
+    "label": 0
+  },
+  {
+    "text": "Uh, my dog's name is Buster.",
+    "label": 1
+  },
+  {
+    "text": "Search the web for, uh, current events.",
+    "label": 0
+  },
+  {
+    "text": "We have two kids, umm, a boy and a girl, by the way.",
+    "label": 1
+  },
+  {
+    "text": "Okay, uh, thanks.",
+    "label": 0
+  },
+  {
+    "text": "My home address is, like, 123 Elm Street, Anytown.",
+    "label": 1
+  },
+  {
+    "text": "Navigate me home, please.",
+    "label": 0
+  },
+  {
+    "text": "I prefer using Fahrenheit, umm, for temperature.",
+    "label": 1
+  },
+  {
+    "text": "How far away is the moon?",
+    "label": 0
+  },
+  {
+    "text": "I typically work out in the mornings, you know?",
+    "label": 1
+  },
+  {
+    "text": "Shuffle, uh, this playlist.",
+    "label": 0
+  },
+  {
+    "text": "My go-to coffee order is a, umm, black Americano.",
+    "label": 1
+  },
+  {
+    "text": "Set an alarm for six AM, I guess, tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "I'm originally from, uh, Texas.",
+    "label": 1
+  },
+  {
+    "text": "What time is my first meeting today?",
+    "label": 0
+  },
+  {
+    "text": "We're planning a trip to Italy next year, umm, just wanted you to know.",
+    "label": 1
+  },
+  {
+    "text": "Uh, pause the video.",
+    "label": 0
+  },
+  {
+    "text": "My dentist's name is, like, Dr. Smith.",
+    "label": 1
+  },
+  {
+    "text": "Check my email for me.",
+    "label": 0
+  },
+  {
+    "text": "I'm a big fan of, uh, science fiction novels.",
+    "label": 1
+  },
+  {
+    "text": "Convert one hundred dollars to euros?",
+    "label": 0
+  },
+  {
+    "text": "My car is, umm, registered under my name.",
+    "label": 1
+  },
+  {
+    "text": "Just turn off the TV, thanks.",
+    "label": 0
+  },
+  {
+    "text": "I need my groceries delivered in the evenings, you know?",
+    "label": 1
+  },
+  {
+    "text": "Uh, tell me the news headlines.",
+    "label": 0
+  },
+  {
+    "text": "I keep my thermostat set to, like, seventy-two degrees in the summer.",
+    "label": 1
+  },
+  {
+    "text": "Can you dim the lights?",
+    "label": 0
+  },
+  {
+    "text": "My parents live in, umm, Florida.",
+    "label": 1
+  },
+  {
+    "text": "Did the team, uh, win last night?",
+    "label": 0
+  },
+  {
+    "text": "I wear glasses for, you know, reading.",
+    "label": 1
+  },
+  {
+    "text": "How do you spell, umm, 'quarantine'?",
+    "label": 0
+  },
+  {
+    "text": "I am lactose intolerant, so please, like, note that for food orders.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to call my doctor's office, uh, tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "My usual route to work involves, I guess, highway five.",
+    "label": 1
+  },
+  {
+    "text": "What's the current time, like, in Tokyo?",
+    "label": 0
+  },
+  {
+    "text": "My cat, umm, needs a specific kind of food, okay?",
+    "label": 1
+  },
+  {
+    "text": "Add eggs and bread to the, uh, grocery list.",
+    "label": 0
+  },
+  {
+    "text": "I bank with, you know, this credit union.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a fact about, umm, elephants.",
+    "label": 0
+  },
+  {
+    "text": "My budget for entertainment is around, like, fifty bucks a week.",
+    "label": 1
+  },
+  {
+    "text": "Give me directions to the nearest, uh, post office.",
+    "label": 0
+  },
+  {
+    "text": "I prefer notifications silenced, you know, during work hours.",
+    "label": 1
+  },
+  {
+    "text": "Show me pictures of, umm, kittens.",
+    "label": 0
+  },
+  {
+    "text": "My birthday is, like, in December.",
+    "label": 1
+  },
+  {
+    "text": "Start a workout timer for, uh, thirty minutes.",
+    "label": 0
+  },
+  {
+    "text": "I work remotely, you know, most days.",
+    "label": 1
+  },
+  {
+    "text": "Just skip this song.",
+    "label": 0
+  },
+  {
+    "text": "Umm, I live on the third floor.",
+    "label": 1
+  },
+  {
+    "text": "Translate 'thank you' into French?",
+    "label": 0
+  },
+  {
+    "text": "We're getting a new puppy next month, like.",
+    "label": 1
+  },
+  {
+    "text": "What is the capital of Australia?",
+    "label": 0
+  },
+  {
+    "text": "I dislike cilantro, uh, just so you know.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the dry cleaning later.",
+    "label": 0
+  },
+  {
+    "text": "My usual commute is about, umm, forty-five minutes, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Search for, uh, cheap flights to Paris.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders for medication, you know, three times a day.",
+    "label": 1
+  },
+  {
+    "text": "Could you mute my phone?",
+    "label": 0
+  },
+  {
+    "text": "My emergency contact is my sister, umm, Jane.",
+    "label": 1
+  },
+  {
+    "text": "How many calories are in an apple, typically?",
+    "label": 0
+  },
+  {
+    "text": "I prefer, like, plain text for emails.",
+    "label": 1
+  },
+  {
+    "text": "What movies are playing, uh, tonight?",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to, umm, learn Spanish.",
+    "label": 1
+  },
+  {
+    "text": "Set the mood to 'Chill', okay?",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up time on weekdays is, like, 5:30 AM.",
+    "label": 1
+  },
+  {
+    "text": "Find me a good, uh, pizza place nearby?",
+    "label": 0
+  },
+  {
+    "text": "We have a, umm, hybrid car.",
+    "label": 1
+  },
+  {
+    "text": "Give me the definition of, like, 'serendipity'.",
+    "label": 0
+  },
+  {
+    "text": "My favorite author is, uh, Stephen King, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Is the front door locked?",
+    "label": 0
+  },
+  {
+    "text": "I volunteer at the, umm, local library.",
+    "label": 1
+  },
+  {
+    "text": "Check my steps count for, like, today?",
+    "label": 0
+  },
+  {
+    "text": "My investment portfolio is mostly in, uh, tech stocks.",
+    "label": 1
+  },
+  {
+    "text": "Remind me about the dentist appointment next, umm, Tuesday.",
+    "label": 0
+  },
+  {
+    "text": "I use Google Calendar for all my appointments, you know?",
+    "label": 1
+  },
+  {
+    "text": "What's the square root of, like, 144?",
+    "label": 0
+  },
+  {
+    "text": "Umm, I live alone in this apartment.",
+    "label": 1
+  },
+  {
+    "text": "How long will it take, uh, to get there?",
+    "label": 0
+  },
+  {
+    "text": "My doctor advised me to, umm, avoid red meat.",
+    "label": 1
+  },
+  {
+    "text": "Please turn on the, like, kitchen light.",
+    "label": 0
+  },
+  {
+    "text": "I prefer my coffee with a splash of, uh, oat milk.",
+    "label": 1
+  },
+  {
+    "text": "Set my status to, umm, 'Away', okay?",
+    "label": 0
+  },
+  {
+    "text": "My brother's name is, like, Tom.",
+    "label": 1
+  },
+  {
+    "text": "Just cancel the last timer.",
+    "label": 0
+  },
+  {
+    "text": "I have a recurring meeting every Monday at, uh, 10 AM.",
+    "label": 1
+  },
+  {
+    "text": "Tell me what's trending on Twitter, like, right now.",
+    "label": 0
+  },
+  {
+    "text": "We're planning a backyard, umm, renovation.",
+    "label": 1
+  },
+  {
+    "text": "Roll a die.",
+    "label": 0
+  },
+  {
+    "text": "I track my weight, uh, daily, you know.",
+    "label": 1
+  },
+  {
+    "text": "Flip a coin.",
+    "label": 0
+  },
+  {
+    "text": "My son's school is called, umm, Northwood Elementary.",
+    "label": 1
+  },
+  {
+    "text": "How's the stock market, like, doing today?",
+    "label": 0
+  },
+  {
+    "text": "I enjoy gardening as a hobby.",
+    "label": 1
+  },
+  {
+    "text": "Send a message to David, uh, saying 'Meet me at the park'.",
+    "label": 0
+  },
+  {
+    "text": "My email address is, umm, user@example.com.",
+    "label": 1
+  },
+  {
+    "text": "Look up the history of the, like, Roman Empire.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders set for my appointments automatically, uh, if that's possible.",
+    "label": 1
+  },
+  {
+    "text": "How much water should I drink, umm, per day?",
+    "label": 0
+  },
+  {
+    "text": "I prefer fiction over, like, non-fiction.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to water the plants, uh, every other day.",
+    "label": 0
+  },
+  {
+    "text": "My lease is up in, umm, three months.",
+    "label": 1
+  },
+  {
+    "text": "Set a repeating alarm for weekdays at, like, 7:30 AM.",
+    "label": 0
+  },
+  {
+    "text": "Umm, I own this house.",
+    "label": 1
+  },
+  {
+    "text": "Are there any local events happening, uh, this weekend?",
+    "label": 0
+  },
+  {
+    "text": "I collect stamps.",
+    "label": 1
+  },
+  {
+    "text": "Search for, umm, vegetarian recipes.",
+    "label": 0
+  },
+  {
+    "text": "My current gym membership is at, like, Gold's Gym.",
+    "label": 1
+  },
+  {
+    "text": "Where did I last put, uh, my keys?",
+    "label": 0
+  },
+  {
+    "text": "I use this profile name online, you know?",
+    "label": 1
+  },
+  {
+    "text": "Give me the score of the, umm, game.",
+    "label": 0
+  },
+  {
+    "text": "I prefer organic groceries when possible.",
+    "label": 1
+  },
+  {
+    "text": "What's the air quality index, like, right now?",
+    "label": 0
+  },
+  {
+    "text": "My family doctor is named, uh, Dr. Chen.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the kids from, umm, practice.",
+    "label": 0
+  },
+  {
+    "text": "I am trying to save money for a down payment, like, on a car.",
+    "label": 1
+  },
+  {
+    "text": "Clear all notifications.",
+    "label": 0
+  },
+  {
+    "text": "Uh, I was born in, umm, 1990.",
+    "label": 1
+  },
+  {
+    "text": "Take me to the nearest, like, gas station.",
+    "label": 0
+  },
+  {
+    "text": "My partner's job is as a, uh, teacher.",
+    "label": 1
+  },
+  {
+    "text": "What is the date tomorrow?",
+    "label": 0
+  },
+  {
+    "text": "I need grocery deliveries scheduled for Fridays, umm, specifically.",
+    "label": 1
+  },
+  {
+    "text": "Lower the display brightness.",
+    "label": 0
+  },
+  {
+    "text": "My sister has a nut allergy, uh, remember that if you're suggesting recipes for when she visits.",
+    "label": 1
+  },
+  {
+    "text": "What did you say the first time?",
+    "label": 0
+  },
+  {
+    "text": "My full name is, umm, Jane Elizabeth Doe.",
+    "label": 1
+  },
+  {
+    "text": "Is the temperature going to drop later?",
+    "label": 0
+  },
+  {
+    "text": "I, like, spicy food.",
+    "label": 1
+  },
+  {
+    "text": "Read my last message.",
+    "label": 0
+  },
+  {
+    "text": "I am, umm, learning how to play the guitar.",
+    "label": 1
+  },
+  {
+    "text": "Set a timer for, uh, nine minutes, fifty seconds.",
+    "label": 0
+  },
+  {
+    "text": "My primary language is, like, English.",
+    "label": 1
+  },
+  {
+    "text": "Did I miss any calls?",
+    "label": 0
+  },
+  {
+    "text": "I live in a town, umm, outside the city, you know?",
+    "label": 1
+  },
+  {
+    "text": "Can you spell that out for me?",
+    "label": 0
+  },
+  {
+    "text": "My default search engine is, uh, DuckDuckGo.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the history of the Eiffel Tower.",
+    "label": 0
+  },
+  {
+    "text": "Umm, I use an iPhone.",
+    "label": 1
+  },
+  {
+    "text": "Who was the first president of the United States?",
+    "label": 0
+  },
+  {
+    "text": "My father passed away, like, last year.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to fill the bird feeder, uh, this weekend.",
+    "label": 0
+  },
+  {
+    "text": "I have two chronic conditions I'd like, umm, reminders about.",
+    "label": 1
+  },
+  {
+    "text": "What's the recipe for scrambled eggs?",
+    "label": 0
+  },
+  {
+    "text": "My ringtone is set to 'Ocean Waves'.",
+    "label": 0
+  },
+  {
+    "text": "Please add garlic bread to the delivery order for next week.",
+    "label": 0
+  },
+  {
+    "text": "I require closed captions on television, you know, it's a preference.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from my album, uh, 'Hawaii Trip'.",
+    "label": 0
+  },
+  {
+    "text": "My favorite sport is, umm, basketball.",
+    "label": 1
+  },
+  {
+    "text": "How many ounces in a cup?",
+    "label": 0
+  },
+  {
+    "text": "My preferred time zone is, like, Eastern Time.",
+    "label": 1
+  },
+  {
+    "text": "Stop the music, please.",
+    "label": 0
+  },
+  {
+    "text": "I generally eat breakfast, uh, around 7:30 AM.",
+    "label": 1
+  },
+  {
+    "text": "Set the light color to red.",
+    "label": 0
+  },
+  {
+    "text": "I like my room to be, umm, dark when I sleep.",
+    "label": 1
+  },
+  {
+    "text": "Lock the back door.",
+    "label": 0
+  },
+  {
+    "text": "My work laptop is a Dell.",
+    "label": 1
+  },
+  {
+    "text": "Create a reminder for, like, every Tuesday morning.",
+    "label": 0
+  },
+  {
+    "text": "I am a student at the, uh, local university, just so you know.",
+    "label": 1
+  },
+  {
+    "text": "When does the store open today?",
+    "label": 0
+  },
+  {
+    "text": "My usual doctor's appointment is for a check-up, umm, every six months.",
+    "label": 1
+  },
+  {
+    "text": "Ask me a trivia question about, like, history.",
+    "label": 0
+  },
+  {
+    "text": "I prefer decaf coffee, uh, after 3 PM.",
+    "label": 1
+  },
+  {
+    "text": "Siri, open the map application.",
+    "label": 0
+  },
+  {
+    "text": "My younger sister is coming to visit, umm, next week.",
+    "label": 1
+  },
+  {
+    "text": "Find information on, like, sustainable living.",
+    "label": 0
+  },
+  {
+    "text": "I subscribe to the, uh, New York Times.",
+    "label": 1
+  },
+  {
+    "text": "Turn down the volume by, umm, two notches.",
+    "label": 0
+  },
+  {
+    "text": "I keep track of my budget using, like, this app.",
+    "label": 1
+  },
+  {
+    "text": "Send a pre-written message.",
+    "label": 0
+  },
+  {
+    "text": "My passport expires next year.",
+    "label": 1
+  },
+  {
+    "text": "How much does it cost to mail a letter?",
+    "label": 0
+  },
+  {
+    "text": "Umm, I am a vegetarian.",
+    "label": 1
+  },
+  {
+    "text": "Read my notifications aloud.",
+    "label": 0
+  },
+  {
+    "text": "My preferred contact method is, uh, email, you know.",
+    "label": 1
+  },
+  {
+    "text": "Show me today's, umm, sports scores.",
+    "label": 0
+  },
+  {
+    "text": "I wear contact lenses.",
+    "label": 1
+  },
+  {
+    "text": "Add that event to my calendar, like, right now.",
+    "label": 0
+  },
+  {
+    "text": "My brother lives, uh, overseas.",
+    "label": 1
+  },
+  {
+    "text": "What was the last thing I asked you?",
+    "label": 0
+  },
+  {
+    "text": "I try to walk, umm, ten thousand steps every day, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Show me restaurants that, like, deliver to my address.",
+    "label": 0
+  },
+  {
+    "text": "I grew up in a small town.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to stretch, uh, hourly.",
+    "label": 0
+  },
+  {
+    "text": "My insurance provider is, umm, Blue Cross.",
+    "label": 1
+  },
+  {
+    "text": "How do I change, like, my password?",
+    "label": 0
+  },
+  {
+    "text": "I meditate for ten minutes each morning, you know?",
+    "label": 1
+  },
+  {
+    "text": "Find lyrics for this song.",
+    "label": 0
+  },
+  {
+    "text": "My son starts college, umm, in the fall.",
+    "label": 1
+  },
+  {
+    "text": "What is the forecast for the weekend, uh, generally?",
+    "label": 0
+  },
+  {
+    "text": "I use this username for, like, most online services.",
+    "label": 1
+  },
+  {
+    "text": "Enable focus mode.",
+    "label": 0
+  },
+  {
+    "text": "My doctor told me to increase my, umm, fiber intake.",
+    "label": 1
+  },
+  {
+    "text": "Tell me the capital cities of, like, South American countries.",
+    "label": 0
+  },
+  {
+    "text": "I prefer text message reminders over emails, uh, mostly.",
+    "label": 1
+  },
+  {
+    "text": "Read my horoscope for today?",
+    "label": 0
+  },
+  {
+    "text": "My preferred route home avoids the main highway, umm, during rush hour.",
+    "label": 1
+  },
+  {
+    "text": "Lower the blind in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "My favorite season is, like, autumn.",
+    "label": 1
+  },
+  {
+    "text": "Play music by, uh, The Beatles.",
+    "label": 0
+  },
+  {
+    "text": "I always have tea before bed, you know, it's a routine.",
+    "label": 1
+  },
+  {
+    "text": "Search for, umm, local art museums.",
+    "label": 0
+  },
+  {
+    "text": "My anniversary is in May, by the way.",
+    "label": 1
+  },
+  {
+    "text": "How do you pronounce this word?",
+    "label": 0
+  },
+  {
+    "text": "I need my car serviced, uh, every five thousand miles.",
+    "label": 1
+  },
+  {
+    "text": "Check my balance.",
+    "label": 0
+  },
+  {
+    "text": "I'm saving up for a, umm, new camera.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from the, like, 'Nature' album.",
+    "label": 0
+  },
+  {
+    "text": "My blood type is, uh, O Positive.",
+    "label": 1
+  },
+  {
+    "text": "Open the camera.",
+    "label": 0
+  },
+  {
+    "text": "I prefer vegetarian meals for delivery, umm, always.",
+    "label": 1
+  },
+  {
+    "text": "What's the temperature of the water, like?",
+    "label": 0
+  },
+  {
+    "text": "My gym is located downtown.",
+    "label": 1
+  },
+  {
+    "text": "Find me a podcast about, uh, true crime.",
+    "label": 0
+  },
+  {
+    "text": "I am training for a half marathon next spring, umm, you know.",
+    "label": 1
+  },
+  {
+    "text": "Set the lights to a, like, warmer tone.",
+    "label": 0
+  },
+  {
+    "text": "My preferred method of payment online is, uh, PayPal.",
+    "label": 1
+  },
+  {
+    "text": "Check for traffic on my route to work?",
+    "label": 0
+  },
+  {
+    "text": "My kids are sensitive to, umm, loud noises.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to book a restaurant, like, reservation.",
+    "label": 0
+  },
+  {
+    "text": "I use dark mode on all my devices, uh.",
+    "label": 1
+  },
+  {
+    "text": "Show me directions to this address, please.",
+    "label": 0
+  },
+  {
+    "text": "My pet hamster's name is, umm, Squeaky.",
+    "label": 1
+  },
+  {
+    "text": "Call the last number that called me?",
+    "label": 0
+  },
+  {
+    "text": "I need reminders to stand up and stretch, like, hourly.",
+    "label": 1
+  },
+  {
+    "text": "How long does it take to boil, uh, an egg?",
+    "label": 0
+  },
+  {
+    "text": "My father's name is, umm, Robert.",
+    "label": 1
+  },
+  {
+    "text": "Play the song, like, 'Imagine'.",
+    "label": 0
+  },
+  {
+    "text": "I generally don't like unexpected phone calls, you know?",
+    "label": 1
+  },
+  {
+    "text": "Check the flight status of, uh, American Airlines 123.",
+    "label": 0
+  },
+  {
+    "text": "I wear size large for, umm, shirts.",
+    "label": 1
+  },
+  {
+    "text": "Can you remind me what my, like, upcoming events are?",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to read one book, uh, per week.",
+    "label": 1
+  },
+  {
+    "text": "Where can I buy tickets for the concert?",
+    "label": 0
+  },
+  {
+    "text": "My usual bedtime on weekdays is, umm, 11 PM, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the outside lights.",
+    "label": 0
+  },
+  {
+    "text": "I require sugar-free options for drinks, like, everywhere.",
+    "label": 1
+  },
+  {
+    "text": "Search for images of, uh, redwood trees.",
+    "label": 0
+  },
+  {
+    "text": "My daughter's favorite color is, umm, pink.",
+    "label": 1
+  },
+  {
+    "text": "What is the nearest library?",
+    "label": 0
+  },
+  {
+    "text": "I have sensitive skin and use specific detergents, you know.",
+    "label": 1
+  },
+  {
+    "text": "Read out the last text message.",
+    "label": 0
+  },
+  {
+    "text": "My preferred navigation app is, uh, Waze.",
+    "label": 1
+  },
+  {
+    "text": "Open the camera app.",
+    "label": 0
+  },
+  {
+    "text": "I'm saving for retirement, umm, aggressively.",
+    "label": 1
+  },
+  {
+    "text": "Is there a cheaper option, like, for this?",
+    "label": 0
+  },
+  {
+    "text": "My primary banking is done, uh, online.",
+    "label": 1
+  },
+  {
+    "text": "Set the bedroom temperature to, umm, sixty-eight degrees.",
+    "label": 0
+  },
+  {
+    "text": "I require notifications to be delivered, like, quietly.",
+    "label": 1
+  },
+  {
+    "text": "Send an email to my boss, please.",
+    "label": 0
+  },
+  {
+    "text": "My preferred unit for distance is miles, uh.",
+    "label": 1
+  },
+  {
+    "text": "Show me directions for public transit.",
+    "label": 0
+  },
+  {
+    "text": "My favorite holiday is, umm, Halloween.",
+    "label": 1
+  },
+  {
+    "text": "Can you look up the movie times?",
+    "label": 0
+  },
+  {
+    "text": "I enjoy cooking as a way to relax, you know.",
+    "label": 1
+  },
+  {
+    "text": "Lock all doors.",
+    "label": 0
+  },
+  {
+    "text": "I live near a park, actually.",
+    "label": 1
+  },
+  {
+    "text": "Play sounds of rainfall.",
+    "label": 0
+  },
+  {
+    "text": "My preferred time to check emails is the, umm, morning.",
+    "label": 1
+  },
+  {
+    "text": "Where did I leave my phone?",
+    "label": 0
+  },
+  {
+    "text": "I'm planning to retire in about, uh, ten years.",
+    "label": 1
+  },
+  {
+    "text": "Set a repeating reminder for every first Monday of the month.",
+    "label": 0
+  },
+  {
+    "text": "My daughter needs rides to soccer practice on, umm, Tuesdays and Thursdays.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the picture settings.",
+    "label": 0
+  },
+  {
+    "text": "I always pack my lunch for work, like.",
+    "label": 1
+  },
+  {
+    "text": "Add this song to my 'Liked Songs' playlist.",
+    "label": 0
+  },
+  {
+    "text": "My son is sensitive to, uh, bright flashing lights.",
+    "label": 1
+  },
+  {
+    "text": "Translate this sentence into Spanish?",
+    "label": 0
+  },
+  {
+    "text": "I drink filtered water, umm, exclusively.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to drink a glass of water now.",
+    "label": 0
+  },
+  {
+    "text": "My work requires me to travel often, you know.",
+    "label": 1
+  },
+  {
+    "text": "What's the exchange rate for, like, dollars to yen?",
+    "label": 0
+  },
+  {
+    "text": "I prefer shopping for groceries on the weekends, uh.",
+    "label": 1
+  },
+  {
+    "text": "Search for the definition of, umm, 'vicissitude'.",
+    "label": 0
+  },
+  {
+    "text": "My sister's husband's name is, like, Mark.",
+    "label": 1
+  },
+  {
+    "text": "Report an error.",
+    "label": 0
+  },
+  {
+    "text": "I save all important documents to, uh, cloud storage.",
+    "label": 1
+  },
+  {
+    "text": "What's on my agenda for, umm, tomorrow morning?",
+    "label": 0
+  },
+  {
+    "text": "My ideal temperature for sleeping is around, like, sixty-five degrees.",
+    "label": 1
+  },
+  {
+    "text": "Siri, open Google Chrome.",
+    "label": 0
+  },
+  {
+    "text": "I try to avoid driving, uh, during rush hour.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about today's, umm, top financial news.",
+    "label": 0
+  },
+  {
+    "text": "My emergency medical information includes, like, this detail.",
+    "label": 1
+  },
+  {
+    "text": "Give me walking directions.",
+    "label": 0
+  },
+  {
+    "text": "I have two bicycles that need, uh, storage.",
+    "label": 1
+  },
+  {
+    "text": "Turn off all the lights, umm, in the house.",
+    "label": 0
+  },
+  {
+    "text": "My cat is named, like, Mittens.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about famous landmarks?",
+    "label": 0
+  },
+  {
+    "text": "I live on the east side of the city, you know?",
+    "label": 1
+  },
+  {
+    "text": "How do I get rid of a, umm, stubborn stain?",
+    "label": 0
+  },
+  {
+    "text": "I prefer quiet notifications, like, at all times.",
+    "label": 1
+  },
+  {
+    "text": "Please turn on the speaker.",
+    "label": 0
+  },
+  {
+    "text": "My younger brother is a high school student, uh.",
+    "label": 1
+  },
+  {
+    "text": "Calculate a tip for fifty-five dollars at, umm, eighteen percent.",
+    "label": 0
+  },
+  {
+    "text": "I have a garden in my backyard where I grow vegetables, like.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pick up the mail, uh, today.",
+    "label": 0
+  },
+  {
+    "text": "My doctor suggested I get more exercise, you know.",
+    "label": 1
+  },
+  {
+    "text": "Show me available public transportation routes?",
+    "label": 0
+  },
+  {
+    "text": "I use this particular email address for, umm, personal matters.",
+    "label": 1
+  },
+  {
+    "text": "What's the current pollution level?",
+    "label": 0
+  },
+  {
+    "text": "I dislike flying.",
+    "label": 1
+  },
+  {
+    "text": "Search for flight details for, like, United Airlines flight 54.",
+    "label": 0
+  },
+  {
+    "text": "My car model is a, uh, Toyota Camry.",
+    "label": 1
+  },
+  {
+    "text": "Find my keys using the tile tracker.",
+    "label": 0
+  },
+  {
+    "text": "Umm, I get migraines often.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a restaurant that is open late.",
+    "label": 0
+  },
+  {
+    "text": "I always read reviews before making a purchase, you know.",
+    "label": 1
+  },
+  {
+    "text": "Lock the screen.",
+    "label": 0
+  },
+  {
+    "text": "My primary health insurance covers this hospital.",
+    "label": 1
+  },
+  {
+    "text": "When does the library close?",
+    "label": 0
+  },
+  {
+    "text": "I have a strict dietary plan, uh.",
+    "label": 1
+  },
+  {
+    "text": "Where is my parked car?",
+    "label": 0
+  },
+  {
+    "text": "My preference is to use Metric units for cooking, umm.",
+    "label": 1
+  },
+  {
+    "text": "Can you find me a plumber, please?",
+    "label": 0
+  },
+  {
+    "text": "My job involves working with children.",
+    "label": 1
+  },
+  {
+    "text": "What does the acronym NASA stand for?",
+    "label": 0
+  },
+  {
+    "text": "I usually go grocery shopping on Sundays, like.",
+    "label": 1
+  },
+  {
+    "text": "Take a photo.",
+    "label": 0
+  },
+  {
+    "text": "My best friend's name is, uh, Lisa.",
+    "label": 1
+  },
+  {
+    "text": "Record a video.",
+    "label": 0
+  },
+  {
+    "text": "I have an ongoing subscription to this service, umm.",
+    "label": 1
+  },
+  {
+    "text": "Remind me to pack for the trip tomorrow morning.",
+    "label": 0
+  },
+  {
+    "text": "My home's main circuit breaker is in the basement.",
+    "label": 1
+  },
+  {
+    "text": "Find similar songs to this one?",
+    "label": 0
+  },
+  {
+    "text": "I usually read for an hour before bed, you know.",
+    "label": 1
+  },
+  {
+    "text": "Tell me something interesting.",
+    "label": 0
+  },
+  {
+    "text": "I don't eat pork.",
+    "label": 1
+  },
+  {
+    "text": "Set my away message.",
+    "label": 0
+  },
+  {
+    "text": "My security code for entering the building is, uh, 1234#.",
+    "label": 1
+  },
+  {
+    "text": "Unlock my phone.",
+    "label": 0
+  },
+  {
+    "text": "My father is hard of hearing, umm, so speak slowly if he is nearby.",
+    "label": 1
+  },
+  {
+    "text": "Call this number.",
+    "label": 0
+  },
+  {
+    "text": "I live in a historic district, like.",
+    "label": 1
+  },
+  {
+    "text": "Add an event to my work calendar.",
+    "label": 0
+  },
+  {
+    "text": "My retirement account is managed by this company, uh.",
+    "label": 1
+  },
+  {
+    "text": "When does the tide go out today?",
+    "label": 0
+  },
+  {
+    "text": "I prefer using credit card over debit card for online purchases, umm.",
+    "label": 1
+  },
+  {
+    "text": "Search for jobs hiring in my area, please.",
+    "label": 0
+  },
+  {
+    "text": "My pet requires medication twice a day, you know?",
+    "label": 1
+  },
+  {
+    "text": "Find directions for walking home.",
+    "label": 0
+  },
+  {
+    "text": "I plan to retire somewhere warm, like.",
+    "label": 1
+  },
+  {
+    "text": "Where is the emergency exit?",
+    "label": 0
+  },
+  {
+    "text": "Umm, I don't have any children.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the weather history for today.",
+    "label": 0
+  },
+  {
+    "text": "My sister prefers tea over coffee, uh.",
+    "label": 1
+  },
+  {
+    "text": "Order me a pizza from the usual place.",
+    "label": 0
+  },
+  {
+    "text": "I volunteer on Saturdays at the, umm, animal shelter.",
+    "label": 1
+  },
+  {
+    "text": "Play that album again.",
+    "label": 0
+  },
+  {
+    "text": "My lease requires me to notify my landlord of any changes, like.",
+    "label": 1
+  },
+  {
+    "text": "What was the score of the basketball game?",
+    "label": 0
+  },
+  {
+    "text": "I always leave a large tip for good service, uh, it's a habit.",
+    "label": 1
+  },
+  {
+    "text": "Check if the train is on time.",
+    "label": 0
+  },
+  {
+    "text": "My favorite place to travel is, umm, Japan.",
+    "label": 1
+  },
+  {
+    "text": "Give me updates on the election?",
+    "label": 0
+  },
+  {
+    "text": "I am getting a dental implant soon, you know.",
+    "label": 1
+  },
+  {
+    "text": "Search for nearby parks with walking trails, please.",
+    "label": 0
+  },
+  {
+    "text": "My husband's preferred method of coffee preparation is, like, pour-over.",
+    "label": 1
+  },
+  {
+    "text": "Mute the conversation.",
+    "label": 0
+  },
+  {
+    "text": "I only use hypoallergenic products, uh.",
+    "label": 1
+  },
+  {
+    "text": "Show me my list of contacts.",
+    "label": 0
+  },
+  {
+    "text": "My weight fluctuates.",
+    "label": 0
+  },
+  {
+    "text": "I try to follow a schedule, umm, during the week, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Ask me something difficult?",
+    "label": 0
+  },
+  {
+    "text": "My grandmother lives with us, by the way.",
+    "label": 1
+  },
+  {
+    "text": "Check my battery level.",
+    "label": 0
+  },
+  {
+    "text": "I am subscribed to this email newsletter, you know.",
+    "label": 1
+  },
+  {
+    "text": "Turn on night mode.",
+    "label": 0
+  },
+  {
+    "text": "My car has a unique license plate number, like.",
+    "label": 1
+  },
+  {
+    "text": "How much disk space is left?",
+    "label": 0
+  },
+  {
+    "text": "I prefer to walk or bike when the weather is nice, uh.",
+    "label": 1
+  },
+  {
+    "text": "Scan this document.",
+    "label": 0
+  },
+  {
+    "text": "My family name has specific origins, umm.",
+    "label": 1
+  },
+  {
+    "text": "Find a good recipe for chicken curry?",
+    "label": 0
+  },
+  {
+    "text": "I prefer vegetarian meals but occasionally eat fish, like.",
+    "label": 1
+  },
+  {
+    "text": "Turn on the porch light.",
+    "label": 0
+  },
+  {
+    "text": "My mortgage is handled by this bank, uh.",
+    "label": 1
+  },
+  {
+    "text": "What is the current time zone?",
+    "label": 0
+  },
+  {
+    "text": "I generally go to the gym after work, you know?",
+    "label": 1
+  },
+  {
+    "text": "Send feedback.",
+    "label": 0
+  },
+  {
+    "text": "My preferred vacation is somewhere near a beach, umm, typically.",
+    "label": 1
+  },
+  {
+    "text": "Give me driving instructions to this location.",
+    "label": 0
+  },
+  {
+    "text": "I have several financial goals, like, for the next five years.",
+    "label": 1
+  },
+  {
+    "text": "Record this voice memo.",
+    "label": 0
+  },
+  {
+    "text": "My brother has dietary restrictions, uh.",
+    "label": 1
+  },
+  {
+    "text": "Check for software updates?",
+    "label": 0
+  },
+  {
+    "text": "I follow a specific sleep schedule on weekends, umm.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a scientific fact.",
+    "label": 0
+  },
+  {
+    "text": "My workplace is downtown.",
+    "label": 1
+  },
+  {
+    "text": "Is the grocery store open now?",
+    "label": 0
+  },
+  {
+    "text": "I like minimalist design.",
+    "label": 1
+  },
+  {
+    "text": "Scan this QR code.",
+    "label": 0
+  },
+  {
+    "text": "My car needs an oil change, like, next month.",
+    "label": 1
+  },
+  {
+    "text": "Take notes during this meeting.",
+    "label": 0
+  },
+  {
+    "text": "I only use natural cleaning products, uh.",
+    "label": 1
+  },
+  {
+    "text": "Find nearby charging stations for, umm, electric cars.",
+    "label": 0
+  },
+  {
+    "text": "My favorite types of movies are, like, documentaries.",
+    "label": 1
+  },
+  {
+    "text": "Lower the blinds in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "I use two factor authentication for my accounts, you know?",
+    "label": 1
+  },
+  {
+    "text": "Turn up the temperature by, umm, one degree.",
+    "label": 0
+  },
+  {
+    "text": "My preferred temperature in the evening is, like, slightly cooler.",
+    "label": 1
+  },
+  {
+    "text": "Show me flights from New York to London?",
+    "label": 0
+  },
+  {
+    "text": "I get my news from specific sources, uh.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a story.",
+    "label": 0
+  },
+  {
+    "text": "My work ID badge number is, umm, 5678.",
+    "label": 1
+  },
+  {
+    "text": "What is the latest stock market data, like?",
+    "label": 0
+  },
+  {
+    "text": "I like my notifications sorted by priority, you know.",
+    "label": 1
+  },
+  {
+    "text": "Where was that picture taken?",
+    "label": 0
+  },
+  {
+    "text": "I usually read paper books rather than, uh, e-books.",
+    "label": 1
+  },
+  {
+    "text": "Check my upcoming reminders.",
+    "label": 0
+  },
+  {
+    "text": "My primary doctor is, umm, Dr. Jones.",
+    "label": 1
+  },
+  {
+    "text": "Define 'ubiquitous'.",
+    "label": 0
+  },
+  {
+    "text": "I'm trying to cut down on, like, sugar intake.",
+    "label": 1
+  },
+  {
+    "text": "What's the time difference between here and Sydney?",
+    "label": 0
+  },
+  {
+    "text": "I need grocery suggestions based on a, uh, low-carb diet.",
+    "label": 1
+  },
+  {
+    "text": "Set the smart lock to automatically lock at, umm, 10 PM.",
+    "label": 0
+  },
+  {
+    "text": "My mother requires assistance with her, like, medication reminders.",
+    "label": 1
+  },
+  {
+    "text": "Turn the lights blue.",
+    "label": 0
+  },
+  {
+    "text": "I like instrumental music, uh, while working.",
+    "label": 1
+  },
+  {
+    "text": "Order another unit of this product?",
+    "label": 0
+  },
+  {
+    "text": "My financial advisor is with this firm, umm.",
+    "label": 1
+  },
+  {
+    "text": "How old is the Earth?",
+    "label": 0
+  },
+  {
+    "text": "I keep my car washed regularly, you know.",
+    "label": 1
+  },
+  {
+    "text": "What time does the bank close today?",
+    "label": 0
+  },
+  {
+    "text": "I have a history of migraines in my family, like.",
+    "label": 1
+  },
+  {
+    "text": "Recommend a place for dinner tonight.",
+    "label": 0
+  },
+  {
+    "text": "My commute involves walking, uh, mostly.",
+    "label": 1
+  },
+  {
+    "text": "Record the audio of this call?",
+    "label": 0
+  },
+  {
+    "text": "My pet has specific food allergies, umm.",
+    "label": 1
+  },
+  {
+    "text": "Check for severe weather alerts.",
+    "label": 0
+  },
+  {
+    "text": "I usually listen to podcasts, like, during my commute.",
+    "label": 1
+  },
+  {
+    "text": "Show me local cafes with, uh, outdoor seating.",
+    "label": 0
+  },
+  {
+    "text": "My internet provider is this company, umm, I think.",
+    "label": 1
+  },
+  {
+    "text": "What's playing on TV?",
+    "label": 0
+  },
+  {
+    "text": "I am responsible for my parents' appointments, you know?",
+    "label": 1
+  },
+  {
+    "text": "Silence my phone, please.",
+    "label": 0
+  },
+  {
+    "text": "My sister's birthday is, like, next month.",
+    "label": 1
+  },
+  {
+    "text": "Play white noise.",
+    "label": 0
+  },
+  {
+    "text": "I prefer using recycled products, uh.",
+    "label": 1
+  },
+  {
+    "text": "Search for vintage clothing stores?",
+    "label": 0
+  },
+  {
+    "text": "My allergy list includes specific items, umm, by the way.",
+    "label": 1
+  },
+  {
+    "text": "How much is gas today, like?",
+    "label": 0
+  },
+  {
+    "text": "I track my spending using a budget app, you know?",
+    "label": 1
+  },
+  {
+    "text": "Navigate using the fastest route.",
+    "label": 0
+  },
+  {
+    "text": "My kid's school dismissal time is, uh, 3:30 PM.",
+    "label": 1
+  },
+  {
+    "text": "What's the schedule for the next train?",
+    "label": 0
+  },
+  {
+    "text": "I always back up my files, umm, weekly, religiously.",
+    "label": 1
+  },
+  {
+    "text": "Give me a recipe for, like, apple crumble.",
+    "label": 0
+  },
+  {
+    "text": "My insurance details are updated as of, uh, last month.",
+    "label": 1
+  },
+  {
+    "text": "Where did I charge my watch?",
+    "label": 0
+  },
+  {
+    "text": "I usually go for a run on, umm, Tuesday mornings.",
+    "label": 1
+  },
+  {
+    "text": "Show me my fitness data for this week?",
+    "label": 0
+  },
+  {
+    "text": "My significant other prefers notifications off at night, you know?",
+    "label": 1
+  },
+  {
+    "text": "Check if the basement door is locked.",
+    "label": 0
+  },
+  {
+    "text": "I drink four cups of water, uh, every morning, like.",
+    "label": 1
+  },
+  {
+    "text": "Read aloud a passage from the current article.",
+    "label": 0
+  },
+  {
+    "text": "My preferred coffee brand is, umm, local.",
+    "label": 1
+  },
+  {
+    "text": "Turn on eco mode for the heating?",
+    "label": 0
+  },
+  {
+    "text": "I try to eat mostly plant-based meals, uh, I guess.",
+    "label": 1
+  },
+  {
+    "text": "Send a short text message.",
+    "label": 0
+  },
+  {
+    "text": "My primary reason for using an assistant is, umm, organization.",
+    "label": 1
+  },
+  {
+    "text": "How hot was it yesterday, exactly?",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up sound is a, like, gentle melody.",
+    "label": 1
+  },
+  {
+    "text": "Delete the photo.",
+    "label": 0
+  },
+  {
+    "text": "I keep my home inventory in a digital format, you know?",
+    "label": 1
+  },
+  {
+    "text": "Adjust the bass on the speaker.",
+    "label": 0
+  },
+  {
+    "text": "My partner works late on Tuesdays, umm.",
+    "label": 1
+  },
+  {
+    "text": "Remind me when the game starts?",
+    "label": 0
+  },
+  {
+    "text": "I prefer delivery instructions left at the front door, like.",
+    "label": 1
+  },
+  {
+    "text": "Search for information on, uh, electric vehicle tax credits.",
+    "label": 0
+  },
+  {
+    "text": "My sister is getting married, umm, next year.",
+    "label": 1
+  },
+  {
+    "text": "How many ounces are in a gallon?",
+    "label": 0
+  },
+  {
+    "text": "I'm learning how to speak, like, Italian.",
+    "label": 1
+  },
+  {
+    "text": "Open this website.",
+    "label": 0
+  },
+  {
+    "text": "My usual weekend routine starts around, uh, nine AM.",
+    "label": 1
+  },
+  {
+    "text": "Play the next song in the queue.",
+    "label": 0
+  },
+  {
+    "text": "My child has a specific learning difference, you know.",
+    "label": 1
+  },
+  {
+    "text": "What are the phases of the moon this month?",
+    "label": 0
+  },
+  {
+    "text": "I use a budgeting app to track expenses, umm.",
+    "label": 1
+  },
+  {
+    "text": "Read me the reviews for this product?",
+    "label": 0
+  },
+  {
+    "text": "My parents need reminders for their appointments, like.",
+    "label": 1
+  },
+  {
+    "text": "Is it raining outside right now?",
+    "label": 0
+  },
+  {
+    "text": "I like notifications quiet, uh, during personal focus time.",
+    "label": 1
+  },
+  {
+    "text": "Navigate back home.",
+    "label": 0
+  },
+  {
+    "text": "My brother is deployed overseas, umm, currently.",
+    "label": 1
+  },
+  {
+    "text": "What time did the sun set yesterday?",
+    "label": 0
+  },
+  {
+    "text": "I have a favorite recipe I use often, like.",
+    "label": 1
+  },
+  {
+    "text": "Find my car in the parking garage.",
+    "label": 0
+  },
+  {
+    "text": "My medical history includes this procedure, you know.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about geographical facts.",
+    "label": 0
+  },
+  {
+    "text": "I prefer to communicate via text when possible, uh.",
+    "label": 1
+  },
+  {
+    "text": "Check the stock ticker for NASDAQ?",
+    "label": 0
+  },
+  {
+    "text": "My preferred investment strategy is, umm, long-term growth.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the equalizer settings.",
+    "label": 0
+  },
+  {
+    "text": "I get my oil changes done at this garage, like.",
+    "label": 1
+  },
+  {
+    "text": "Set the heat to come on at, uh, six AM.",
+    "label": 0
+  },
+  {
+    "text": "My energy supplier is this company, umm.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a gift for my mother's birthday?",
+    "label": 0
+  },
+  {
+    "text": "I have specific dietary requirements for religious reasons, you know.",
+    "label": 1
+  },
+  {
+    "text": "Record this meeting.",
+    "label": 0
+  },
+  {
+    "text": "My children are homeschooled, uh.",
+    "label": 1
+  },
+  {
+    "text": "How much did I spend today?",
+    "label": 0
+  },
+  {
+    "text": "My preferred streaming service for TV is, umm, Netflix.",
+    "label": 1
+  },
+  {
+    "text": "Where is my tablet?",
+    "label": 0
+  },
+  {
+    "text": "I am trying to track my calories consumed, like.",
+    "label": 1
+  },
+  {
+    "text": "Read the article on this webpage.",
+    "label": 0
+  },
+  {
+    "text": "My go-to place for takeout is this specific restaurant, uh.",
+    "label": 1
+  },
+  {
+    "text": "Send a payment of fifty dollars to John.",
+    "label": 0
+  },
+  {
+    "text": "My passport number is important, umm.",
+    "label": 1
+  },
+  {
+    "text": "Find the contact information for the local police station?",
+    "label": 0
+  },
+  {
+    "text": "I prefer my workout routine logged automatically, you know.",
+    "label": 1
+  },
+  {
+    "text": "How humid is it outside?",
+    "label": 0
+  },
+  {
+    "text": "My parents prefer video calls over regular calls, like.",
+    "label": 1
+  },
+  {
+    "text": "Order paper towels.",
+    "label": 0
+  },
+  {
+    "text": "I have sensitive hearing, uh.",
+    "label": 1
+  },
+  {
+    "text": "Remind me about the library book that's due.",
+    "label": 0
+  },
+  {
+    "text": "My children attend extracurricular activities on Tuesdays, umm.",
+    "label": 1
+  },
+  {
+    "text": "Ask me about animal facts?",
+    "label": 0
+  },
+  {
+    "text": "I avoid sugar as much as possible, like.",
+    "label": 1
+  },
+  {
+    "text": "Check my voice mail messages.",
+    "label": 0
+  },
+  {
+    "text": "My weight loss goal for this year is, uh, ten pounds.",
+    "label": 1
+  },
+  {
+    "text": "What are the main cities in Canada?",
+    "label": 0
+  },
+  {
+    "text": "I use this banking app primarily, umm.",
+    "label": 1
+  },
+  {
+    "text": "Tell me a list of common fruits.",
+    "label": 0
+  },
+  {
+    "text": "My default location is my home address, you know.",
+    "label": 1
+  },
+  {
+    "text": "Send a group message to my family.",
+    "label": 0
+  },
+  {
+    "text": "I track my runs using this app, like.",
+    "label": 1
+  },
+  {
+    "text": "Can you play some calming music?",
+    "label": 0
+  },
+  {
+    "text": "My preferred volume for sleep is very low, uh.",
+    "label": 1
+  },
+  {
+    "text": "Find me a nearby hardware store.",
+    "label": 0
+  },
+  {
+    "text": "My wife's dietary preference is, umm, gluten-free.",
+    "label": 1
+  },
+  {
+    "text": "Read today's horoscope for Scorpio.",
+    "label": 0
+  },
+  {
+    "text": "I only buy fair-trade coffee, like.",
+    "label": 1
+  },
+  {
+    "text": "Show me the temperature tomorrow.",
+    "label": 0
+  },
+  {
+    "text": "My preferred wake-up light setting, uh, is this.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the thermostat in the bedroom.",
+    "label": 0
+  },
+  {
+    "text": "I don't answer calls from unknown numbers, umm.",
+    "label": 1
+  },
+  {
+    "text": "Find flights under 300 dollars?",
+    "label": 0
+  },
+  {
+    "text": "My significant other has a medical condition that needs consideration, you know?",
+    "label": 1
+  },
+  {
+    "text": "What are the top news stories right now?",
+    "label": 0
+  },
+  {
+    "text": "I prefer ordering through the app for takeout, like, always.",
+    "label": 1
+  },
+  {
+    "text": "Turn the heat up.",
+    "label": 0
+  },
+  {
+    "text": "My preferred mode of transportation is walking, uh.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about the civil war?",
+    "label": 0
+  },
+  {
+    "text": "My blood sugar requires regular monitoring and reminders, umm.",
+    "label": 1
+  },
+  {
+    "text": "Look up movies currently playing.",
+    "label": 0
+  },
+  {
+    "text": "My go-to store for electronics is Best Buy, like.",
+    "label": 1
+  },
+  {
+    "text": "Silence the timer.",
+    "label": 0
+  },
+  {
+    "text": "I require alarms with snooze options, you know.",
+    "label": 1
+  },
+  {
+    "text": "Give me trivia about space.",
+    "label": 0
+  },
+  {
+    "text": "My investment goal is, uh, long-term security.",
+    "label": 1
+  },
+  {
+    "text": "When is the earliest flight to Chicago?",
+    "label": 0
+  },
+  {
+    "text": "I track my reading progress with this app, umm.",
+    "label": 1
+  },
+  {
+    "text": "Show me photos from vacation last year?",
+    "label": 0
+  },
+  {
+    "text": "My daughter's age, like.",
+    "label": 1
+  },
+  {
+    "text": "Lock my computer.",
+    "label": 0
+  },
+  {
+    "text": "I only allow notifications from essential apps, uh, typically.",
+    "label": 1
+  },
+  {
+    "text": "Check the camera feed from the living room.",
+    "label": 0
+  },
+  {
+    "text": "My financial information includes this detail, umm.",
+    "label": 1
+  },
+  {
+    "text": "Find me information about the history of the local area, please?",
+    "label": 0
+  },
+  {
+    "text": "My weight management plan involves diet and exercise, you know?",
+    "label": 1
+  },
+  {
+    "text": "Search for open restaurants now.",
+    "label": 0
+  },
+  {
+    "text": "My favorite hobby is painting, like.",
+    "label": 1
+  },
+  {
+    "text": "Turn off the alarm.",
+    "label": 0
+  },
+  {
+    "text": "I prefer audio summaries of news articles, uh.",
+    "label": 1
+  },
+  {
+    "text": "What was the price of this item yesterday?",
+    "label": 0
+  },
+  {
+    "text": "My workout routine is logged here, umm.",
+    "label": 1
+  },
+  {
+    "text": "Give me instructions for using this feature.",
+    "label": 0
+  },
+  {
+    "text": "I require glucose level reminders, like, daily.",
+    "label": 1
+  },
+  {
+    "text": "Suggest a good book.",
+    "label": 0
+  },
+  {
+    "text": "My son needs a ride to his friend's house today, uh.",
+    "label": 1
+  },
+  {
+    "text": "Scan the barcode.",
+    "label": 0
+  },
+  {
+    "text": "My allergies are severe and life-threatening, umm.",
+    "label": 1
+  },
+  {
+    "text": "How many miles away is the airport?",
+    "label": 0
+  },
+  {
+    "text": "My daughter's favorite food is pasta, like.",
+    "label": 1
+  },
+  {
+    "text": "Tell me about quantum physics.",
+    "label": 0
+  },
+  {
+    "text": "I need reminders about taking my pet's medication, you know?",
+    "label": 1
+  },
+  {
+    "text": "Look up information on a specific historical figure?",
+    "label": 0
+  },
+  {
+    "text": "My family celebrates specific holidays, uh, traditionally.",
+    "label": 1
+  },
+  {
+    "text": "Give me directions to the bank.",
+    "label": 0
+  },
+  {
+    "text": "My wife is an early riser, umm.",
+    "label": 1
+  },
+  {
+    "text": "Record a message.",
+    "label": 0
+  },
+  {
+    "text": "I avoid caffeine after midday, like.",
+    "label": 1
+  },
+  {
+    "text": "Set the thermostat in the kids' room.",
+    "label": 0
+  },
+  {
+    "text": "My energy levels are usually low in the afternoons, uh.",
+    "label": 1
+  },
+  {
+    "text": "Show me popular destinations for travel?",
+    "label": 0
+  },
+  {
+    "text": "My daughter has specific requirements for her school, umm.",
+    "label": 1
+  },
+  {
+    "text": "Adjust the audio levels separately.",
+    "label": 0
+  }
+]
